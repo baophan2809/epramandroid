@@ -93,7 +93,12 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        api-level: [33, 34]
+        include:
+          # kill-speed: speed mode used for the fill-until-killed stage (0 = auto, 1 = full speed)
+          - api-level: 33
+            kill-speed: 0
+          - api-level: 34
+            kill-speed: 1
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -118,6 +123,8 @@ jobs:
 
       - name: Run on emulator
         uses: reactivecircus/android-emulator-runner@v2
+        env:
+          KILL_SPEED: ${{ matrix.kill-speed }}
         with:
           api-level: ${{ matrix.api-level }}
           arch: x86_64

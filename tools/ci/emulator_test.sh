@@ -60,22 +60,42 @@ sleep 3
 pull_shots
 echo "::endgroup::"
 
-echo "::group::Fill until killed"
+# KILL_SPEED picks the speed mode for this stage: 0 = auto (default), 1 = full speed.
+KILL_SPEED=${KILL_SPEED:-0}
+echo "::group::Fill until killed (speed mode $KILL_SPEED)"
 adb shell am force-stop "$PKG"
 adb logcat -c
+adb shell am start -n "$PKG/.MainActivity" --ez debug_fill_until_killed true --ei debug_speed "$KILL_SPEED"
+first_pid=""
+for _ in $(seq 1 60); do
+    first_pid=$(timeout 10 adb shell pidof "$PKG" | tr -d '\r')
+    [ -n "$first_pid" ] && break
+    sleep 0.5
+done
+if [ -z "$first_pid" ]; then
+    echo "::error::app process never appeared"
+    fail=1
+fi
 start=$(date +%s)
-adb shell am start -n "$PKG/.MainActivity" --ez debug_fill_until_killed true
-sleep 1
-for _ in $(seq 1 120); do
+killed=0
+for _ in $(seq 1 420); do
     pid=$(timeout 10 adb shell pidof "$PKG" | tr -d '\r')
     mem=$(timeout 10 adb shell "grep -E 'MemAvailable|SwapFree' /proc/meminfo" | tr -d '\r' | tr -s ' ' | tr '\n' ' ')
     echo "t=$(($(date +%s) - start))s pid=${pid:-none} $mem" | tee -a "$OUT/kill_timeline.txt"
-    [ -z "$pid" ] && break
+    # Gone, or already replaced by a fresh process: either way the original one was killed.
+    if [ "$pid" != "$first_pid" ]; then
+        killed=1
+        break
+    fi
     sleep 1
 done
-sleep 3
+if [ "$killed" != 1 ]; then
+    echo "::error::app was still alive when the wait ran out"
+    fail=1
+fi
+sleep 5
 timeout 30 adb shell am start -n "$PKG/.MainActivity"
-sleep 6
+sleep 10
 timeout 30 adb exec-out screencap -p > "$OUT/10_after_kill.png"
 timeout 30 adb exec-out run-as "$PKG" cat files/state/history.tsv > "$OUT/history.tsv"
 timeout 30 adb exec-out run-as "$PKG" cat files/state/session.log > "$OUT/session.log"

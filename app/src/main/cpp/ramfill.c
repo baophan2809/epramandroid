@@ -260,8 +260,11 @@ static void *worker(void *arg) {
     char name[16];
     snprintf(name, sizeof(name), "ramfill-%ld", id);
     pthread_setname_np(pthread_self(), name);
-    /* Run below normal priority so the UI and the kernel's reclaim threads win under contention. */
-    setpriority(PRIO_PROCESS, (id_t)syscall(SYS_gettid), 10);
+    /*
+     * Outside full speed mode, run below normal priority so the UI and the kernel's
+     * reclaim threads win whenever they compete with the fill for a core.
+     */
+    if (g_speed_mode != RF_SPEED_FULL) setpriority(PRIO_PROCESS, (id_t)syscall(SYS_gettid), 10);
 
     uint64_t rng = ((uint64_t)now_ns() * 0x9E3779B97F4A7C15ULL) ^ ((uint64_t)(id + 1) * 0xD1B54A32D192ED03ULL);
     if (rng == 0) rng = 0x2545F4914F6CDD1DULL;

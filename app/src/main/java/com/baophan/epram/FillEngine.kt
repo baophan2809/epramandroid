@@ -346,6 +346,21 @@ object FillEngine {
         }
     }
 
+    /** Raw exit records from the system, for diagnosing why a run ended. */
+    private fun recentExits(): List<String> {
+        if (Build.VERSION.SDK_INT < 30) return emptyList()
+        return try {
+            val am = app.getSystemService(Context.ACTIVITY_SERVICE) as ActivityManager
+            am.getHistoricalProcessExitReasons(null, 0, 4).map {
+                val desc = (it.description ?: "").replace(Regex("[\\t\\n\\r]+"), " ").take(120)
+                "${Fmt.time(it.timestamp)} reason=${it.reason} status=${it.status} importance=${it.importance} " +
+                    "rss=${Fmt.size(it.rss * 1024)} $desc"
+            }
+        } catch (e: Exception) {
+            emptyList()
+        }
+    }
+
     // ---- history ----
 
     private fun addRecord(r: RunRecord) {
@@ -405,6 +420,11 @@ object FillEngine {
         history.take(10).forEach { r ->
             val end = if (r.killed) "văng" + (if (r.reason.isNotEmpty()) " (${r.reason})" else "") else "giải phóng"
             sb.append("${Fmt.time(r.endedAt)} · ${Fmt.size(r.bytes)} · ${describe(r)} · $end\n")
+        }
+        val exits = recentExits()
+        if (exits.isNotEmpty()) {
+            sb.append("\nLý do hệ thống ghi nhận cho các lần app bị tắt gần đây:\n")
+            exits.forEach { sb.append(it).append('\n') }
         }
         val log = runCatching { logFile.readLines() }.getOrDefault(emptyList())
         if (log.isNotEmpty()) {

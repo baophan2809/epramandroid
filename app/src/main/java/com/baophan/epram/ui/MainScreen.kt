@@ -6,11 +6,13 @@ import android.content.Context
 import android.os.Build
 import android.widget.Toast
 import androidx.compose.foundation.background
+import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ColumnScope
+import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxHeight
@@ -35,6 +37,7 @@ import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableFloatStateOf
 import androidx.compose.runtime.remember
@@ -214,14 +217,15 @@ private fun HeroCard(s: Snapshot) {
         )
         Spacer(Modifier.height(18.dp))
         MemoryBar(s)
-        Spacer(Modifier.height(14.dp))
+        Spacer(Modifier.height(10.dp))
         Box(
             Modifier
                 .fillMaxWidth()
                 .height(1.dp)
                 .background(Palette.Line)
         )
-        Spacer(Modifier.height(12.dp))
+        Spacer(Modifier.height(10.dp))
+        if (s.memTotal > 0) StatRow("Tổng RAM", Fmt.size(s.memTotal))
         if (s.swapTotal > 0) {
             val swapUsed = (s.swapTotal - s.swapFree.coerceAtLeast(0)).coerceAtLeast(0)
             StatRow("Swap (zRAM + RAM ảo) đã dùng", "${Fmt.size(swapUsed)} / ${Fmt.size(s.swapTotal)}")
@@ -278,29 +282,29 @@ private fun MemoryBar(s: Snapshot) {
         if (fFree > 0.002f) Spacer(Modifier.weight(fFree))
     }
     Spacer(Modifier.height(12.dp))
-    Row(modifier = Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-        Legend(Palette.Accent, "App này", Fmt.size(mine), Modifier.weight(1f))
-        Legend(Palette.Other, "App khác, hệ thống", Fmt.size(others), Modifier.weight(1f))
-        Legend(Palette.Track, "Còn trống", Fmt.size(s.memAvail), Modifier.weight(1f))
-    }
-    Spacer(Modifier.height(4.dp))
-    Text("Tổng RAM ${Fmt.size(s.memTotal)}", color = Palette.Muted, fontSize = 12.sp)
+    LegendRow(Palette.Accent, "App này đang chiếm", Fmt.size(mine))
+    LegendRow(Palette.Other, "App khác và hệ thống", Fmt.size(others))
+    LegendRow(Palette.Track, "Còn trống", Fmt.size(s.memAvail), outlined = true)
 }
 
 @Composable
-private fun Legend(color: Color, label: String, value: String, modifier: Modifier) {
-    Column(modifier = modifier) {
-        Row(verticalAlignment = Alignment.CenterVertically) {
-            Box(
-                Modifier
-                    .size(8.dp)
-                    .clip(CircleShape)
-                    .background(color)
-            )
-            Spacer(Modifier.width(6.dp))
-            Text(label, color = Palette.Muted, fontSize = 12.sp, maxLines = 1)
-        }
-        Text(value, color = Palette.Text, fontSize = 16.sp, fontWeight = FontWeight.SemiBold, style = Tabular)
+private fun LegendRow(color: Color, label: String, value: String, outlined: Boolean = false) {
+    Row(
+        modifier = Modifier
+            .fillMaxWidth()
+            .padding(vertical = 3.dp),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        // The free segment has the same colour as the bar's track, so its marker gets an outline to stay visible.
+        val marker = Modifier
+            .size(8.dp)
+            .clip(CircleShape)
+            .background(color)
+        Box(if (outlined) marker.border(1.dp, Palette.Muted, CircleShape) else marker)
+        Spacer(Modifier.width(8.dp))
+        Text(label, color = Palette.Muted, fontSize = 13.sp, modifier = Modifier.weight(1f))
+        Spacer(Modifier.width(12.dp))
+        Text(value, color = Palette.Text, fontSize = 15.sp, fontWeight = FontWeight.SemiBold, style = Tabular)
     }
 }
 
@@ -413,8 +417,9 @@ private fun AddButton(label: String, bytes: Long, enabled: Boolean, tag: String,
             disabledContainerColor = Palette.Track,
             disabledContentColor = Palette.Muted,
         ),
+        contentPadding = PaddingValues(horizontal = 4.dp),
     ) {
-        Text(label, fontSize = 15.sp, fontWeight = FontWeight.SemiBold, maxLines = 1)
+        Text(label, fontSize = 15.sp, fontWeight = FontWeight.SemiBold, maxLines = 1, softWrap = false)
     }
 }
 
@@ -434,6 +439,9 @@ private fun SettingsCard(settings: Settings, enabled: Boolean) {
         )
         if (settings.speed == SpeedMode.MANUAL) {
             var pos by remember { mutableFloatStateOf(rateToPos(settings.manualMbps)) }
+            LaunchedEffect(settings.manualMbps) {
+                if (posToRate(pos) != settings.manualMbps) pos = rateToPos(settings.manualMbps)
+            }
             Spacer(Modifier.height(8.dp))
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Text("Giới hạn", color = Palette.Muted, fontSize = 13.sp, modifier = Modifier.weight(1f))
@@ -658,10 +666,11 @@ private fun Segmented(
             val fill = when {
                 !isSelected -> Color.Transparent
                 enabled -> Palette.Accent
-                else -> Palette.Accent.copy(alpha = 0.45f)
+                else -> Palette.Accent.copy(alpha = 0.28f)
             }
             val textColor = when {
-                isSelected -> Palette.OnAccent
+                isSelected && enabled -> Palette.OnAccent
+                isSelected -> Palette.Text
                 enabled -> Palette.Text
                 else -> Palette.Muted
             }

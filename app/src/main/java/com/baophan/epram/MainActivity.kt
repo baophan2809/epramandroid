@@ -28,12 +28,12 @@ class MainActivity : ComponentActivity() {
                 MainScreen()
             }
         }
-        handleDebugIntent(intent)
+        handleDebugIntent(intent, fresh = savedInstanceState == null)
     }
 
     override fun onNewIntent(intent: Intent) {
         super.onNewIntent(intent)
-        handleDebugIntent(intent)
+        handleDebugIntent(intent, fresh = true)
     }
 
     override fun onStart() {
@@ -46,16 +46,22 @@ class MainActivity : ComponentActivity() {
         super.onStop()
     }
 
-    /** Lets the CI emulator start a run without touching the screen. Compiled out of release builds. */
-    private fun handleDebugIntent(intent: Intent?) {
-        if (!BuildConfig.DEBUG || intent == null) return
-        if (intent.getBooleanExtra(EXTRA_DEBUG_FILL, false)) {
-            intent.removeExtra(EXTRA_DEBUG_FILL)
-            FillEngine.fill(-1)
-        }
+    /**
+     * Lets the CI emulator start a run without touching the screen. Compiled out of release
+     * builds, and ignored when the system recreates the activity from an old intent.
+     */
+    private fun handleDebugIntent(intent: Intent?, fresh: Boolean) {
+        if (!BuildConfig.DEBUG || intent == null || !fresh) return
+        if (intent.flags and Intent.FLAG_ACTIVITY_LAUNCHED_FROM_HISTORY != 0) return
+        if (!intent.getBooleanExtra(EXTRA_DEBUG_FILL, false)) return
+        intent.removeExtra(EXTRA_DEBUG_FILL)
+        val speed = intent.getIntExtra(EXTRA_DEBUG_SPEED, -1)
+        if (speed >= 0) FillEngine.setSpeed(SpeedMode.of(speed))
+        FillEngine.fill(-1)
     }
 
     companion object {
         const val EXTRA_DEBUG_FILL = "debug_fill_until_killed"
+        const val EXTRA_DEBUG_SPEED = "debug_speed"
     }
 }
