@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- chevron pressing down -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M42,30 L54,41 L66,30"
+        android:strokeColor="#1B0E04"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="5.5" />
+    <!-- module body -->
+    <path
+        android:fillColor="#1B0E04"
+        android:pathData="M29,49 h50 a4,4 0 0 1 4,4 v15 a4,4 0 0 1 -4,4 h-50 a4,4 0 0 1 -4,-4 v-15 a4,4 0 0 1 4,-4 z" />
+    <!-- chips -->
+    <path
+        android:fillColor="#FF8A3D"
+        android:pathData="M31,55 h8 v11 h-8 z M43,55 h8 v11 h-8 z M57,55 h8 v11 h-8 z M69,55 h8 v11 h-8 z" />
+    <!-- contact pins -->
+    <path
+        android:fillColor="#1B0E04"
+        android:pathData="M30,74 h4 v6 h-4 z M38,74 h4 v6 h-4 z M46,74 h4 v6 h-4 z M58,74 h4 v6 h-4 z M66,74 h4 v6 h-4 z M74,74 h4 v6 h-4 z" />
+</vector>
