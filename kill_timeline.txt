@@ -1,0 +1,6 @@
+t=0s pid=5401 MemFree: 85024 kB MemAvailable: 796496 kB SwapFree: 1416508 kB 
+t=2s pid=5401 MemFree: 98720 kB MemAvailable: 675256 kB SwapFree: 1414204 kB 
+t=3s pid=5401 MemFree: 97388 kB MemAvailable: 499120 kB SwapFree: 1386556 kB 
+t=4s pid=5401 MemFree: 75168 kB MemAvailable: 192752 kB SwapFree: 1357884 kB 
+t=6s pid=5401 MemFree: 63696 kB MemAvailable: 65132 kB SwapFree: 479548 kB 
+t=11s pid=none MemFree: 1499836 kB MemAvailable: 1584144 kB SwapFree: 1152356 kB 

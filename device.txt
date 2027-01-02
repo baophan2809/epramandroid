@@ -1,0 +1,27 @@
+android 11 api 30
+device ABIs: x86,armeabi-v7a,armeabi
+    primaryCpuAbi=armeabi-v7a
+    versionCode=6 minSdk=21 targetSdk=34
+    versionName=1.0.6
+Physical size: 1080x1920
+Physical density: 480
+MemTotal:        2028632 kB
+MemFree:           84596 kB
+MemAvailable:    1002732 kB
+Buffers:           19092 kB
+Cached:          1018500 kB
+SwapCached:            0 kB
+Active:           819736 kB
+Inactive:         891360 kB
+Active(anon):     359160 kB
+Inactive(anon):   328380 kB
+Active(file):     460576 kB
+Inactive(file):   562980 kB
+Unevictable:        5704 kB
+Mlocked:            5704 kB
+SwapTotal:       1521468 kB
+SwapFree:        1517372 kB
+Dirty:             18296 kB
+Writeback:             0 kB
+AnonPages:        679400 kB
+Mapped:           722680 kB
