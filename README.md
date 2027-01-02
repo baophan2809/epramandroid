@@ -32,7 +32,7 @@ Trên MIUI/HyperOS nên vào thông tin ứng dụng, phần tiết kiệm pin, 
 
 - App nền sẽ bị tắt khi RAM cạn. Lưu việc dang dở ở app khác trước khi ép.
 - Cuối quá trình máy có thể đơ vài giây. Nếu đơ hẳn, giữ nút nguồn khoảng 10 giây để khởi động lại, hoặc chạy `adb shell am force-stop com.baophan.epram` rồi `adb reboot` từ máy tính nếu đã bật gỡ lỗi USB.
-- Trên máy 32-bit, một app chỉ dùng được khoảng 3 GB vùng địa chỉ. Nếu chạm mức đó trước khi bị hệ thống tắt (thường chỉ gặp ở chế độ "Chạm trang"), app tự dừng ép và báo trên màn hình.
+- Trên máy 32-bit, một app chỉ có 3 đến 4 GB vùng địa chỉ và Android đã dùng trước một phần, nên mức ép tối đa thấp hơn thế (trên máy ảo Android 5.0 x86 là khoảng 1,5 GB). Nếu chạm mức đó trước khi bị hệ thống tắt, app tự dừng ép, vẫn giữ phần đã ép và báo trên màn hình. Dễ gặp ở máy 32-bit có nhiều RAM hoặc khi dùng chế độ "Chạm trang".
 - Nếu máy bật RAM ảo (mở rộng bộ nhớ), ép đầy sẽ ghi xuống bộ nhớ trong khá nhiều. Thỉnh thoảng thử thì không sao, không nên ép liên tục hằng ngày.
 
 ## Cấu trúc mã nguồn
