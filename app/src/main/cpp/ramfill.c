@@ -256,9 +256,13 @@ static void va_reserve_release(void) {
     pthread_mutex_unlock(&g_reserve_mu);
 }
 
+static void log_line(const char *s);
+
 /* Called by a worker when the kernel refuses a mapping. */
 static void on_alloc_failed(void) {
-    atomic_store(&g_alloc_failed, 1);
+    if (atomic_exchange(&g_alloc_failed, 1) == 0) {
+        log_line(sizeof(void *) > 4 ? "# mapping refused by the kernel\n" : "# out of 32-bit address space\n");
+    }
     va_reserve_release();
 }
 

@@ -96,12 +96,14 @@ jobs:
         include:
           # kill-speed: speed mode for the fill-until-killed stage (0 = auto, 1 = full speed).
           # install-abi: force one ABI from the universal APK; empty = the image's native one.
+          # 1.5 GB: this image gives a 32-bit app about 1.5 GB of address space, and the
+          # fill-until-killed stage needs the device to run out of RAM before that.
           - label: Android 5.0, 32-bit x86
             api-level: 21
             arch: x86
             target: default
             profile: Nexus 5
-            ram: 2048M
+            ram: 1536M
             kill-speed: 0
             install-abi: ''
           - label: Android 10, 32-bit x86
