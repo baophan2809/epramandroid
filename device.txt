@@ -1,0 +1,27 @@
+android 14 api 34
+device ABIs: x86_64,arm64-v8a
+    primaryCpuAbi=x86_64
+    versionCode=6 minSdk=21 targetSdk=34
+    versionName=1.0.6
+Physical size: 2560x1800
+Physical density: 320
+MemTotal:        4016524 kB
+MemFree:          290472 kB
+MemAvailable:    2194604 kB
+Buffers:           24216 kB
+Cached:          2310436 kB
+SwapCached:            0 kB
+Active:          2170164 kB
+Inactive:        1120060 kB
+Active(anon):    1002512 kB
+Inactive(anon):     1344 kB
+Active(file):    1167652 kB
+Inactive(file):  1118716 kB
+Unevictable:       10428 kB
+Mlocked:           10428 kB
+SwapTotal:       3012388 kB
+SwapFree:        2999332 kB
+Dirty:             52208 kB
+Writeback:             0 kB
+AnonPages:        965976 kB
+Mapped:          1098284 kB

@@ -1,0 +1,15 @@
+t=0s pid=5001 MemFree: 639084 kB MemAvailable: 1983616 kB SwapFree: 2880804 kB 
+t=1s pid=5001 MemFree: 491664 kB MemAvailable: 1838440 kB SwapFree: 2881060 kB 
+t=2s pid=5001 MemFree: 304320 kB MemAvailable: 1531012 kB SwapFree: 2881060 kB 
+t=3s pid=5001 MemFree: 368380 kB MemAvailable: 1334012 kB SwapFree: 2885668 kB 
+t=5s pid=5001 MemFree: 363220 kB MemAvailable: 934168 kB SwapFree: 2889252 kB 
+t=6s pid=5001 MemFree: 192376 kB MemAvailable: 689340 kB SwapFree: 2889252 kB 
+t=7s pid=5001 MemFree: 158076 kB MemAvailable: 283576 kB SwapFree: 2861348 kB 
+t=8s pid=5001 MemFree: 177288 kB MemAvailable: 331540 kB SwapFree: 2808868 kB 
+t=10s pid=5001 MemFree: 224148 kB MemAvailable: 387672 kB SwapFree: 2725156 kB 
+t=11s pid=5001 MemFree: 188900 kB MemAvailable: 407452 kB SwapFree: 2600228 kB 
+t=12s pid=5001 MemFree: 186528 kB MemAvailable: 425224 kB SwapFree: 2465828 kB 
+t=13s pid=5001 MemFree: 75444 kB MemAvailable: 267712 kB SwapFree: 2260772 kB 
+t=15s pid=5001 MemFree: 227412 kB MemAvailable: 232336 kB SwapFree: 2201636 kB 
+t=16s pid=5001 MemFree: 98776 kB MemAvailable: 0 kB SwapFree: 2253348 kB 
+t=18s pid=none MemFree: 2374200 kB MemAvailable: 2314736 kB SwapFree: 2176036 kB 
