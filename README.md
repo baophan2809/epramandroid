@@ -4,6 +4,8 @@ App Android ép RAM tới khi văng: cấp phát và ghi đầy bộ nhớ thậ
 
 Dự án cá nhân, cài bằng APK, không có quyền Internet.
 
+Chạy trên Android 5.0 trở lên, cả máy 64-bit lẫn 32-bit (một file APK chung cho arm64, arm 32-bit, x86_64, x86).
+
 ## Tính năng
 
 - Ép bằng code C chạy song song trên mọi nhân CPU, mỗi luồng xin từng khối 16 MB và ghi kín từng trang.
@@ -29,7 +31,8 @@ Trên MIUI/HyperOS nên vào thông tin ứng dụng, phần tiết kiệm pin, 
 ## Lưu ý khi dùng
 
 - App nền sẽ bị tắt khi RAM cạn. Lưu việc dang dở ở app khác trước khi ép.
-- Cuối quá trình máy có thể đơ vài giây. Nếu đơ hẳn, giữ nút nguồn khoảng 10 giây để khởi động lại.
+- Cuối quá trình máy có thể đơ vài giây. Nếu đơ hẳn, giữ nút nguồn khoảng 10 giây để khởi động lại, hoặc chạy `adb shell am force-stop com.baophan.epram` rồi `adb reboot` từ máy tính nếu đã bật gỡ lỗi USB.
+- Trên máy 32-bit, một app chỉ dùng được khoảng 3 GB vùng địa chỉ. Nếu chạm mức đó trước khi bị hệ thống tắt (thường chỉ gặp ở chế độ "Chạm trang"), app tự dừng ép và báo trên màn hình.
 - Nếu máy bật RAM ảo (mở rộng bộ nhớ), ép đầy sẽ ghi xuống bộ nhớ trong khá nhiều. Thỉnh thoảng thử thì không sao, không nên ép liên tục hằng ngày.
 
 ## Cấu trúc mã nguồn
@@ -49,7 +52,7 @@ Chế độ tự điều tốc dựa vào `MemAvailable` trong `/proc/meminfo`. 
 
 ## Build
 
-- **GitHub Actions**: workflow `.github/workflows/build.yml` build bản release cho `arm64-v8a`, chạy test lõi C, và chạy app trên máy ảo Android 13 và 14.
+- **GitHub Actions**: workflow `.github/workflows/build.yml` build bản release, chạy test lõi C, và chạy app trên máy ảo Android 5.0, 10, 11 (bản ARM 32-bit), 13 và 14.
 - **Android Studio**: mở thư mục dự án, cần NDK 26.1.10909125 và CMake 3.22.1.
 - **Dòng lệnh**: JDK 17, Gradle 8.9, rồi `gradle assembleRelease`.
 

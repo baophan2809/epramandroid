@@ -17,6 +17,7 @@
 #include "ramfill.h"
 
 const uint8_t *rf_test_chunk(size_t index, size_t *len);
+void rf_test_parse_meminfo(const char *buf, int64_t *total, int64_t *avail, int64_t *swap_total, int64_t *swap_free);
 
 #define MB ((int64_t)1 << 20)
 
@@ -117,6 +118,29 @@ static void test_auto_limit(void) {
     CHECK(rf_auto_limit(2048 * MB, 900 * MB) > 0, "2 GB device at 900 MB free should throttle");
     CHECK(rf_auto_limit(12 * 1024 * MB, 1300 * MB) > 0, "12 GB device below 12%% should throttle");
     CHECK(rf_auto_limit(12 * 1024 * MB, 1600 * MB) == 0, "12 GB device above 12%% should be unlimited");
+}
+
+static void test_meminfo_parser(void) {
+    printf("meminfo parser\n");
+    int64_t total, avail, st, sf;
+    const char *modern =
+        "MemTotal:        7654321 kB\nMemFree:          123456 kB\nMemAvailable:    2345678 kB\nBuffers:            1111 kB\n"
+        "Cached:          1000000 kB\nSwapCached:        22222 kB\nSwapTotal:       4194300 kB\nSwapFree:        3000000 kB\n";
+    rf_test_parse_meminfo(modern, &total, &avail, &st, &sf);
+    CHECK(total == 7654321LL * 1024, "total %lld", (long long)total);
+    CHECK(avail == 2345678LL * 1024, "avail %lld", (long long)avail);
+    CHECK(st == 4194300LL * 1024 && sf == 3000000LL * 1024, "swap %lld %lld", (long long)st, (long long)sf);
+
+    /* Pre-3.14 kernels: no MemAvailable, and SwapCached must not be mistaken for Cached. */
+    const char *old =
+        "MemTotal:        2000000 kB\nMemFree:          300000 kB\nBuffers:           10000 kB\n"
+        "Cached:           500000 kB\nSwapCached:        77777 kB\nSwapTotal:             0 kB\nSwapFree:              0 kB\n";
+    rf_test_parse_meminfo(old, &total, &avail, &st, &sf);
+    CHECK(avail == (300000LL + 500000 + 10000) * 1024, "fallback avail %lld", (long long)avail);
+    CHECK(st == 0 && sf == 0, "swap %lld %lld", (long long)st, (long long)sf);
+
+    rf_test_parse_meminfo("garbage", &total, &avail, &st, &sf);
+    CHECK(total == -1 && avail == -1, "garbage should stay unknown");
 }
 
 static void test_fill_exact(int64_t base_rss) {
@@ -256,6 +280,10 @@ static void test_auto_runs(int64_t base_rss) {
     CHECK(RSS_NEAR(rss_bytes() - base_rss, 0, 8 * MB), "rss not back to baseline");
 }
 
+static void *stress_thread_noop(void *arg) {
+    return arg;
+}
+
 static void *stress_thread(void *arg) {
     unsigned seed = (unsigned)(uintptr_t)arg;
     double t0 = now_s();
@@ -302,6 +330,40 @@ static void test_stress(int64_t base_rss) {
     CHECK(stats().filled_bytes == 0, "filled not zero");
 }
 
+/*
+ * 32-bit builds only: fill until the address space is gone. The run must stop on
+ * its own, report the failure, and leave enough room to keep working afterwards.
+ */
+static void test_address_space_limit(int64_t base_rss) {
+    if (sizeof(void *) != 4) return;
+    printf("32-bit address space limit\n");
+    CHECK(rf_start(-1, RF_SPEED_FULL, 0, RF_DATA_TOUCH, 2) == 0, "start failed");
+    double t0 = now_s();
+    while (stats().running && now_s() - t0 < 120) msleep(20);
+    rf_stop();
+    rf_stats s = stats();
+    printf("  stopped at %lld MB, alloc_failed=%lld\n", (long long)(s.filled_bytes / MB), (long long)s.alloc_failed);
+    CHECK(!s.running, "still running");
+    CHECK(s.alloc_failed == 1, "alloc_failed should be set");
+    CHECK(s.filled_bytes > 1024 * MB && s.filled_bytes < 4096 * MB, "filled %lld MB", (long long)(s.filled_bytes / MB));
+    /* The reserve was handed back, so ordinary allocations and new threads still work. */
+    void *room = malloc(64 * MB);
+    CHECK(room != NULL, "no address space left for the rest of the process");
+    free(room);
+    pthread_t th;
+    int rc = pthread_create(&th, NULL, stress_thread_noop, NULL);
+    CHECK(rc == 0, "cannot create a thread after the limit");
+    if (rc == 0) pthread_join(th, NULL);
+    rf_free_all();
+    CHECK(stats().filled_bytes == 0, "filled not zero");
+    CHECK(RSS_NEAR(rss_bytes() - base_rss, 0, 16 * MB), "rss not back to baseline");
+    /* A second run must work again after the release. */
+    CHECK(rf_start(64 * MB, RF_SPEED_FULL, 0, RF_DATA_RANDOM, 2) == 0, "restart failed");
+    wait_idle(30);
+    CHECK(stats().filled_bytes == 64 * MB && !stats().alloc_failed, "restart did not fill");
+    rf_free_all();
+}
+
 /* A child fills until it is killed with SIGKILL; the progress file must reflect how far it got. */
 static void test_killed_progress(void) {
     printf("progress file survives SIGKILL\n");
@@ -333,6 +395,7 @@ int main(void) {
     rf_init(g_dir);
 
     test_auto_limit();
+    test_meminfo_parser();
     test_killed_progress();
 
     int64_t base = rss_bytes();
@@ -344,6 +407,7 @@ int main(void) {
     test_free(base);
     test_auto_runs(base);
     test_stress(base);
+    test_address_space_limit(base);
 
     printf("\n%d checks, %d failed\n", g_checks, g_failed);
     return g_failed ? 1 : 0;

@@ -37,13 +37,16 @@ class FillService : Service() {
     }
 
     private fun buildNotification(): Notification {
-        val manager = getSystemService(Context.NOTIFICATION_SERVICE) as NotificationManager
-        if (manager.getNotificationChannel(CHANNEL_ID) == null) {
-            manager.createNotificationChannel(
-                NotificationChannel(CHANNEL_ID, "Đang giữ RAM", NotificationManager.IMPORTANCE_LOW)
-            )
+        if (Build.VERSION.SDK_INT >= 26) {
+            val manager = getSystemService(Context.NOTIFICATION_SERVICE) as NotificationManager
+            if (manager.getNotificationChannel(CHANNEL_ID) == null) {
+                manager.createNotificationChannel(
+                    NotificationChannel(CHANNEL_ID, "Đang giữ RAM", NotificationManager.IMPORTANCE_LOW)
+                )
+            }
         }
-        val immutable = PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT
+        val immutable = PendingIntent.FLAG_UPDATE_CURRENT or
+            (if (Build.VERSION.SDK_INT >= 23) PendingIntent.FLAG_IMMUTABLE else 0)
         val open = PendingIntent.getActivity(this, 0, Intent(this, MainActivity::class.java), immutable)
         val release = PendingIntent.getService(
             this, 1, Intent(this, FillService::class.java).setAction(ACTION_RELEASE), immutable
@@ -54,6 +57,7 @@ class FillService : Service() {
             .setContentText("Chạm để mở app, hoặc bấm Giải phóng để trả lại RAM.")
             .setContentIntent(open)
             .setOngoing(true)
+            .setPriority(NotificationCompat.PRIORITY_LOW)
             .addAction(0, "Giải phóng", release)
             .build()
     }

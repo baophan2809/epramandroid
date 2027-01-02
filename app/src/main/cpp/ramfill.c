@@ -86,6 +86,16 @@ static int g_nthreads;
 static int g_have_monitor;
 
 static size_t g_page = 4096;
+
+/*
+ * A 32-bit process can run out of address space long before the device runs out
+ * of memory. A block of address space (no memory behind it) is set aside up
+ * front and handed back the moment a mapping fails, so the rest of the app still
+ * has room for thread stacks and heap growth.
+ */
+#define RF_VA_RESERVE_BYTES ((size_t)192 << 20)
+static pthread_mutex_t g_reserve_mu = PTHREAD_MUTEX_INITIALIZER;
+static void *g_va_reserve = MAP_FAILED;
 static int g_meminfo_fd = -1;
 static int g_progress_fd = -1;
 static int g_log_fd = -1;
@@ -116,6 +126,23 @@ typedef struct {
     int64_t total, avail, swap_total, swap_free;
 } rf_meminfo;
 
+/*
+ * Fills *m from the text of /proc/meminfo. Kernels older than 3.14 have no
+ * MemAvailable line, so it is approximated there as free memory plus page cache.
+ */
+static void parse_meminfo(const char *buf, rf_meminfo *m) {
+    m->total = meminfo_field(buf, "MemTotal:");
+    m->avail = meminfo_field(buf, "MemAvailable:");
+    m->swap_total = meminfo_field(buf, "SwapTotal:");
+    m->swap_free = meminfo_field(buf, "SwapFree:");
+    if (m->avail < 0) {
+        int64_t free_kb = meminfo_field(buf, "MemFree:");
+        int64_t cached = meminfo_field(buf, "\nCached:");
+        int64_t buffers = meminfo_field(buf, "Buffers:");
+        if (free_kb >= 0) m->avail = free_kb + (cached > 0 ? cached : 0) + (buffers > 0 ? buffers : 0);
+    }
+}
+
 static void read_meminfo(rf_meminfo *m) {
     char buf[4096];
     m->total = m->avail = m->swap_total = m->swap_free = -1;
@@ -123,10 +150,7 @@ static void read_meminfo(rf_meminfo *m) {
         ssize_t n = pread(g_meminfo_fd, buf, sizeof(buf) - 1, 0);
         if (n > 0) {
             buf[n] = 0;
-            m->total = meminfo_field(buf, "MemTotal:");
-            m->avail = meminfo_field(buf, "MemAvailable:");
-            m->swap_total = meminfo_field(buf, "SwapTotal:");
-            m->swap_free = meminfo_field(buf, "SwapFree:");
+            parse_meminfo(buf, m);
         }
     }
     if (m->total <= 0) m->total = atomic_load(&g_hint_total);
@@ -212,6 +236,32 @@ static void pace(size_t n) {
     }
 }
 
+/* ---------- address-space reserve (32-bit only) ---------- */
+
+static void va_reserve_acquire(void) {
+    if (sizeof(void *) > 4) return;
+    pthread_mutex_lock(&g_reserve_mu);
+    if (g_va_reserve == MAP_FAILED) {
+        g_va_reserve = mmap(NULL, RF_VA_RESERVE_BYTES, PROT_NONE, MAP_PRIVATE | MAP_ANONYMOUS | MAP_NORESERVE, -1, 0);
+    }
+    pthread_mutex_unlock(&g_reserve_mu);
+}
+
+static void va_reserve_release(void) {
+    pthread_mutex_lock(&g_reserve_mu);
+    if (g_va_reserve != MAP_FAILED) {
+        munmap(g_va_reserve, RF_VA_RESERVE_BYTES);
+        g_va_reserve = MAP_FAILED;
+    }
+    pthread_mutex_unlock(&g_reserve_mu);
+}
+
+/* Called by a worker when the kernel refuses a mapping. */
+static void on_alloc_failed(void) {
+    atomic_store(&g_alloc_failed, 1);
+    va_reserve_release();
+}
+
 /* ---------- filling ---------- */
 
 static inline void fill_random(uint8_t *p, size_t n, uint64_t *state) {
@@ -284,14 +334,14 @@ static void *worker(void *arg) {
         uint8_t *p = mmap(NULL, (size_t)want, PROT_READ | PROT_WRITE, MAP_PRIVATE | MAP_ANONYMOUS, -1, 0);
         if (p == MAP_FAILED) {
             atomic_fetch_sub(&g_reserved, want);
-            atomic_store(&g_alloc_failed, 1);
+            on_alloc_failed();
             break;
         }
         long idx = add_chunk(p, (size_t)want);
         if (idx < 0) {
             munmap(p, (size_t)want);
             atomic_fetch_sub(&g_reserved, want);
-            atomic_store(&g_alloc_failed, 1);
+            on_alloc_failed();
             break;
         }
 
@@ -460,6 +510,7 @@ int rf_start(int64_t add_bytes, int speed_mode, int64_t manual_bps, int data_mod
     atomic_store(&g_target, target);
     atomic_store(&g_cancel, 0);
     atomic_store(&g_alloc_failed, 0);
+    va_reserve_acquire();
 
     pthread_mutex_lock(&g_pace_mu);
     g_speed_mode = speed_mode;
@@ -570,6 +621,16 @@ void rf_set_avail_hint(int64_t avail_bytes, int64_t total_bytes) {
 }
 
 #ifdef RAMFILL_TESTING
+/* Test hook: runs the /proc/meminfo parser on a caller-supplied buffer. */
+void rf_test_parse_meminfo(const char *buf, int64_t *total, int64_t *avail, int64_t *swap_total, int64_t *swap_free) {
+    rf_meminfo m;
+    parse_meminfo(buf, &m);
+    *total = m.total;
+    *avail = m.avail;
+    *swap_total = m.swap_total;
+    *swap_free = m.swap_free;
+}
+
 /* Test hook: exposes a chunk so the harness can inspect what was written. */
 const uint8_t *rf_test_chunk(size_t index, size_t *len) {
     const uint8_t *p = NULL;

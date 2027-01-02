@@ -241,7 +241,12 @@ private fun statusLine(s: Snapshot): String = when {
         val limit = if (s.limitBps > 0) "giới hạn ${Fmt.rate(s.limitBps)}" else "không giới hạn"
         "Đang ép ${Fmt.rate(s.speedBps)} · $limit"
     }
-    s.allocFailed -> "Hệ thống không cấp thêm bộ nhớ được"
+    s.allocFailed ->
+        if (FillEngine.is64Bit) {
+            "Hệ thống không cấp thêm bộ nhớ được"
+        } else {
+            "Đã chạm giới hạn của app 32-bit, không xin thêm được"
+        }
     s.filled > 0 -> "Đang giữ · ép mất ${Fmt.duration(s.activeMs)}"
     else -> "Chưa ép gì"
 }
@@ -601,7 +606,8 @@ private fun copyReport(context: Context) {
 @Composable
 private fun Footer() {
     Text(
-        "Ép RAM ${BuildConfig.VERSION_NAME} · ${Build.MODEL} · Android ${Build.VERSION.RELEASE} · ${FillEngine.cpuCount} nhân",
+        "Ép RAM ${BuildConfig.VERSION_NAME} · ${Build.MODEL} · Android ${Build.VERSION.RELEASE} · " +
+            "${FillEngine.cpuCount} nhân · ${FillEngine.bitsLabel()}",
         color = Palette.Muted,
         fontSize = 12.sp,
         modifier = Modifier.padding(horizontal = 4.dp),

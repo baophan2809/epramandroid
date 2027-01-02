@@ -80,6 +80,17 @@ object FillEngine {
 
     val cpuCount: Int = Runtime.getRuntime().availableProcessors().coerceIn(1, 16)
 
+    /** Whether this process is 64-bit. A 32-bit build can only address about 3 GB, whatever the device has. */
+    val is64Bit: Boolean = if (Build.VERSION.SDK_INT >= 23) {
+        android.os.Process.is64Bit()
+    } else {
+        (System.getProperty("os.arch") ?: "").contains("64")
+    }
+
+    /** Name of the native library folder in use (arm64, arm, x86_64, x86). */
+    var abiName: String = ""
+        private set
+
     var snapshot by mutableStateOf(Snapshot())
         private set
     var settings by mutableStateOf(Settings())
@@ -100,6 +111,7 @@ object FillEngine {
     private var lastPollAt = 0L
     private var speedEma = 0.0
     private var ticking = false
+    private var frameworkMem = false
     private val ticker = object : Runnable {
         override fun run() {
             if (!ticking) return
@@ -118,6 +130,7 @@ object FillEngine {
         initialized = true
         app = context.applicationContext
         stateDir = File(app.filesDir, "state").apply { mkdirs() }
+        abiName = runCatching { File(app.applicationInfo.nativeLibraryDir).name }.getOrDefault("")
         settings = loadSettings()
         history = loadHistory()
         recoverKilledSession()
@@ -204,8 +217,9 @@ object FillEngine {
         Native.stats(raw)
         var total = raw[Native.MEM_TOTAL]
         var avail = raw[Native.MEM_AVAILABLE]
-        if (total <= 0 || avail < 0) {
-            // /proc/meminfo was not readable: fall back to the framework numbers and hand them to the pacer.
+        if (frameworkMem || total <= 0 || avail < 0) {
+            // /proc/meminfo was not readable: fall back to the framework numbers and keep feeding them to the pacer.
+            frameworkMem = true
             val info = ActivityManager.MemoryInfo()
             (app.getSystemService(Context.ACTIVITY_SERVICE) as ActivityManager).getMemoryInfo(info)
             total = info.totalMem
@@ -404,12 +418,17 @@ object FillEngine {
         return "${Fmt.duration(r.activeMs)} · $speed · ${r.data.label} · ${r.threads} luồng"
     }
 
+    fun bitsLabel(): String {
+        val bits = if (is64Bit) "64-bit" else "32-bit"
+        return if (abiName.isEmpty()) bits else "$bits ($abiName)"
+    }
+
     /** Plain text dump for sharing: device, settings, recent runs and the timeline of the last session. */
     fun buildReport(): String {
         val s = snapshot
         val sb = StringBuilder()
         sb.append("Ép RAM ${BuildConfig.VERSION_NAME}\n")
-        sb.append("Máy: ${Build.MANUFACTURER} ${Build.MODEL} · Android ${Build.VERSION.RELEASE} (API ${Build.VERSION.SDK_INT}) · $cpuCount nhân\n")
+        sb.append("Máy: ${Build.MANUFACTURER} ${Build.MODEL} · Android ${Build.VERSION.RELEASE} (API ${Build.VERSION.SDK_INT}) · $cpuCount nhân · ${bitsLabel()}\n")
         sb.append("RAM: ${Fmt.size(s.memTotal)} · trống ${Fmt.size(s.memAvail)} · swap ${Fmt.size(s.swapTotal)} (còn ${Fmt.size(s.swapFree)})\n")
         val cur = settings
         sb.append("Cài đặt: ${cur.speed.label}")

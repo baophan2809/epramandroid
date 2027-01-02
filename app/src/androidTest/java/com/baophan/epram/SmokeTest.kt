@@ -1,11 +1,8 @@
 package com.baophan.epram
 
 import android.graphics.Bitmap
-import androidx.compose.ui.graphics.asAndroidBitmap
-import androidx.compose.ui.test.captureToImage
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
 import androidx.compose.ui.test.onNodeWithTag
-import androidx.compose.ui.test.onRoot
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollTo
 import androidx.test.ext.junit.runners.AndroidJUnit4
@@ -33,14 +30,17 @@ class SmokeTest {
 
     private fun shot(name: String) {
         rule.waitForIdle()
+        val instrumentation = InstrumentationRegistry.getInstrumentation()
         val prefix = InstrumentationRegistry.getArguments().getString("shotPrefix") ?: ""
-        val dir = File(InstrumentationRegistry.getInstrumentation().targetContext.filesDir, "shots")
+        val dir = File(instrumentation.targetContext.filesDir, "shots")
         dir.mkdirs()
-        val bitmap = rule.onRoot().captureToImage().asAndroidBitmap()
+        // Whole-screen capture; unlike the Compose capture API it also works before Android 8.
+        val bitmap = instrumentation.uiAutomation.takeScreenshot() ?: return
         File(dir, "$prefix$name.png").outputStream().use { bitmap.compress(Bitmap.CompressFormat.PNG, 100, it) }
     }
 
-    private fun waitFor(timeoutMs: Long = 30_000, condition: () -> Boolean) {
+    // Generous: CI emulators render in software, and one job runs the ARM build through binary translation.
+    private fun waitFor(timeoutMs: Long = 120_000, condition: () -> Boolean) {
         rule.waitUntil(timeoutMs) { condition() }
     }
 

@@ -86,7 +86,7 @@ jobs:
           bash tools/native_test/run.sh
 
   emulator:
-    name: Emulator test (API ${{ matrix.api-level }})
+    name: Emulator test (${{ matrix.label }})
     needs: build
     runs-on: ubuntu-latest
     timeout-minutes: 45
@@ -94,11 +94,48 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          # kill-speed: speed mode used for the fill-until-killed stage (0 = auto, 1 = full speed)
-          - api-level: 33
+          # kill-speed: speed mode for the fill-until-killed stage (0 = auto, 1 = full speed).
+          # install-abi: force one ABI from the universal APK; empty = the image's native one.
+          - label: Android 5.0, 32-bit x86
+            api-level: 21
+            arch: x86
+            target: default
+            profile: Nexus 5
+            ram: 2048M
             kill-speed: 0
-          - api-level: 34
+            install-abi: ''
+          - label: Android 10, 32-bit x86
+            api-level: 29
+            arch: x86
+            target: default
+            profile: Nexus 5
+            ram: 2048M
+            kill-speed: 0
+            install-abi: ''
+          - label: Android 11, 32-bit ARM build via translation
+            api-level: 30
+            arch: x86
+            target: google_apis
+            profile: Nexus 5
+            ram: 2048M
             kill-speed: 1
+            install-abi: armeabi-v7a
+          - label: Android 13, x86_64
+            api-level: 33
+            arch: x86_64
+            target: google_apis
+            profile: pixel_c
+            ram: 3072M
+            kill-speed: 0
+            install-abi: ''
+          - label: Android 14, x86_64
+            api-level: 34
+            arch: x86_64
+            target: google_apis
+            profile: pixel_c
+            ram: 3072M
+            kill-speed: 1
+            install-abi: ''
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -125,12 +162,13 @@ jobs:
         uses: reactivecircus/android-emulator-runner@v2
         env:
           KILL_SPEED: ${{ matrix.kill-speed }}
+          INSTALL_ABI: ${{ matrix.install-abi }}
         with:
           api-level: ${{ matrix.api-level }}
-          arch: x86_64
-          target: google_apis
-          profile: pixel_c
-          ram-size: 3072M
+          arch: ${{ matrix.arch }}
+          target: ${{ matrix.target }}
+          profile: ${{ matrix.profile }}
+          ram-size: ${{ matrix.ram }}
           disable-animations: true
           emulator-options: -no-snapshot-save -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none
           script: bash tools/ci/emulator_test.sh

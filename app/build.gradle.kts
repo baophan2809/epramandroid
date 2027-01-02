@@ -15,11 +15,13 @@ android {
 
     defaultConfig {
         applicationId = "com.baophan.epram"
-        minSdk = 26
+        minSdk = 21
         targetSdk = 34
         versionCode = ciVersionCode
         versionName = ciVersionName
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
+        // One universal APK: many budget phones still run a 32-bit Android on a 64-bit chip.
+        ndk { abiFilters += listOf("arm64-v8a", "armeabi-v7a", "x86_64", "x86") }
     }
 
     signingConfigs {
@@ -37,12 +39,9 @@ android {
         release {
             isMinifyEnabled = false
             signingConfig = signingConfigs.getByName("sideload")
-            ndk { abiFilters += listOf("arm64-v8a") }
         }
         debug {
             signingConfig = signingConfigs.getByName("sideload")
-            // x86_64 is only needed for the CI emulator.
-            ndk { abiFilters += listOf("arm64-v8a", "x86_64") }
         }
     }
 
