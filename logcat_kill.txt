@@ -1,0 +1,733 @@
+--------- beginning of main
+01-02 10:50:05.272  2592  2592 D ConfigMonitor: Configuration changed.
+01-02 10:50:05.354  2020  2020 D StatusBar: disable<e i a s b h r c s > disable2<q i n >
+01-02 10:50:05.370  2592  2592 E libprocessgroup: set_timerslack_ns write failed: Operation not permitted
+01-02 10:50:05.403  2592  2592 E libprocessgroup: set_timerslack_ns write failed: Operation not permitted
+01-02 10:50:05.404  2592  2698 D GridBackupTable: Backup table found
+01-02 10:50:05.446  1768  1883 E memtrack: Couldn't load memtrack module
+01-02 10:50:05.446  1768  1883 W android.os.Debug: failed to get memory consumption info: -1
+01-02 10:50:05.522  2592  2698 V GridSizeMigrationTask: Workspace migration completed in 136
+01-02 10:50:05.522  2592  2698 D LoaderTask: loadWorkspace: loading default favorites
+01-02 10:50:05.581  2020  2233 D EGL_emulation: eglMakeCurrent: 0xe4003600: ver 3 0 (tinfo 0xe40009e0)
+01-02 10:50:05.583  1678  1753 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 311296
+01-02 10:50:05.591  2020  2020 W View    : requestLayout() improperly called by com.android.keyguard.AlphaOptimizedLinearLayout{9a2f7ca V.E...... ......ID 8,0-53,66 #7f0a03ef app:id/wifi_group} during layout: running second layout pass
+01-02 10:50:05.591  2020  2020 W View    : requestLayout() improperly called by com.android.keyguard.AlphaOptimizedLinearLayout{21f3d3b V.E...... ......ID 8,0-53,66 #7f0a03ef app:id/wifi_group} during layout: running second layout pass
+01-02 10:50:05.593  2020  2233 D EGL_emulation: eglMakeCurrent: 0xe4003600: ver 3 0 (tinfo 0xe40009e0)
+01-02 10:50:05.598  1678  1753 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 311296
+01-02 10:50:05.621  2592  2592 E libprocessgroup: set_timerslack_ns write failed: Operation not permitted
+01-02 10:50:05.628  1678  1753 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 622592
+01-02 10:50:05.641  2592  2592 E libprocessgroup: set_timerslack_ns write failed: Operation not permitted
+01-02 10:50:05.689  1678  1753 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 36864
+01-02 10:50:05.712  1678  1753 I chatty  : uid=1000(system) HwBinder:1678_3 identical 4 lines
+01-02 10:50:05.714  1678  1753 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 36864
+01-02 10:50:05.720  2020  2233 D EGL_emulation: eglMakeCurrent: 0xe4003600: ver 3 0 (tinfo 0xe40009e0)
+01-02 10:50:05.738  1678  1753 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 622592
+--------- beginning of system
+01-02 10:50:05.762  1768  1879 I WindowManager: Screen frozen for +923ms due to Window{e5ba6c1 u0 StatusBar}
+01-02 10:50:05.814  1768  1877 I DropBoxManagerService: add tag=system_app_strictmode isTagEnabled=true flags=0x2
+01-02 10:50:06.054  2020  2233 D EGL_emulation: eglMakeCurrent: 0xe4003600: ver 3 0 (tinfo 0xe40009e0)
+01-02 10:50:06.070  1678  1753 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 311296
+01-02 10:50:06.075  1678  1753 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 36864
+01-02 10:50:06.134  1678  1753 I chatty  : uid=1000(system) HwBinder:1678_3 identical 4 lines
+01-02 10:50:06.151  1678  1753 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 36864
+01-02 10:50:06.154  2020  2233 D EGL_emulation: eglMakeCurrent: 0xe4003600: ver 3 0 (tinfo 0xe40009e0)
+01-02 10:50:06.160  1678  1753 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 622592
+01-02 10:50:06.206  2020  2233 D EGL_emulation: eglMakeCurrent: 0xe4003600: ver 3 0 (tinfo 0xe40009e0)
+01-02 10:50:05.860  1768  1877 I chatty  : uid=1000(system) android.io identical 3 lines
+01-02 10:50:05.867  1768  1877 I DropBoxManagerService: add tag=system_app_strictmode isTagEnabled=true flags=0x2
+01-02 10:50:06.585  1768  2085 I ActivityManager: Killing 3192:com.android.calendar/u0a111 (adj 985): empty #17
+01-02 10:50:06.588  1768  1883 E memtrack: Couldn't load memtrack module
+01-02 10:50:06.588  1768  1883 W android.os.Debug: failed to get memory consumption info: -1
+01-02 10:50:06.589  1768  1883 E memtrack: Couldn't load memtrack module
+01-02 10:50:06.589  1768  1883 W android.os.Debug: failed to get memory consumption info: -1
+01-02 10:50:06.590  1768  1883 E memtrack: Couldn't load memtrack module
+01-02 10:50:06.591  1768  1883 W android.os.Debug: failed to get memory consumption info: -1
+01-02 10:50:06.591  1768  1883 E memtrack: Couldn't load memtrack module
+01-02 10:50:06.592  1768  1883 W android.os.Debug: failed to get memory consumption info: -1
+01-02 10:50:06.592  1768  1883 E memtrack: Couldn't load memtrack module
+01-02 10:50:06.592  1768  1883 W android.os.Debug: failed to get memory consumption info: -1
+01-02 10:50:06.594  1768  1883 E memtrack: Couldn't load memtrack module
+01-02 10:50:06.594  1768  1883 W android.os.Debug: failed to get memory consumption info: -1
+01-02 10:50:06.595  1768  1883 E memtrack: Couldn't load memtrack module
+01-02 10:50:06.595  1768  1883 W android.os.Debug: failed to get memory consumption info: -1
+01-02 10:50:06.596  1768  1883 E memtrack: Couldn't load memtrack module
+01-02 10:50:06.596  1768  1883 W android.os.Debug: failed to get memory consumption info: -1
+01-02 10:50:06.599  1768  1883 E memtrack: Couldn't load memtrack module
+01-02 10:50:06.599  1768  1883 W android.os.Debug: failed to get memory consumption info: -1
+01-02 10:50:06.600  1768  2486 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+01-02 10:50:06.638  1649  1649 I Zygote  : Process 3192 exited due to signal 9 (Killed)
+01-02 10:50:06.668  1768  1886 I libprocessgroup: Successfully killed process cgroup uid 10111 pid 3192 in 81ms
+01-02 10:50:07.828  1768  1878 I system_server: Explicit concurrent copying GC freed 25770(2152KB) AllocSpace objects, 15(556KB) LOS objects, 42% free, 6336KB/10MB, paused 499us total 19.127ms
+01-02 10:50:08.260  1768  2085 I ActivityManager: Force stopping com.baophan.epram appid=10116 user=0: from pid 3653
+01-02 10:50:08.261  1768  1883 E memtrack: Couldn't load memtrack module
+01-02 10:50:08.261  1768  1883 W android.os.Debug: failed to get memory consumption info: -1
+01-02 10:50:08.264  2255  2255 D CarrierSvcBindHelper: No carrier app for: 0
+01-02 10:50:08.266  1768  1883 E memtrack: Couldn't load memtrack module
+01-02 10:50:08.266  1768  1883 W android.os.Debug: failed to get memory consumption info: -1
+01-02 10:50:08.291  1768  2085 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.baophan.epram/.MainActivity (has extras)} from uid 2000
+01-02 10:50:08.306  1768  2761 W InputReader: Device has associated, but no associated display id.
+01-02 10:50:08.306  1768  2761 I chatty  : uid=1000(system) Binder:1768_E identical 8 lines
+01-02 10:50:08.306  1768  2761 W InputReader: Device has associated, but no associated display id.
+01-02 10:50:08.347  1678  1753 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 8298496
+01-02 10:50:08.379  1768  2761 I ActivityTaskManager: Config changes=20000500 {1.0 310mcc260mnc [en_US] ldltr sw360dp w360dp h568dp 480dpi nrml port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 1920) mAppBounds=Rect(0, 0 - 1080, 1776) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.198}
+01-02 10:50:08.396  1768  2761 I ActivityTaskManager: Override config changes=20000500 {1.0 310mcc260mnc [en_US] ldltr sw360dp w360dp h568dp 480dpi nrml port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 1920) mAppBounds=Rect(0, 0 - 1080, 1776) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.198} for displayId=0
+01-02 10:50:08.404  1768  2761 W InputReader: Device has associated, but no associated display id.
+01-02 10:50:08.404  1768  2761 I chatty  : uid=1000(system) Binder:1768_E identical 8 lines
+01-02 10:50:08.404  1768  2761 W InputReader: Device has associated, but no associated display id.
+01-02 10:50:08.409  1768  1879 E system_server: Invalid ID 0x00000000.
+01-02 10:50:08.434  1649  1649 D Zygote  : Forked child process 3666
+01-02 10:50:08.438  3666  3666 I m.baophan.epra: Late-enabling -Xcheck:jni
+01-02 10:50:08.450  1768  1885 I ActivityManager: Start proc 3666:com.baophan.epram/u0a116 for activity {com.baophan.epram/com.baophan.epram.MainActivity}
+01-02 10:50:08.454  1678  1753 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 8298496
+01-02 10:50:08.459  2592  2758 D EGL_emulation: eglMakeCurrent: 0xe4003360: ver 3 0 (tinfo 0xe40007f0)
+01-02 10:50:08.475  2592  2699 D ConfigMonitor: Available size changed from [Point(1080, 1032), Point(1824, 1776)] to [Point(1080, 1008), Point(1776, 1704)]
+01-02 10:50:08.542  1768  1879 W InputReader: Device has associated, but no associated display id.
+01-02 10:50:08.543  1768  1879 I chatty  : uid=1000(system) android.anim identical 8 lines
+01-02 10:50:08.543  1768  1879 W InputReader: Device has associated, but no associated display id.
+01-02 10:50:08.555  1678  1753 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 8298496
+01-02 10:50:08.616  2020  2233 D EGL_emulation: eglMakeCurrent: 0xe4003600: ver 3 0 (tinfo 0xe40009e0)
+01-02 10:50:08.637  2592  2698 D LoaderTask: loadWorkspace: loading default favorites
+01-02 10:50:08.641  3666  3666 E m.baophan.epra: Unknown bits set in runtime_flags: 0x8000
+01-02 10:50:08.642  3666  3666 W m.baophan.epra: Unexpected CPU variant for X86 using defaults: x86
+01-02 10:50:08.668  1768  1879 I WindowManager: Screen frozen for +361ms due to Window{6a2a3e1 u0 NavigationBar0}
+01-02 10:50:08.725  1768  3665 W InputReader: Device has associated, but no associated display id.
+01-02 10:50:08.725  1768  3665 I chatty  : uid=1000(system) Binder:1768_19 identical 8 lines
+01-02 10:50:08.725  1768  3665 W InputReader: Device has associated, but no associated display id.
+01-02 10:50:08.729  1768  2010 I system_server: Starting a blocking GC Alloc
+01-02 10:50:08.729  1768  2010 I system_server: Starting a blocking GC Alloc
+01-02 10:50:08.736  1768  3665 I system_server: Waiting for a blocking GC Alloc
+01-02 10:50:08.738  1768  2761 I system_server: Waiting for a blocking GC Alloc
+01-02 10:50:08.740  1768  2085 I system_server: Waiting for a blocking GC Alloc
+01-02 10:50:08.763  1768  2010 I system_server: Alloc young concurrent copying GC freed 4514(809KB) AllocSpace objects, 3(60KB) LOS objects, 41% free, 6459KB/10MB, paused 706us total 33.808ms
+01-02 10:50:08.764  1768  3665 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 27.539ms
+01-02 10:50:08.764  1768  3665 I system_server: Starting a blocking GC Alloc
+01-02 10:50:08.764  1768  2761 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 26.594ms
+01-02 10:50:08.764  1768  2761 I system_server: Starting a blocking GC Alloc
+01-02 10:50:08.765  1768  2085 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 24.429ms
+01-02 10:50:08.765  1768  2085 I system_server: Starting a blocking GC Alloc
+01-02 10:50:08.834  2592  2592 E libprocessgroup: set_timerslack_ns write failed: Operation not permitted
+01-02 10:50:08.870  2020  2020 D StatusBar: disable<e i a s b h r c s > disable2<q i n >
+01-02 10:50:08.909  2020  2020 W View    : requestLayout() improperly called by com.android.keyguard.AlphaOptimizedLinearLayout{6336d07 V.E...... ......ID 8,0-53,66 #7f0a03ef app:id/wifi_group} during layout: running second layout pass
+01-02 10:50:08.909  2020  2020 W View    : requestLayout() improperly called by com.android.keyguard.AlphaOptimizedLinearLayout{987be34 V.E...... ......ID 8,0-53,66 #7f0a03ef app:id/wifi_group} during layout: running second layout pass
+01-02 10:50:08.912  2020  2233 D EGL_emulation: eglMakeCurrent: 0xe4003600: ver 3 0 (tinfo 0xe40009e0)
+01-02 10:50:08.936  1678  1753 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 36864
+01-02 10:50:08.953  1678  1678 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 36864
+01-02 10:50:08.961  1678  1678 I chatty  : uid=1000(system) allocator@2.0-s identical 3 lines
+01-02 10:50:08.963  1678  1678 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 36864
+01-02 10:50:08.965  2020  2233 D EGL_emulation: eglMakeCurrent: 0xe4003600: ver 3 0 (tinfo 0xe40009e0)
+01-02 10:50:09.100  2020  2233 I chatty  : uid=10100(com.android.systemui) RenderThread identical 6 lines
+01-02 10:50:09.139  2020  2233 D EGL_emulation: eglMakeCurrent: 0xe4003600: ver 3 0 (tinfo 0xe40009e0)
+01-02 10:50:09.304  1719  1741 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+01-02 10:50:09.306  1719  1741 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+01-02 10:50:09.307  3666  3695 D libEGL  : Emulator has host GPU support, qemu.gles is set to 1.
+01-02 10:50:09.290  3666  3666 W RenderThread: type=1400 audit(0.0:40): avc: denied { write } for name="property_service" dev="tmpfs" ino=261 scontext=u:r:untrusted_app:s0:c116,c256,c512,c768 tcontext=u:object_r:property_socket:s0 tclass=sock_file permissive=0 app=com.baophan.epram
+01-02 10:50:09.308  3666  3695 W libc    : Unable to set property "qemu.gles" to "1": connection failed; errno=13 (Permission denied)
+01-02 10:50:09.323  3666  3695 D libEGL  : loaded /vendor/lib/egl/libEGL_emulation.so
+01-02 10:50:09.325  3666  3695 D libEGL  : loaded /vendor/lib/egl/libGLESv1_CM_emulation.so
+01-02 10:50:09.328  3666  3695 D libEGL  : loaded /vendor/lib/egl/libGLESv2_emulation.so
+01-02 10:50:10.141  3666  3666 W m.baophan.epra: Class androidx.compose.runtime.snapshots.SnapshotStateList failed lock verification and will run slower.
+01-02 10:50:10.141  3666  3666 W m.baophan.epra: Common causes for lock verification issues are non-optimized dex code
+01-02 10:50:10.141  3666  3666 W m.baophan.epra: and incorrect proguard optimizations.
+01-02 10:50:10.374  3666  3692 D HostConnection: HostConnection::get() New Host Connection established 0xdf672210, tid 3692
+01-02 10:50:10.375  3666  3692 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+01-02 10:50:10.396  3666  3692 D EGL_emulation: eglCreateContext: 0xf597eda0: maj 3 min 0 rcv 3
+01-02 10:50:10.398  3666  3692 D EGL_emulation: eglMakeCurrent: 0xf597eda0: ver 3 0 (tinfo 0xf59af320)
+01-02 10:50:10.428  1678  1678 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 8298496
+01-02 10:50:10.430  1552  1552 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@3.0::IMapper/default in either framework or device manifest.
+01-02 10:50:10.430  3666  3692 W Gralloc3: mapper 3.x is not supported
+01-02 10:50:10.446  3666  3692 D HostConnection: createUnique: call
+01-02 10:50:10.447  3666  3692 D HostConnection: HostConnection::get() New Host Connection established 0xdf672350, tid 3692
+01-02 10:50:10.447  3666  3692 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+01-02 10:50:10.447  3666  3692 D eglCodecCommon: allocate: Ask for block of size 0x1000
+01-02 10:50:10.448  3666  3692 D eglCodecCommon: allocate: ioctl allocate returned offset 0x3ff807000 size 0x2000
+01-02 10:50:10.449  1678  1678 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 8298496
+01-02 10:50:10.450  1678  1678 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 8298496
+01-02 10:50:10.487  3666  3692 D EGL_emulation: eglMakeCurrent: 0xf597eda0: ver 3 0 (tinfo 0xf59af320)
+01-02 10:50:10.716  1768  1878 I system_server: Explicit concurrent copying GC freed 5384(434KB) AllocSpace objects, 0(0B) LOS objects, 42% free, 6378KB/10MB, paused 661us total 46.629ms
+01-02 10:50:11.067  3666  3692 I OpenGLRenderer: Davey! duration=1834ms; Flags=1, IntendedVsync=44613939255, Vsync=44813939247, OldestInputEvent=9223372036854775807, NewestInputEvent=0, HandleInputStart=44817107540, AnimationStart=44817163930, PerformTraversalsStart=44817568750, DrawStart=45831643820, SyncQueued=45869348840, SyncStart=45870235970, IssueDrawCommandsStart=45870296510, SwapBuffers=46381519770, FrameCompleted=46449719300, DequeueBufferDuration=50000, QueueBufferDuration=441000, 
+01-02 10:50:11.070  1804  1836 E statsd  : Found dropped events: 1 error -19 last atom tag 83 from uid 10116
+01-02 10:50:11.079  1768  1883 I ActivityTaskManager: Displayed com.baophan.epram/.MainActivity: +2s785ms
+01-02 10:50:11.223  3666  3666 I Choreographer: Skipped 97 frames!  The application may be doing too much work on its main thread.
+01-02 10:50:11.337  3666  3692 I OpenGLRenderer: Davey! duration=1738ms; Flags=1, IntendedVsync=44980616509, Vsync=46597283111, OldestInputEvent=9223372036854775807, NewestInputEvent=0, HandleInputStart=46605409280, AnimationStart=46605439860, PerformTraversalsStart=46654653970, DrawStart=46658551520, SyncQueued=46695158420, SyncStart=46695546060, IssueDrawCommandsStart=46695649300, SwapBuffers=46709402540, FrameCompleted=46719783780, DequeueBufferDuration=31000, QueueBufferDuration=350000, 
+01-02 10:50:12.469  1768  2486 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+01-02 10:50:13.035  1768  2085 I ActivityManager: Killing 3215:com.android.camera2/u0a113 (adj 985): empty #17
+01-02 10:50:13.068  1649  1649 I Zygote  : Process 3215 exited due to signal 9 (Killed)
+01-02 10:50:13.079  1768  1886 I libprocessgroup: Successfully killed process cgroup uid 10113 pid 3215 in 43ms
+01-02 10:50:14.110  1718  1718 E lowmemorykiller: Kill 'com.android.deskclock' (3258), uid 10110, oom_adj 975 to free 60184kB
+01-02 10:50:14.110  1718  1718 I lowmemorykiller: Reclaimed 60184kB, cache(181448kB) and free(116904kB)-reserved(99480kB) below min(184320kB) for oom_adj 950
+01-02 10:50:14.129  1768  2761 I ActivityManager: Process com.android.deskclock (pid 3258) has died: cch+75 CEM 
+01-02 10:50:14.158  1649  1649 I Zygote  : Process 3258 exited due to signal 9 (Killed)
+01-02 10:50:14.161  1718  1718 I lowmemorykiller: 4 memory pressure events were skipped after a kill!
+01-02 10:50:14.161  1718  1718 E lowmemorykiller: Kill 'com.android.contacts' (3237), uid 10102, oom_adj 975 to free 56772kB
+01-02 10:50:14.161  1718  1718 I lowmemorykiller: Reclaimed 56772kB, cache(160764kB) and free(140856kB)-reserved(99480kB) below min(184320kB) for oom_adj 950
+01-02 10:50:14.178  1768  2761 I ActivityManager: Process com.android.contacts (pid 3237) has died: cch+75 CEM 
+01-02 10:50:14.178  1768  1886 I libprocessgroup: Successfully killed process cgroup uid 10110 pid 3258 in 49ms
+01-02 10:50:14.199  1649  1649 I Zygote  : Process 3237 exited due to signal 9 (Killed)
+01-02 10:50:14.216  1718  1718 I lowmemorykiller: 5 memory pressure events were skipped after a kill!
+01-02 10:50:14.217  1718  1718 E lowmemorykiller: Kill 'com.android.managedprovisioning' (2977), uid 10065, oom_adj 965 to free 55580kB
+01-02 10:50:14.217  1718  1718 I lowmemorykiller: Reclaimed 55580kB, cache(160764kB) and free(144584kB)-reserved(99480kB) below min(184320kB) for oom_adj 950
+01-02 10:50:14.218  3666  3688 I m.baophan.epra: Waiting for a blocking GC ProfileSaver
+01-02 10:50:14.232  1768  1886 I libprocessgroup: Successfully killed process cgroup uid 10102 pid 3237 in 53ms
+01-02 10:50:14.238  1768  2761 I ActivityManager: Process com.android.managedprovisioning (pid 2977) has died: cch+65 CEM 
+01-02 10:50:14.241  3666  3688 I m.baophan.epra: WaitForGcToComplete blocked ProfileSaver on ClassLinker for 23.228ms
+01-02 10:50:14.261  1649  1649 I Zygote  : Process 2977 exited due to signal 9 (Killed)
+01-02 10:50:14.271  1718  1718 I lowmemorykiller: 4 memory pressure events were skipped after a kill!
+01-02 10:50:14.272  1718  1718 E lowmemorykiller: Kill 'com.android.dynsystem' (3282), uid 1000, oom_adj 965 to free 50332kB
+01-02 10:50:14.272  1718  1718 I lowmemorykiller: Reclaimed 50332kB, cache(161344kB) and free(144424kB)-reserved(99480kB) below min(184320kB) for oom_adj 950
+01-02 10:50:14.282  1768  1886 I libprocessgroup: Successfully killed process cgroup uid 10065 pid 2977 in 43ms
+01-02 10:50:14.288  1768  3506 I ActivityManager: Process com.android.dynsystem (pid 3282) has died: cch+65 CEM 
+01-02 10:50:14.298  1649  1649 I Zygote  : Process 3282 exited due to signal 9 (Killed)
+01-02 10:50:14.299  1718  1718 I lowmemorykiller: 2 memory pressure events were skipped after a kill!
+01-02 10:50:14.299  1718  1718 E lowmemorykiller: Kill 'com.android.messaging' (3039), uid 10083, oom_adj 955 to free 68976kB
+01-02 10:50:14.299  1718  1718 I lowmemorykiller: Reclaimed 68976kB, cache(161344kB) and free(146548kB)-reserved(99480kB) below min(184320kB) for oom_adj 950
+01-02 10:50:14.318  1768  2085 I ActivityManager: Process com.android.messaging (pid 3039) has died: cch+55 CEM 
+01-02 10:50:14.331  1768  1886 I libprocessgroup: Successfully killed process cgroup uid 1000 pid 3282 in 42ms
+01-02 10:50:14.348  1649  1649 I Zygote  : Process 3039 exited due to signal 9 (Killed)
+01-02 10:50:14.349  1718  1718 I lowmemorykiller: 4 memory pressure events were skipped after a kill!
+01-02 10:50:14.349  1718  1718 E lowmemorykiller: Kill 'com.android.onetimeinitializer' (3373), uid 10096, oom_adj 955 to free 50512kB
+01-02 10:50:14.349  1718  1718 I lowmemorykiller: Reclaimed 50512kB, cache(161344kB) and free(151888kB)-reserved(99480kB) below min(184320kB) for oom_adj 950
+01-02 10:50:14.381  1768  2085 I ActivityManager: Process com.android.onetimeinitializer (pid 3373) has died: cch+55 CEM 
+01-02 10:50:14.389  1649  1649 I Zygote  : Process 3373 exited due to signal 9 (Killed)
+01-02 10:50:14.376  1768  1886 I libprocessgroup: Successfully killed process cgroup uid 10083 pid 3039 in 45ms
+01-02 10:50:14.393  1718  1718 I lowmemorykiller: 3 memory pressure events were skipped after a kill!
+01-02 10:50:14.410  1718  1718 E lowmemorykiller: Kill 'com.android.packageinstaller' (3112), uid 10067, oom_adj 995 to free 50240kB
+01-02 10:50:14.410  1718  1718 I lowmemorykiller: Reclaimed 50240kB, cache(161516kB) and free(152724kB)-reserved(99480kB) below min(184320kB) for oom_adj 950
+01-02 10:50:14.411  1768  2085 I ActivityManager: Process com.android.packageinstaller (pid 3112) has died: cch+95 CEM 
+01-02 10:50:14.413  1768  1886 I libprocessgroup: Successfully killed process cgroup uid 10096 pid 3373 in 2ms
+01-02 10:50:14.441  1649  1649 I Zygote  : Process 3112 exited due to signal 9 (Killed)
+01-02 10:50:14.445  1718  1718 I lowmemorykiller: 2 memory pressure events were skipped after a kill!
+01-02 10:50:14.446  1718  1718 E lowmemorykiller: Kill 'android.process.media' (2807), uid 10058, oom_adj 985 to free 67464kB
+01-02 10:50:14.446  1718  1718 I lowmemorykiller: Reclaimed 67464kB, cache(161516kB) and free(151728kB)-reserved(99480kB) below min(184320kB) for oom_adj 950
+01-02 10:50:14.459  1768  1886 I libprocessgroup: Successfully killed process cgroup uid 10067 pid 3112 in 44ms
+01-02 10:50:14.468  1768  2085 I ActivityManager: Process android.process.media (pid 2807) has died: cch+85 CEM 
+01-02 10:50:14.478  1649  1649 I Zygote  : Process 2807 exited due to signal 9 (Killed)
+01-02 10:50:14.480  1718  1718 I lowmemorykiller: 3 memory pressure events were skipped after a kill!
+01-02 10:50:14.480  1718  1718 E lowmemorykiller: Kill 'com.android.settings' (2297), uid 1000, oom_adj 975 to free 85824kB
+01-02 10:50:14.480  1718  1718 I lowmemorykiller: Reclaimed 85824kB, cache(162916kB) and free(156800kB)-reserved(99480kB) below min(184320kB) for oom_adj 950
+01-02 10:50:14.501  1768  3665 I ActivityManager: Process com.android.settings (pid 2297) has died: cch+75 CEM 
+01-02 10:50:14.503  1768  1878 W ActivityManager: setHasOverlayUi called on unknown pid: 2297
+01-02 10:50:14.508  1768  1886 I libprocessgroup: Successfully killed process cgroup uid 10058 pid 2807 in 39ms
+01-02 10:50:14.528  1649  1649 I Zygote  : Process 2297 exited due to signal 9 (Killed)
+01-02 10:50:14.533  1718  1718 I lowmemorykiller: 4 memory pressure events were skipped after a kill!
+01-02 10:50:14.533  1718  1718 E lowmemorykiller: Kill 'com.android.traceur' (3402), uid 10091, oom_adj 965 to free 53272kB
+01-02 10:50:14.533  1718  1718 I lowmemorykiller: Reclaimed 53272kB, cache(163708kB) and free(172456kB)-reserved(99480kB) below min(184320kB) for oom_adj 950
+01-02 10:50:14.548  1768  1796 I ActivityManager: Process com.android.traceur (pid 3402) has died: cch+65 CEM 
+01-02 10:50:14.550  1768  1886 I libprocessgroup: Successfully killed process cgroup uid 1000 pid 2297 in 42ms
+01-02 10:50:14.558  1649  1649 I Zygote  : Process 3402 exited due to signal 9 (Killed)
+01-02 10:50:14.559  1718  1718 I lowmemorykiller: 2 memory pressure events were skipped after a kill!
+01-02 10:50:14.559  1718  1718 E lowmemorykiller: Kill 'com.android.email' (3302), uid 10105, oom_adj 955 to free 62112kB
+01-02 10:50:14.559  1718  1718 I lowmemorykiller: Reclaimed 62112kB, cache(163708kB) and free(172904kB)-reserved(99480kB) below min(184320kB) for oom_adj 950
+01-02 10:50:14.582  1768  2761 I ActivityManager: Process com.android.email (pid 3302) has died: cch+55 CEM 
+01-02 10:50:14.605  1718  1718 I lowmemorykiller: 3 memory pressure events were skipped after a kill!
+01-02 10:50:14.608  1768  1886 I libprocessgroup: Successfully killed process cgroup uid 10091 pid 3402 in 54ms
+01-02 10:50:14.608  1768  1886 I libprocessgroup: Successfully killed process cgroup uid 10105 pid 3302 in 0ms
+01-02 10:50:14.616  1649  1649 I Zygote  : Process 3302 exited due to signal 9 (Killed)
+01-02 10:50:14.683  3666  3724 D ProfileInstaller: Installing profile for com.baophan.epram
+01-02 10:50:16.091  1768  1982 W AlarmManager: Unrecognized alarm listener com.android.server.wifi.WifiConfigStore$2@7a7f689
+01-02 10:50:16.114  1768  1982 D WifiConfigStore: Writing to stores completed in 22 ms.
+01-02 10:50:16.258  1718  1718 E lowmemorykiller: Kill 'com.android.gallery3d' (3336), uid 10106, oom_adj 945 to free 44840kB
+01-02 10:50:16.258  1718  1718 I lowmemorykiller: Reclaimed 44840kB, cache(93892kB) and free(119536kB)-reserved(99480kB) below min(110592kB) for oom_adj 200
+01-02 10:50:16.258  1718  1718 I lowmemorykiller: Suppressed 64 failed kill reports
+01-02 10:50:16.278  1768  3665 I ActivityManager: Process com.android.gallery3d (pid 3336) has died: cch+45 CEM 
+01-02 10:50:16.288  1649  1649 I Zygote  : Process 3336 exited due to signal 9 (Killed)
+01-02 10:50:16.289  1718  1718 I lowmemorykiller: 2 memory pressure events were skipped after a kill!
+01-02 10:50:16.290  1718  1718 E lowmemorykiller: Kill 'com.android.providers.calendar' (3133), uid 10050, oom_adj 935 to free 38432kB
+01-02 10:50:16.290  1718  1718 I lowmemorykiller: Reclaimed 38432kB, cache(80416kB) and free(139828kB)-reserved(99480kB) below min(92160kB) for oom_adj 100
+01-02 10:50:16.308  1768  3665 I ActivityManager: Process com.android.providers.calendar (pid 3133) has died: cch+35 CEM 
+01-02 10:50:16.319  1649  1649 I Zygote  : Process 3133 exited due to signal 9 (Killed)
+01-02 10:50:16.320  1718  1718 I lowmemorykiller: 2 memory pressure events were skipped after a kill!
+01-02 10:50:16.321  1718  1718 E lowmemorykiller: Kill 'com.android.keychain' (3581), uid 1000, oom_adj 925 to free 34300kB
+01-02 10:50:16.321  1718  1718 I lowmemorykiller: Reclaimed 34300kB, cache(80416kB) and free(142080kB)-reserved(99480kB) below min(92160kB) for oom_adj 100
+01-02 10:50:16.323  1768  1886 I libprocessgroup: Successfully killed process cgroup uid 10106 pid 3336 in 43ms
+01-02 10:50:16.324  1768  1886 I libprocessgroup: Successfully killed process cgroup uid 10050 pid 3133 in 0ms
+01-02 10:50:16.338  1768  3665 I ActivityManager: Process com.android.keychain (pid 3581) has died: cch+25 CEM 
+01-02 10:50:16.348  1649  1649 I Zygote  : Process 3581 exited due to signal 9 (Killed)
+01-02 10:50:16.348  1718  1718 I lowmemorykiller: 2 memory pressure events were skipped after a kill!
+01-02 10:50:16.349  1718  1718 E lowmemorykiller: Kill 'com.android.quicksearchbox' (3010), uid 10104, oom_adj 915 to free 36332kB
+01-02 10:50:16.349  1718  1718 I lowmemorykiller: Reclaimed 36332kB, cache(80416kB) and free(143060kB)-reserved(99480kB) below min(92160kB) for oom_adj 100
+01-02 10:50:16.368  1768  2137 I ActivityManager: Process com.android.quicksearchbox (pid 3010) has died: cch+15 CEM 
+01-02 10:50:16.382  1768  1886 I libprocessgroup: Successfully killed process cgroup uid 1000 pid 3581 in 43ms
+01-02 10:50:16.400  1649  1649 I Zygote  : Process 3010 exited due to signal 9 (Killed)
+01-02 10:50:16.422  1768  1886 I libprocessgroup: Successfully killed process cgroup uid 10104 pid 3010 in 39ms
+01-02 10:50:16.423  1718  1718 I lowmemorykiller: 6 memory pressure events were skipped after a kill!
+01-02 10:50:16.424  1718  1718 E lowmemorykiller: Kill 'com.android.permissioncontroller' (2039), uid 10056, oom_adj 905 to free 42332kB
+01-02 10:50:16.424  1718  1718 I lowmemorykiller: Reclaimed 42332kB, cache(80904kB) and free(142960kB)-reserved(99480kB) below min(92160kB) for oom_adj 100
+01-02 10:50:16.448  1649  1649 I Zygote  : Process 2039 exited due to signal 9 (Killed)
+01-02 10:50:16.448  1768  2761 I ActivityManager: Process com.android.permissioncontroller (pid 2039) has died: cch+5 CEM 
+01-02 10:50:16.448  1768  1886 I libprocessgroup: Successfully killed process cgroup uid 10056 pid 2039 in 0ms
+01-02 10:50:16.449  1718  1718 I lowmemorykiller: 2 memory pressure events were skipped after a kill!
+01-02 10:50:16.449  1718  1718 E lowmemorykiller: Kill 'com.baophan.epram.test' (3457), uid 10117, oom_adj 900 to free 56848kB
+01-02 10:50:16.449  1718  1718 I lowmemorykiller: Reclaimed 56848kB, cache(81320kB) and free(145960kB)-reserved(99480kB) below min(92160kB) for oom_adj 100
+01-02 10:50:16.470  1768  2761 I ActivityManager: Process com.baophan.epram.test (pid 3457) has died: cch CRE 
+01-02 10:50:16.473  1768  1878 W ActivityManager: setHasOverlayUi called on unknown pid: 3457
+01-02 10:50:16.498  1649  1649 I Zygote  : Process 3457 exited due to signal 9 (Killed)
+01-02 10:50:16.503  1718  1718 I lowmemorykiller: 4 memory pressure events were skipped after a kill!
+01-02 10:50:16.503  1718  1718 E lowmemorykiller: Kill 'android.process.acore' (2714), uid 10054, oom_adj 700 to free 50500kB
+01-02 10:50:16.503  1718  1718 I lowmemorykiller: Reclaimed 50500kB, cache(81492kB) and free(164604kB)-reserved(99480kB) below min(92160kB) for oom_adj 100
+01-02 10:50:16.514  1768  1886 I libprocessgroup: Successfully killed process cgroup uid 10117 pid 3457 in 43ms
+01-02 10:50:16.519  1768  1800 I ActivityManager: Process android.process.acore (pid 2714) has died: prev LAST
+01-02 10:50:16.520  1768  2761 D CountryDetector: No listener is left
+01-02 10:50:16.548  1649  1649 I Zygote  : Process 2714 exited due to signal 9 (Killed)
+01-02 10:50:16.550  1718  1718 I lowmemorykiller: 4 memory pressure events were skipped after a kill!
+01-02 10:50:16.551  1718  1718 E lowmemorykiller: Kill 'com.android.dialer' (2924), uid 10098, oom_adj 250 to free 41908kB
+01-02 10:50:16.551  1718  1718 I lowmemorykiller: Reclaimed 41908kB, cache(83344kB) and free(173372kB)-reserved(99480kB) below min(92160kB) for oom_adj 100
+01-02 10:50:16.565  1768  1886 I libprocessgroup: Successfully killed process cgroup uid 10054 pid 2714 in 46ms
+01-02 10:50:16.568  1768  2761 I ActivityManager: Process com.android.dialer (pid 2924) has died: prcl TRNB
+01-02 10:50:16.571  1768  2761 W ActivityManager: Scheduling restart of crashed service com.android.dialer/com.android.voicemail.impl.scheduling.TaskSchedulerJobService in 1000ms
+01-02 10:50:16.589  1649  1649 I Zygote  : Process 2924 exited due to signal 9 (Killed)
+01-02 10:50:16.591  1718  1718 I lowmemorykiller: 3 memory pressure events were skipped after a kill!
+01-02 10:50:16.592  1718  1718 E lowmemorykiller: Kill 'com.android.inputmethod.latin' (2328), uid 10109, oom_adj 200 to free 45940kB
+01-02 10:50:16.592  1718  1718 I lowmemorykiller: Reclaimed 45940kB, cache(87592kB) and free(174204kB)-reserved(99480kB) below min(92160kB) for oom_adj 100
+01-02 10:50:16.613  1768  1886 I libprocessgroup: Successfully killed process cgroup uid 10098 pid 2924 in 44ms
+01-02 10:50:16.614  1768  2761 I ActivityManager: Process com.android.inputmethod.latin (pid 2328) has died: prcp IMPB
+01-02 10:50:16.620  1768  2761 W ActivityManager: Scheduling restart of crashed service com.android.inputmethod.latin/.LatinIME in 1000ms
+01-02 10:50:16.629  1649  1649 I Zygote  : Process 2328 exited due to signal 9 (Killed)
+01-02 10:50:16.643  1718  1718 I lowmemorykiller: 3 memory pressure events were skipped after a kill!
+01-02 10:50:16.644  1718  1718 E lowmemorykiller: Kill 'com.android.launcher3' (2592), uid 10101, oom_adj 100 to free 95552kB
+01-02 10:50:16.644  1718  1718 I lowmemorykiller: Reclaimed 95552kB, cache(89060kB) and free(176328kB)-reserved(99480kB) below min(92160kB) for oom_adj 100
+01-02 10:50:16.660  1768  1768 W InputMethodManagerService: Session failed to close due to remote exception
+01-02 10:50:16.660  1768  1768 W InputMethodManagerService: android.os.DeadObjectException
+01-02 10:50:16.660  1768  1768 W InputMethodManagerService: 	at android.os.BinderProxy.transactNative(Native Method)
+01-02 10:50:16.660  1768  1768 W InputMethodManagerService: 	at android.os.BinderProxy.transact(BinderProxy.java:510)
+01-02 10:50:16.660  1768  1768 W InputMethodManagerService: 	at com.android.internal.view.IInputMethodSession$Stub$Proxy.finishSession(IInputMethodSession.java:419)
+01-02 10:50:16.660  1768  1768 W InputMethodManagerService: 	at com.android.server.inputmethod.InputMethodManagerService.finishSessionLocked(InputMethodManagerService.java:2333)
+01-02 10:50:16.660  1768  1768 W InputMethodManagerService: 	at com.android.server.inputmethod.InputMethodManagerService.clearClientSessionLocked(InputMethodManagerService.java:2324)
+01-02 10:50:16.660  1768  1768 W InputMethodManagerService: 	at com.android.server.inputmethod.InputMethodManagerService.clearCurMethodLocked(InputMethodManagerService.java:2351)
+01-02 10:50:16.660  1768  1768 W InputMethodManagerService: 	at com.android.server.inputmethod.InputMethodManagerService.onServiceDisconnected(InputMethodManagerService.java:2378)
+01-02 10:50:16.660  1768  1768 W InputMethodManagerService: 	at android.app.LoadedApk$ServiceDispatcher.doDeath(LoadedApk.java:1967)
+01-02 10:50:16.660  1768  1768 W InputMethodManagerService: 	at android.app.LoadedApk$ServiceDispatcher$RunConnection.run(LoadedApk.java:1982)
+01-02 10:50:16.660  1768  1768 W InputMethodManagerService: 	at android.os.Handler.handleCallback(Handler.java:883)
+01-02 10:50:16.660  1768  1768 W InputMethodManagerService: 	at android.os.Handler.dispatchMessage(Handler.java:100)
+01-02 10:50:16.660  1768  1768 W InputMethodManagerService: 	at android.os.Looper.loop(Looper.java:214)
+01-02 10:50:16.660  1768  1768 W InputMethodManagerService: 	at com.android.server.SystemServer.run(SystemServer.java:541)
+01-02 10:50:16.660  1768  1768 W InputMethodManagerService: 	at com.android.server.SystemServer.main(SystemServer.java:349)
+01-02 10:50:16.660  1768  1768 W InputMethodManagerService: 	at java.lang.reflect.Method.invoke(Native Method)
+01-02 10:50:16.660  1768  1768 W InputMethodManagerService: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:492)
+01-02 10:50:16.660  1768  1768 W InputMethodManagerService: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:908)
+01-02 10:50:16.666  1768  1886 I libprocessgroup: Successfully killed process cgroup uid 10109 pid 2328 in 49ms
+01-02 10:50:16.679  1768  1966 W InputDispatcher: channel '432b4de com.android.launcher3/com.android.launcher3.Launcher (server)' ~ Consumer closed input channel or an error occurred.  events=0x9
+01-02 10:50:16.680  1768  1966 E InputDispatcher: channel '432b4de com.android.launcher3/com.android.launcher3.Launcher (server)' ~ Channel is unrecoverably broken and will be disposed!
+01-02 10:50:16.680  1768  1966 W InputDispatcher: channel 'recents_animation_input_consumer (server)' ~ Consumer closed input channel or an error occurred.  events=0x9
+01-02 10:50:16.680  1768  1966 E InputDispatcher: channel 'recents_animation_input_consumer (server)' ~ Channel is unrecoverably broken and will be disposed!
+01-02 10:50:16.663  1768  1768 W InputMethodManagerService: Session failed to close due to remote exception
+01-02 10:50:16.663  1768  1768 W InputMethodManagerService: android.os.DeadObjectException
+01-02 10:50:16.663  1768  1768 W InputMethodManagerService: 	at android.os.BinderProxy.transactNative(Native Method)
+01-02 10:50:16.663  1768  1768 W InputMethodManagerService: 	at android.os.BinderProxy.transact(BinderProxy.java:510)
+01-02 10:50:16.663  1768  1768 W InputMethodManagerService: 	at com.android.internal.view.IInputMethodSession$Stub$Proxy.finishSession(IInputMethodSession.java:419)
+01-02 10:50:16.663  1768  1768 W InputMethodManagerService: 	at com.android.server.inputmethod.InputMethodManagerService.finishSessionLocked(InputMethodManagerService.java:2333)
+01-02 10:50:16.663  1768  1768 W InputMethodManagerService: 	at com.android.server.inputmethod.InputMethodManagerService.clearClientSessionLocked(InputMethodManagerService.java:2324)
+01-02 10:50:16.663  1768  1768 W InputMethodManagerService: 	at com.android.server.inputmethod.InputMethodManagerService.clearCurMethodLocked(InputMethodManagerService.java:2351)
+01-02 10:50:16.663  1768  1768 W InputMethodManagerService: 	at com.android.server.inputmethod.InputMethodManagerService.onServiceDisconnected(InputMethodManagerService.java:2378)
+01-02 10:50:16.663  1768  1768 W InputMethodManagerService: 	at android.app.LoadedApk$ServiceDispatcher.doDeath(LoadedApk.java:1967)
+01-02 10:50:16.663  1768  1768 W InputMethodManagerService: 	at android.app.LoadedApk$ServiceDispatcher$RunConnection.run(LoadedApk.java:1982)
+01-02 10:50:16.663  1768  1768 W InputMethodManagerService: 	at android.os.Handler.handleCallback(Handler.java:883)
+01-02 10:50:16.663  1768  1768 W InputMethodManagerService: 	at android.os.Handler.dispatchMessage(Handler.java:100)
+01-02 10:50:16.663  1768  1768 W InputMethodManagerService: 	at android.os.Looper.loop(Looper.java:214)
+01-02 10:50:16.663  1768  1768 W InputMethodManagerService: 	at com.android.server.SystemServer.run(SystemServer.java:541)
+01-02 10:50:16.663  1768  1768 W InputMethodManagerService: 	at com.android.server.SystemServer.main(SystemServer.java:349)
+01-02 10:50:16.663  1768  1768 W InputMethodManagerService: 	at java.lang.reflect.Method.invoke(Native Method)
+01-02 10:50:16.663  1768  1768 W InputMethodManagerService: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:492)
+01-02 10:50:16.663  1768  1768 W InputMethodManagerService: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:908)
+01-02 10:50:16.685  1768  1768 V NotificationListeners: 0 notification listener connection lost: ComponentInfo{com.android.launcher3/com.android.launcher3.notification.NotificationListener}
+01-02 10:50:16.685  1768  3665 I WindowManager: WIN DEATH: Window{432b4de u0 com.android.launcher3/com.android.launcher3.Launcher}
+01-02 10:50:16.686  1768  2687 D NotificationListeners: Removing active service ComponentInfo{com.android.launcher3/com.android.launcher3.notification.NotificationListener}
+01-02 10:50:16.686  1768  3665 W InputDispatcher: Attempted to unregister already unregistered input channel '432b4de com.android.launcher3/com.android.launcher3.Launcher (server)'
+01-02 10:50:16.686  1768  3504 I ActivityManager: Process com.android.launcher3 (pid 2592) has died: vis BFGS
+01-02 10:50:16.688  1649  1649 I Zygote  : Process 2592 exited due to signal 9 (Killed)
+01-02 10:50:16.689  1768  1886 I libprocessgroup: Successfully killed process cgroup uid 10101 pid 2592 in 0ms
+01-02 10:50:16.691  1768  3504 W ActivityManager: Scheduling restart of crashed service com.android.launcher3/.notification.NotificationListener in 10929ms
+01-02 10:50:16.691  1768  3506 W InputDispatcher: Attempted to unregister already unregistered input channel 'recents_animation_input_consumer (server)'
+01-02 10:50:16.692  1768  3504 W ActivityManager: Scheduling restart of crashed service com.android.launcher3/com.android.quickstep.TouchInteractionService in 20928ms
+01-02 10:50:16.692  1718  1718 I lowmemorykiller: 4 memory pressure events were skipped after a kill!
+01-02 10:50:16.694  1768  1878 W ActivityManager: setHasOverlayUi called on unknown pid: 2592
+01-02 10:50:16.749  1678  1678 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 36864
+01-02 10:50:16.755  2020  2456 D HostConnection: HostConnection::get() New Host Connection established 0xe4044400, tid 2456
+01-02 10:50:16.755  1649  1649 D Zygote  : Forked child process 3746
+01-02 10:50:16.757  1768  1885 I ActivityManager: Start proc 3746:com.android.launcher3/u0a101 for service {com.android.launcher3/com.android.quickstep.TouchInteractionService}
+01-02 10:50:16.758  2020  2456 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+01-02 10:50:16.759  2020  2456 D EGL_emulation: eglCreateContext: 0xe4003900: maj 3 min 0 rcv 3
+01-02 10:50:16.760  2020  2456 D EGL_emulation: eglMakeCurrent: 0xe4003900: ver 3 0 (tinfo 0xcb09aae0)
+01-02 10:50:16.761  3746  3746 W droid.launcher: Unexpected CPU variant for X86 using defaults: x86
+01-02 10:50:16.767  1678  1678 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 36864
+01-02 10:50:16.771  1678  1678 I chatty  : uid=1000(system) allocator@2.0-s identical 3 lines
+01-02 10:50:16.772  1678  1678 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 36864
+01-02 10:50:16.774  2020  2233 D EGL_emulation: eglMakeCurrent: 0xe4003600: ver 3 0 (tinfo 0xe40009e0)
+01-02 10:50:16.887  3746  3746 I droid.launcher: The ClassLoaderContext is a special shared library.
+01-02 10:50:16.927  3746  3746 D TouchInteractionService: Touch service connected
+01-02 10:50:16.931  1768  1768 V NotificationListeners: 0 notification listener service connected: ComponentInfo{com.android.launcher3/com.android.launcher3.notification.NotificationListener}
+01-02 10:50:16.941  1678  1678 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 36864
+01-02 10:50:16.970  1678  1678 I chatty  : uid=1000(system) allocator@2.0-s identical 4 lines
+01-02 10:50:16.973  1678  1678 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 36864
+01-02 10:50:17.642  1649  1649 D Zygote  : Forked child process 3776
+01-02 10:50:17.644  1768  1885 I ActivityManager: Start proc 3776:com.android.inputmethod.latin/u0a109 for service {com.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME}
+01-02 10:50:17.706  3776  3776 W putmethod.lati: Unexpected CPU variant for X86 using defaults: x86
+01-02 10:50:17.718  1718  1718 I lowmemorykiller: Reclaimed 0kB, cache(129284kB) and free(103660kB)-reserved(99480kB) below min(147456kB) for oom_adj 900
+01-02 10:50:17.718  1718  1718 I lowmemorykiller: Suppressed 71 failed kill reports
+01-02 10:50:17.723  1768  1883 E memtrack: Couldn't load memtrack module
+01-02 10:50:17.725  1768  1883 W android.os.Debug: failed to get memory consumption info: -1
+01-02 10:50:17.725  3776  3776 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.hidl.base-V1.0-java.jar
+01-02 10:50:17.725  3776  3776 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.hidl.manager-V1.0-java.jar
+01-02 10:50:17.725  3776  3776 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.hidl.base-V1.0-java.jar
+01-02 10:50:17.728  3776  3776 I putmethod.lati: The ClassLoaderContext is a special shared library.
+01-02 10:50:17.749  3776  3776 I LatinIME: Hardware accelerated drawing: true
+01-02 10:50:17.780  3776  3776 W InputAttributes: No editor info for this field. Bug?
+01-02 10:50:17.797  3776  3797 I LatinIME:LogUtils: Dictionary info: dictionary = UserHistoryDictionary.en_US ; version = 1798887017 ; date = ?
+01-02 10:50:17.798  3776  3797 I LatinIME:LogUtils: Dictionary info: dictionary = userunigram.en_US ; version = 1798887017 ; date = ?
+01-02 10:50:17.818  1649  1649 D Zygote  : Forked child process 3799
+01-02 10:50:17.819  1768  1885 I ActivityManager: Start proc 3799:android.process.acore/u0a54 for content provider {com.android.providers.userdictionary/com.android.providers.userdictionary.UserDictionaryProvider}
+01-02 10:50:17.822  3799  3799 W d.process.acor: Unexpected CPU variant for X86 using defaults: x86
+01-02 10:50:17.872  3799  3799 I d.process.acor: The ClassLoaderContext is a special shared library.
+01-02 10:50:17.880  3799  3799 I chatty  : uid=10054(com.android.calllogbackup) android.process.acore identical 1 line
+01-02 10:50:17.886  3799  3799 I d.process.acor: The ClassLoaderContext is a special shared library.
+01-02 10:50:17.888  3799  3799 I ContactsPerf: VoicemailContentProvider.onCreate start
+01-02 10:50:17.898  3799  3799 I ContactsPerf: VoicemailContentProvider.onCreate finish
+01-02 10:50:17.915  1768  2639 D CountryDetector: The first listener is added
+01-02 10:50:17.915  3799  3799 I ContactsDatabaseHelper: updateUseStrictPhoneNumberComparison: US
+01-02 10:50:17.916  3799  3799 D ActivityThread: Loading provider contacts;com.android.contacts: com.android.providers.contacts.ContactsProvider2
+01-02 10:50:17.952  3799  3822 D ContactsDatabaseHelper: WAL enabled for contacts2.db: true
+01-02 10:50:17.982  3776  3797 I LatinIME:LogUtils: Dictionary info: dictionary = main:en ; version = 54 ; date = 1414726273
+01-02 10:50:18.079  3799  3821 I ContactLocale: AddressBook Labels [[en_US]]: […, A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Q, R, S, T, U, V, W, X, Y, Z, Α, Β, Γ, Δ, Ε, Ζ, Η, Θ, Ι, Κ, Λ, Μ, Ν, Ξ, Ο, Π, Ρ, Σ, Τ, Υ, Φ, Χ, Ψ, Ω, …, А, Б, В, Г, Д, Ђ, Е, Є, Ж, З, И, І, Й, Ј, К, Л, Љ, М, Н, Њ, О, П, Р, С, Т, Ћ, У, Ф, Х, Ц, Ч, Џ, Ш, Щ, Ю, Я, …, א, ב, ג, ד, ה, ו, ז, ח, ט, י, כ, ל, מ, נ, ס, ע, פ, צ, ק, ר, ש, ת, …, ا, ب, ت, ث, ج, ح, خ, د, ذ, ر, ز, س, ش, ص, ض, ط, ظ, ع, غ, ف, ق, ك, ل, م, ن, ه, و, ي, …, ก, ข, ฃ, ค, ฅ, ฆ, ง, จ, ฉ, ช, ซ, ฌ, ญ, ฎ, ฏ, ฐ, ฑ, ฒ, ณ, ด, ต, ถ, ท, ธ, น, บ, ป, ผ, ฝ, พ, ฟ, ภ, ม, ย, ร, ฤ, ล, ฦ, ว, ศ, ษ, ส, ห, ฬ, อ, ฮ, …, ㄱ, ㄴ, ㄷ, ㄹ, ㅁ, ㅂ, ㅅ, ㅇ, ㅈ, ㅊ, ㅋ, ㅌ, ㅍ, ㅎ, …, あ, か, さ, た, な, は, ま, や, ら, わ, #, …]
+01-02 10:50:18.102  3799  3821 D ContactsDatabaseHelper: WAL enabled for profile.db: false
+01-02 10:50:18.158  3799  3821 I ContactDirectoryManager: deleted 0 stale rows which don't have any relevant directory
+01-02 10:50:18.158  3799  3821 I ContactDirectoryManager: Discovered 0 contact directories in 3ms
+01-02 10:50:18.159  3799  3822 I ContactDirectoryManager: deleted 0 stale rows which don't have any relevant directory
+01-02 10:50:18.159  3799  3822 I ContactDirectoryManager: Discovered 0 contact directories in 2ms
+01-02 10:50:18.719  1718  1718 I lowmemorykiller: Reclaimed 0kB, cache(134472kB) and free(105812kB)-reserved(99480kB) below min(147456kB) for oom_adj 900
+01-02 10:50:18.719  1718  1718 I lowmemorykiller: Suppressed 95 failed kill reports
+01-02 10:50:19.002  1768  1883 E memtrack: Couldn't load memtrack module
+01-02 10:50:19.002  1768  1883 W android.os.Debug: failed to get memory consumption info: -1
+01-02 10:50:19.010  1718  1718 E lowmemorykiller: Kill 'android.process.acore' (3799), uid 10054, oom_adj 700 to free 82476kB
+01-02 10:50:19.010  1718  1718 I lowmemorykiller: Reclaimed 82476kB, cache(124740kB) and free(101060kB)-reserved(99480kB) below min(129024kB) for oom_adj 250
+01-02 10:50:19.010  1718  1718 I lowmemorykiller: Suppressed 15 failed kill reports
+01-02 10:50:19.034  1768  3745 I ActivityManager: Process android.process.acore (pid 3799) has died: prev LAST
+01-02 10:50:19.035  1768  2572 D CountryDetector: No listener is left
+01-02 10:50:19.048  1649  1649 I Zygote  : Process 3799 exited due to signal 9 (Killed)
+01-02 10:50:19.050  1718  1718 I lowmemorykiller: 3 memory pressure events were skipped after a kill!
+01-02 10:50:19.080  1768  1886 I libprocessgroup: Successfully killed process cgroup uid 10054 pid 3799 in 42ms
+01-02 10:50:19.279  1718  1718 E libprocessgroup: set_timerslack_ns write failed: No such process
+01-02 10:50:19.279  1718  1718 E lowmemorykiller: Kill 'com.android.inputmethod.latin' (3776), uid 10109, oom_adj 200 to free 82552kB
+01-02 10:50:19.279  1718  1718 I lowmemorykiller: Reclaimed 82552kB, cache(109972kB) and free(96680kB)-reserved(99480kB) below min(110592kB) for oom_adj 200
+01-02 10:50:19.279  1718  1718 I lowmemorykiller: Suppressed 20 failed kill reports
+01-02 10:50:19.298  1768  3482 I ActivityManager: Process com.android.inputmethod.latin (pid 3776) has died: prcp IMPB
+01-02 10:50:19.299  1768  3482 W ActivityManager: Scheduling restart of crashed service com.android.inputmethod.latin/.LatinIME in 4000ms
+01-02 10:50:19.308  1768  1768 W InputMethodManagerService: Session failed to close due to remote exception
+01-02 10:50:19.308  1768  1768 W InputMethodManagerService: android.os.DeadObjectException
+01-02 10:50:19.308  1768  1768 W InputMethodManagerService: 	at android.os.BinderProxy.transactNative(Native Method)
+01-02 10:50:19.308  1768  1768 W InputMethodManagerService: 	at android.os.BinderProxy.transact(BinderProxy.java:510)
+01-02 10:50:19.308  1768  1768 W InputMethodManagerService: 	at com.android.internal.view.IInputMethodSession$Stub$Proxy.finishSession(IInputMethodSession.java:419)
+01-02 10:50:19.308  1768  1768 W InputMethodManagerService: 	at com.android.server.inputmethod.InputMethodManagerService.finishSessionLocked(InputMethodManagerService.java:2333)
+01-02 10:50:19.308  1768  1768 W InputMethodManagerService: 	at com.android.server.inputmethod.InputMethodManagerService.clearClientSessionLocked(InputMethodManagerService.java:2324)
+01-02 10:50:19.308  1768  1768 W InputMethodManagerService: 	at com.android.server.inputmethod.InputMethodManagerService.clearCurMethodLocked(InputMethodManagerService.java:2351)
+01-02 10:50:19.308  1768  1768 W InputMethodManagerService: 	at com.android.server.inputmethod.InputMethodManagerService.onServiceDisconnected(InputMethodManagerService.java:2378)
+01-02 10:50:19.308  1768  1768 W InputMethodManagerService: 	at android.app.LoadedApk$ServiceDispatcher.doDeath(LoadedApk.java:1967)
+01-02 10:50:19.308  1768  1768 W InputMethodManagerService: 	at android.app.LoadedApk$ServiceDispatcher$RunConnection.run(LoadedApk.java:1982)
+01-02 10:50:19.308  1768  1768 W InputMethodManagerService: 	at android.os.Handler.handleCallback(Handler.java:883)
+01-02 10:50:19.308  1768  1768 W InputMethodManagerService: 	at android.os.Handler.dispatchMessage(Handler.java:100)
+01-02 10:50:19.308  1768  1768 W InputMethodManagerService: 	at android.os.Looper.loop(Looper.java:214)
+01-02 10:50:19.308  1768  1768 W InputMethodManagerService: 	at com.android.server.SystemServer.run(SystemServer.java:541)
+01-02 10:50:19.308  1768  1768 W InputMethodManagerService: 	at com.android.server.SystemServer.main(SystemServer.java:349)
+01-02 10:50:19.308  1768  1768 W InputMethodManagerService: 	at java.lang.reflect.Method.invoke(Native Method)
+01-02 10:50:19.308  1768  1768 W InputMethodManagerService: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:492)
+01-02 10:50:19.308  1768  1768 W InputMethodManagerService: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:908)
+01-02 10:50:19.318  1649  1649 I Zygote  : Process 3776 exited due to signal 9 (Killed)
+01-02 10:50:19.320  1718  1718 I lowmemorykiller: 3 memory pressure events were skipped after a kill!
+01-02 10:50:19.340  1768  1886 I libprocessgroup: Successfully killed process cgroup uid 10109 pid 3776 in 41ms
+01-02 10:50:19.551  1718  1718 E lowmemorykiller: Kill 'com.android.launcher3' (3746), uid 10101, oom_adj 100 to free 61588kB
+01-02 10:50:19.551  1718  1718 I lowmemorykiller: Reclaimed 61588kB, cache(91156kB) and free(93984kB)-reserved(99480kB) below min(92160kB) for oom_adj 100
+01-02 10:50:19.551  1718  1718 I lowmemorykiller: Suppressed 24 failed kill reports
+01-02 10:50:19.568  1768  1768 V NotificationListeners: 0 notification listener connection lost: ComponentInfo{com.android.launcher3/com.android.launcher3.notification.NotificationListener}
+01-02 10:50:19.568  1768  3832 I ActivityManager: Process com.android.launcher3 (pid 3746) has died: vis BFGS
+01-02 10:50:19.569  1768  1966 W InputDispatcher: channel 'recents_animation_input_consumer (server)' ~ Consumer closed input channel or an error occurred.  events=0x9
+01-02 10:50:19.569  1768  1966 E InputDispatcher: channel 'recents_animation_input_consumer (server)' ~ Channel is unrecoverably broken and will be disposed!
+01-02 10:50:19.569  1768  3832 W ActivityManager: Scheduling restart of crashed service com.android.launcher3/.notification.NotificationListener in 43716ms
+01-02 10:50:19.569  1768  3482 D NotificationListeners: Removing active service ComponentInfo{com.android.launcher3/com.android.launcher3.notification.NotificationListener}
+01-02 10:50:19.570  1768  2540 W InputDispatcher: Attempted to unregister already unregistered input channel 'recents_animation_input_consumer (server)'
+01-02 10:50:19.571  1768  3832 W ActivityManager: Scheduling restart of crashed service com.android.launcher3/com.android.quickstep.TouchInteractionService in 13728ms
+01-02 10:50:19.581  1649  1649 I Zygote  : Process 3746 exited due to signal 9 (Killed)
+01-02 10:50:19.587  1718  1718 I lowmemorykiller: 2 memory pressure events were skipped after a kill!
+01-02 10:50:19.615  1768  1886 I libprocessgroup: Successfully killed process cgroup uid 10101 pid 3746 in 46ms
+01-02 10:50:19.615  1649  1649 D Zygote  : Forked child process 3833
+01-02 10:50:19.623  1768  1885 I ActivityManager: Start proc 3833:com.android.launcher3/u0a101 for service {com.android.launcher3/com.android.quickstep.TouchInteractionService}
+01-02 10:50:19.675  3833  3833 W droid.launcher: Unexpected CPU variant for X86 using defaults: x86
+01-02 10:50:19.690  1678  1678 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 36864
+01-02 10:50:19.703  1678  1753 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 36864
+01-02 10:50:19.704  1678  1753 I chatty  : uid=1000(system) HwBinder:1678_3 identical 1 line
+01-02 10:50:19.707  1678  1753 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 36864
+01-02 10:50:19.709  1768  1883 E memtrack: Couldn't load memtrack module
+01-02 10:50:19.709  1768  1883 W android.os.Debug: failed to get memory consumption info: -1
+01-02 10:50:19.712  1678  1753 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 36864
+01-02 10:50:19.714  1678  1753 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 36864
+01-02 10:50:19.752  3833  3833 I droid.launcher: The ClassLoaderContext is a special shared library.
+01-02 10:50:19.897  3833  3833 D TouchInteractionService: Touch service connected
+01-02 10:50:19.926  1768  1768 V NotificationListeners: 0 notification listener service connected: ComponentInfo{com.android.launcher3/com.android.launcher3.notification.NotificationListener}
+01-02 10:50:19.937  1718  1718 E lowmemorykiller: Kill 'com.android.launcher3' (3833), uid 10101, oom_adj 100 to free 75816kB
+01-02 10:50:19.937  1718  1718 I lowmemorykiller: Reclaimed 75816kB, cache(91720kB) and free(61540kB)-reserved(99480kB) below min(92160kB) for oom_adj 100
+01-02 10:50:19.937  1718  1718 I lowmemorykiller: Suppressed 32 failed kill reports
+01-02 10:50:19.948  2020  2020 W NavigationBar: Unable to send assistant availability data to launcher
+01-02 10:50:19.949  1678  1678 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 36864
+01-02 10:50:19.954  1678  1678 I chatty  : uid=1000(system) allocator@2.0-s identical 4 lines
+01-02 10:50:19.956  1678  1678 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 36864
+01-02 10:50:19.973  1768  1966 W InputDispatcher: channel 'recents_animation_input_consumer (server)' ~ Consumer closed input channel or an error occurred.  events=0x9
+01-02 10:50:19.973  1768  1966 E InputDispatcher: channel 'recents_animation_input_consumer (server)' ~ Channel is unrecoverably broken and will be disposed!
+01-02 10:50:19.973  1649  1649 I Zygote  : Process 3833 exited due to signal 9 (Killed)
+01-02 10:50:19.973  1768  3498 W InputDispatcher: Attempted to unregister already unregistered input channel 'recents_animation_input_consumer (server)'
+01-02 10:50:19.974  1768  3498 I system_server: Starting a blocking GC Alloc
+01-02 10:50:19.974  1768  3498 I system_server: Starting a blocking GC Alloc
+01-02 10:50:19.974  1768  2142 I system_server: Waiting for a blocking GC Alloc
+01-02 10:50:19.975  1768  1886 I libprocessgroup: Successfully killed process cgroup uid 10101 pid 3833 in 0ms
+01-02 10:50:19.988  1718  1718 I lowmemorykiller: 3 memory pressure events were skipped after a kill!
+01-02 10:50:19.988  1718  1718 E lowmemorykiller: Kill 'android.ext.services' (2398), uid 10060, oom_adj 100 to free 24816kB
+01-02 10:50:19.988  1718  1718 I lowmemorykiller: Reclaimed 24816kB, cache(83912kB) and free(69008kB)-reserved(99480kB) below min(92160kB) for oom_adj 100
+01-02 10:50:20.011  1768  3857 I system_server: Waiting for a blocking GC Alloc
+01-02 10:50:20.027  1649  1649 I Zygote  : Process 2398 exited due to signal 9 (Killed)
+01-02 10:50:20.035  1718  1718 I lowmemorykiller: 5 memory pressure events were skipped after a kill!
+01-02 10:50:20.036  1718  1718 E lowmemorykiller: Kill 'com.android.smspush' (2655), uid 10076, oom_adj 100 to free 22836kB
+01-02 10:50:20.036  1718  1718 I lowmemorykiller: Reclaimed 22836kB, cache(84064kB) and free(73340kB)-reserved(99480kB) below min(92160kB) for oom_adj 100
+01-02 10:50:20.054  1768  2085 I system_server: Waiting for a blocking GC Alloc
+01-02 10:50:20.078  1649  1649 I Zygote  : Process 2655 exited due to signal 9 (Killed)
+01-02 10:50:20.079  1718  1718 I lowmemorykiller: 3 memory pressure events were skipped after a kill!
+01-02 10:50:20.079  1768  3498 I system_server: Alloc young concurrent copying GC freed 14283(1178KB) AllocSpace objects, 11(472KB) LOS objects, 42% free, 6447KB/10MB, paused 455us total 105.354ms
+01-02 10:50:20.079  1768  2142 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 104.966ms
+01-02 10:50:20.079  1768  2142 I system_server: Starting a blocking GC Alloc
+01-02 10:50:20.080  1768  2142 I ActivityManager: Process com.android.launcher3 (pid 3833) has died: vis BFGS
+01-02 10:50:20.080  1768  3857 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 68.842ms
+01-02 10:50:20.080  1768  3857 I system_server: Starting a blocking GC Alloc
+01-02 10:50:20.080  1768  2142 W ActivityManager: Scheduling restart of crashed service com.android.launcher3/.notification.NotificationListener in 174864ms
+01-02 10:50:20.081  1768  2142 W ActivityManager: Scheduling restart of crashed service com.android.launcher3/com.android.quickstep.TouchInteractionService in 13218ms
+01-02 10:50:20.081  1768  3498 D NotificationListeners: Removing active service ComponentInfo{com.android.launcher3/com.android.launcher3.notification.NotificationListener}
+01-02 10:50:20.082  1768  1768 V NotificationListeners: 0 notification listener connection lost: ComponentInfo{com.android.launcher3/com.android.launcher3.notification.NotificationListener}
+01-02 10:50:20.083  1768  2085 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 28.495ms
+01-02 10:50:20.083  1768  2085 I system_server: Starting a blocking GC Alloc
+01-02 10:50:20.083  1768  2085 D NotificationAssistants: Removing active service ComponentInfo{android.ext.services/android.ext.services.notification.Assistant}
+01-02 10:50:20.083  1768  2085 D NotificationListeners: Removing active service ComponentInfo{android.ext.services/android.ext.services.notification.Assistant}
+01-02 10:50:20.083  1768  1768 V NotificationAssistants: 0 notification assistant connection lost: ComponentInfo{android.ext.services/android.ext.services.notification.Assistant}
+01-02 10:50:20.086  1768  3482 I ActivityManager: Process android.ext.services (pid 2398) has died: vis BFGS
+01-02 10:50:20.087  1768  1886 I libprocessgroup: Successfully killed process cgroup uid 10060 pid 2398 in 0ms
+01-02 10:50:20.088  1768  3482 W ActivityManager: Scheduling restart of crashed service android.ext.services/.notification.Assistant in 13212ms
+01-02 10:50:20.090  1768  1886 I libprocessgroup: Successfully killed process cgroup uid 10076 pid 2655 in 0ms
+01-02 10:50:20.091  1768  1976 I ActivityManager: Process com.android.smspush (pid 2655) has died: vis IMPF
+01-02 10:50:20.092  1768  1976 W ActivityManager: Scheduling restart of crashed service com.android.smspush/.WapPushManager in 23208ms
+01-02 10:50:20.108  1678  1678 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 36864
+01-02 10:50:20.115  1678  1678 I chatty  : uid=1000(system) allocator@2.0-s identical 1 line
+01-02 10:50:20.118  1678  1678 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 36864
+01-02 10:50:20.118  1649  1649 D Zygote  : Forked child process 3859
+01-02 10:50:20.120  1768  1885 I ActivityManager: Start proc 3859:com.android.launcher3/u0a101 for service {com.android.launcher3/com.android.quickstep.TouchInteractionService}
+01-02 10:50:20.122  1678  1678 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 36864
+01-02 10:50:20.123  1768  1877 I DropBoxManagerService: add tag=system_server_strictmode isTagEnabled=true flags=0x2
+01-02 10:50:20.124  1768  3482 D WificondControl: Scan result ready event
+01-02 10:50:20.133  1678  1678 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 36864
+01-02 10:50:20.137  1678  1678 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 36864
+01-02 10:50:20.154  3859  3859 W droid.launcher: Unexpected CPU variant for X86 using defaults: x86
+01-02 10:50:20.165  1718  1718 E lowmemorykiller: Kill 'com.baophan.epram' (3666), uid 10116, oom_adj 0 to free 977800kB
+01-02 10:50:20.166  1718  1718 I lowmemorykiller: Reclaimed 977800kB, cache(73064kB) and free(72084kB)-reserved(99480kB) below min(73728kB) for oom_adj 0
+01-02 10:50:20.166  1718  1718 I lowmemorykiller: Suppressed 8 failed kill reports
+01-02 10:50:20.237  3859  3859 I droid.launcher: The ClassLoaderContext is a special shared library.
+01-02 10:50:20.258  1718  1718 I lowmemorykiller: 8 memory pressure events were skipped after a kill!
+01-02 10:50:20.299  1768  1966 W InputDispatcher: channel '57ea70e com.baophan.epram/com.baophan.epram.MainActivity (server)' ~ Consumer closed input channel or an error occurred.  events=0x9
+01-02 10:50:20.299  1768  1966 E InputDispatcher: channel '57ea70e com.baophan.epram/com.baophan.epram.MainActivity (server)' ~ Channel is unrecoverably broken and will be disposed!
+01-02 10:50:20.309  1768  1976 E InputDispatcher: Window handle Window{57ea70e u0 com.baophan.epram/com.baophan.epram.MainActivity} has no registered input channel
+01-02 10:50:20.149  1768  1877 I DropBoxManagerService: add tag=system_server_strictmode isTagEnabled=true flags=0x2
+01-02 10:50:20.312  1768  2085 I WindowManager: WIN DEATH: Window{57ea70e u0 com.baophan.epram/com.baophan.epram.MainActivity}
+01-02 10:50:20.312  3859  3859 D TouchInteractionService: Touch service connected
+01-02 10:50:20.315  1768  2085 W InputDispatcher: Attempted to unregister already unregistered input channel '57ea70e com.baophan.epram/com.baophan.epram.MainActivity (server)'
+01-02 10:50:20.317  1768  2994 I ActivityManager: Process com.baophan.epram (pid 3666) has died: fore TOP 
+01-02 10:50:20.317  1768  1976 E InputDispatcher: Window handle Window{57ea70e u0 com.baophan.epram/com.baophan.epram.MainActivity} has no registered input channel
+01-02 10:50:20.330  1649  1649 I Zygote  : Process 3666 exited due to signal 9 (Killed)
+01-02 10:50:20.351  1768  1886 I libprocessgroup: Successfully killed process cgroup uid 10116 pid 3666 in 42ms
+01-02 10:50:20.354  1768  2994 W ActivityManager: Scheduling restart of crashed service com.baophan.epram/.FillService in 32946ms
+01-02 10:50:20.355  1768  2994 W ActivityTaskManager: Force removing ActivityRecord{27b616f u0 com.baophan.epram/.MainActivity t10}: app died, no saved state
+01-02 10:50:20.358  1768  2994 W InputReader: Device has associated, but no associated display id.
+01-02 10:50:20.379  1768  1878 W ActivityManager: setHasOverlayUi called on unknown pid: 3666
+01-02 10:50:20.395  1768  1768 V NotificationListeners: 0 notification listener service connected: ComponentInfo{com.android.launcher3/com.android.launcher3.notification.NotificationListener}
+01-02 10:50:20.371  1768  2994 I chatty  : uid=1000(system) Binder:1768_10 identical 48 lines
+01-02 10:50:20.371  1768  2994 W InputReader: Device has associated, but no associated display id.
+01-02 10:50:20.395  3859  3859 W ActivityThread: handleWindowVisibility: no activity for token android.os.BinderProxy@623031b
+01-02 10:50:20.405  1719  2316 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+01-02 10:50:20.406  1719  2316 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+01-02 10:50:20.410  2020  2233 D EGL_emulation: eglMakeCurrent: 0xe4003600: ver 3 0 (tinfo 0xe40009e0)
+01-02 10:50:20.411  3859  3892 D libEGL  : Emulator has host GPU support, qemu.gles is set to 1.
+01-02 10:50:20.412  3859  3892 W libc    : Unable to set property "qemu.gles" to "1": connection failed; errno=13 (Permission denied)
+01-02 10:50:20.432  3859  3859 D Tonal   : Tonal Palette - index: 10. Main color: ffe590b7
+01-02 10:50:20.432  3859  3859 D Tonal   : Colors: ff060104, ff1b0613, ff2f0b23, ff481135, ff671850, ff861f5d, ffa42773, ffbe4d91, ffd85a9e, ffde73aa, ffe590b7, ffefb9d1, fff5d6e5
+01-02 10:50:20.436  3859  3859 D Tonal   : Gradients: 
+01-02 10:50:20.436  3859  3859 D Tonal   : 	Normal GradientColors(ffe590b7, ffe590b7)
+01-02 10:50:20.436  3859  3859 D Tonal   : 	Dark GradientColors(ff481135, ff481135)
+01-02 10:50:20.436  3859  3859 D Tonal   : 	Extra dark: GradientColors(ff2f0b23, ff2f0b23)
+01-02 10:50:20.438  3859  3859 V Launcher: LauncherAppState initiated
+01-02 10:50:20.455  1678  1678 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 36864
+01-02 10:50:20.456  1678  1678 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 36864
+01-02 10:50:20.400  3859  3859 W RenderThread: type=1400 audit(0.0:41): avc: denied { write } for name="property_service" dev="tmpfs" ino=261 scontext=u:r:priv_app:s0:c512,c768 tcontext=u:object_r:property_socket:s0 tclass=sock_file permissive=0 app=com.android.launcher3
+01-02 10:50:20.460  1678  1678 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 36864
+01-02 10:50:20.466  1678  1678 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 36864
+01-02 10:50:20.479  3859  3892 D libEGL  : loaded /vendor/lib/egl/libEGL_emulation.so
+01-02 10:50:20.480  3859  3892 D libEGL  : loaded /vendor/lib/egl/libGLESv1_CM_emulation.so
+01-02 10:50:20.486  3859  3892 D libEGL  : loaded /vendor/lib/egl/libGLESv2_emulation.so
+01-02 10:50:20.490  1678  1678 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 36864
+01-02 10:50:20.498  1678  1678 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 36864
+01-02 10:50:20.500  2020  2233 D EGL_emulation: eglMakeCurrent: 0xe4003600: ver 3 0 (tinfo 0xe40009e0)
+01-02 10:50:20.610  1649  1649 D Zygote  : Forked child process 3899
+01-02 10:50:20.614  3899  3899 W .quicksearchbo: Unexpected CPU variant for X86 using defaults: x86
+01-02 10:50:20.617  1768  1885 I ActivityManager: Start proc 3899:com.android.quicksearchbox/u0a104 for broadcast {com.android.quicksearchbox/com.android.quicksearchbox.SearchWidgetProvider}
+01-02 10:50:20.653  3859  3889 D LoaderTask: loadWorkspace: loading default favorites
+01-02 10:50:20.665  3859  3890 D HostConnection: HostConnection::get() New Host Connection established 0xeb288bc0, tid 3890
+01-02 10:50:20.669  3859  3890 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+01-02 10:50:20.675  3899  3899 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.hidl.base-V1.0-java.jar
+01-02 10:50:20.675  3899  3899 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.hidl.manager-V1.0-java.jar
+01-02 10:50:20.675  3899  3899 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.hidl.base-V1.0-java.jar
+01-02 10:50:20.677  3859  3890 D EGL_emulation: eglCreateContext: 0xf597fd00: maj 3 min 0 rcv 3
+01-02 10:50:20.678  3899  3899 I .quicksearchbo: The ClassLoaderContext is a special shared library.
+01-02 10:50:20.678  3859  3890 D EGL_emulation: eglMakeCurrent: 0xf597fd00: ver 3 0 (tinfo 0xeb242700)
+01-02 10:50:20.680  3899  3899 I .quicksearchbo: The ClassLoaderContext is a special shared library.
+01-02 10:50:20.689  1678  1678 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 8298496
+01-02 10:50:20.690  1552  1552 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@3.0::IMapper/default in either framework or device manifest.
+01-02 10:50:20.690  3859  3890 W Gralloc3: mapper 3.x is not supported
+01-02 10:50:20.691  3859  3890 D HostConnection: createUnique: call
+01-02 10:50:20.718  3859  3890 D HostConnection: HostConnection::get() New Host Connection established 0xeb288d00, tid 3890
+01-02 10:50:20.721  3859  3890 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+01-02 10:50:20.721  3859  3890 D eglCodecCommon: allocate: Ask for block of size 0x1000
+01-02 10:50:20.721  3859  3890 D eglCodecCommon: allocate: ioctl allocate returned offset 0x3ffff6000 size 0x2000
+01-02 10:50:20.723  1678  1678 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 8298496
+01-02 10:50:20.724  1678  1678 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 8298496
+01-02 10:50:20.725  3859  3890 D EGL_emulation: eglMakeCurrent: 0xf597fd00: ver 3 0 (tinfo 0xeb242700)
+01-02 10:50:20.738  1552  1552 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.allocator@3.0::IAllocator/default in either framework or device manifest.
+01-02 10:50:20.739  3859  3889 W Gralloc3: allocator 3.x is not supported
+01-02 10:50:20.748  1678  1678 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 106496
+01-02 10:50:20.814  3859  3920 D HostConnection: HostConnection::get() New Host Connection established 0xe401e130, tid 3920
+01-02 10:50:20.815  3859  3920 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+01-02 10:50:20.816  3859  3920 D EGL_emulation: eglCreateContext: 0xe4003960: maj 3 min 0 rcv 3
+01-02 10:50:20.817  3859  3920 D EGL_emulation: eglMakeCurrent: 0xe4003960: ver 3 0 (tinfo 0xe4000b80)
+01-02 10:50:20.824  3859  3889 D HostConnection: HostConnection::get() New Host Connection established 0xe401e040, tid 3889
+01-02 10:50:20.825  3859  3889 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+01-02 10:50:20.829  1768  1879 W InputReader: Device has associated, but no associated display id.
+01-02 10:50:20.830  1768  1879 I chatty  : uid=1000(system) android.anim identical 8 lines
+01-02 10:50:20.830  1768  1879 W InputReader: Device has associated, but no associated display id.
+01-02 10:50:20.888  1678  1678 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 106496
+01-02 10:50:20.945  1678  1678 I chatty  : uid=1000(system) allocator@2.0-s identical 2 lines
+01-02 10:50:20.959  1678  1678 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 106496
+01-02 10:50:20.969  3859  3859 E libprocessgroup: set_timerslack_ns write failed: Operation not permitted
+01-02 10:50:21.343  1768  1877 I DropBoxManagerService: add tag=system_app_strictmode isTagEnabled=true flags=0x2
+01-02 10:50:20.992  3859  3859 E libprocessgroup: set_timerslack_ns write failed: Operation not permitted
+01-02 10:50:23.306  1649  1649 D Zygote  : Forked child process 3923
+01-02 10:50:23.313  3923  3923 W putmethod.lati: Unexpected CPU variant for X86 using defaults: x86
+01-02 10:50:21.401  1768  1877 I chatty  : uid=1000(system) android.io identical 3 lines
+01-02 10:50:21.413  1768  1877 I DropBoxManagerService: add tag=system_app_strictmode isTagEnabled=true flags=0x2
+01-02 10:50:23.313  1768  1885 I ActivityManager: Start proc 3923:com.android.inputmethod.latin/u0a109 for service {com.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME}
+01-02 10:50:23.330  3923  3923 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.hidl.base-V1.0-java.jar
+01-02 10:50:23.330  3923  3923 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.hidl.manager-V1.0-java.jar
+01-02 10:50:23.330  3923  3923 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.hidl.base-V1.0-java.jar
+01-02 10:50:23.333  3923  3923 I putmethod.lati: The ClassLoaderContext is a special shared library.
+01-02 10:50:23.350  3923  3923 I LatinIME: Hardware accelerated drawing: true
+01-02 10:50:23.368  3923  3923 W InputAttributes: No editor info for this field. Bug?
+01-02 10:50:23.374  3923  3945 I LatinIME:LogUtils: Dictionary info: dictionary = UserHistoryDictionary.en_US ; version = 1798887023 ; date = ?
+01-02 10:50:23.375  3923  3945 I LatinIME:LogUtils: Dictionary info: dictionary = userunigram.en_US ; version = 1798887023 ; date = ?
+01-02 10:50:23.379  1649  1649 D Zygote  : Forked child process 3946
+01-02 10:50:23.383  3946  3946 W d.process.acor: Unexpected CPU variant for X86 using defaults: x86
+01-02 10:50:23.386  1768  1885 I ActivityManager: Start proc 3946:android.process.acore/u0a54 for content provider {com.android.providers.userdictionary/com.android.providers.userdictionary.UserDictionaryProvider}
+01-02 10:50:23.400  1768  2486 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+01-02 10:50:23.403  3946  3946 I d.process.acor: The ClassLoaderContext is a special shared library.
+01-02 10:50:23.416  3946  3946 I d.process.acor: The ClassLoaderContext is a special shared library.
+01-02 10:50:23.417  1678  1678 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 106496
+01-02 10:50:23.421  1678  1678 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 106496
+01-02 10:50:23.421  3946  3946 I d.process.acor: The ClassLoaderContext is a special shared library.
+01-02 10:50:23.423  3946  3946 I ContactsPerf: VoicemailContentProvider.onCreate start
+01-02 10:50:23.423  1678  1678 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 106496
+01-02 10:50:23.426  1678  1678 I chatty  : uid=1000(system) allocator@2.0-s identical 1 line
+01-02 10:50:23.428  1678  1678 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 106496
+01-02 10:50:23.428  3946  3946 I ContactsPerf: VoicemailContentProvider.onCreate finish
+01-02 10:50:23.430  1678  1678 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 106496
+01-02 10:50:23.432  1678  1678 I chatty  : uid=1000(system) allocator@2.0-s identical 1 line
+01-02 10:50:23.434  1678  1678 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 106496
+01-02 10:50:23.435  3859  3859 E libprocessgroup: set_timerslack_ns write failed: Operation not permitted
+01-02 10:50:23.445  1768  2142 D CountryDetector: The first listener is added
+01-02 10:50:23.445  3946  3946 I ContactsDatabaseHelper: updateUseStrictPhoneNumberComparison: US
+01-02 10:50:23.446  3946  3946 D ActivityThread: Loading provider contacts;com.android.contacts: com.android.providers.contacts.ContactsProvider2
+01-02 10:50:23.462  3946  3969 D ContactsDatabaseHelper: WAL enabled for contacts2.db: true
+01-02 10:50:23.474  3923  3945 I LatinIME:LogUtils: Dictionary info: dictionary = main:en ; version = 54 ; date = 1414726273
+01-02 10:50:23.499  3946  3969 I ContactLocale: AddressBook Labels [[en_US]]: […, A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Q, R, S, T, U, V, W, X, Y, Z, Α, Β, Γ, Δ, Ε, Ζ, Η, Θ, Ι, Κ, Λ, Μ, Ν, Ξ, Ο, Π, Ρ, Σ, Τ, Υ, Φ, Χ, Ψ, Ω, …, А, Б, В, Г, Д, Ђ, Е, Є, Ж, З, И, І, Й, Ј, К, Л, Љ, М, Н, Њ, О, П, Р, С, Т, Ћ, У, Ф, Х, Ц, Ч, Џ, Ш, Щ, Ю, Я, …, א, ב, ג, ד, ה, ו, ז, ח, ט, י, כ, ל, מ, נ, ס, ע, פ, צ, ק, ר, ש, ת, …, ا, ب, ت, ث, ج, ح, خ, د, ذ, ر, ز, س, ش, ص, ض, ط, ظ, ع, غ, ف, ق, ك, ل, م, ن, ه, و, ي, …, ก, ข, ฃ, ค, ฅ, ฆ, ง, จ, ฉ, ช, ซ, ฌ, ญ, ฎ, ฏ, ฐ, ฑ, ฒ, ณ, ด, ต, ถ, ท, ธ, น, บ, ป, ผ, ฝ, พ, ฟ, ภ, ม, ย, ร, ฤ, ล, ฦ, ว, ศ, ษ, ส, ห, ฬ, อ, ฮ, …, ㄱ, ㄴ, ㄷ, ㄹ, ㅁ, ㅂ, ㅅ, ㅇ, ㅈ, ㅊ, ㅋ, ㅌ, ㅍ, ㅎ, …, あ, か, さ, た, な, は, ま, や, ら, わ, #, …]
+01-02 10:50:23.514  3946  3970 D ContactsDatabaseHelper: WAL enabled for profile.db: false
+01-02 10:50:25.551  1768  3482 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.baophan.epram/.MainActivity} from uid 2000
+01-02 10:50:25.559  1768  1879 E system_server: Invalid ID 0x00000000.
+01-02 10:50:25.561  1768  2994 W InputReader: Device has associated, but no associated display id.
+01-02 10:50:25.561  1768  2994 I chatty  : uid=1000(system) Binder:1768_10 identical 18 lines
+01-02 10:50:25.561  1768  2994 W InputReader: Device has associated, but no associated display id.
+01-02 10:50:25.577  1649  1649 D Zygote  : Forked child process 3977
+01-02 10:50:25.579  1768  1885 I ActivityManager: Start proc 3977:com.baophan.epram/u0a116 for activity {com.baophan.epram/com.baophan.epram.MainActivity}
+01-02 10:50:25.589  3977  3977 I m.baophan.epra: Late-enabling -Xcheck:jni
+01-02 10:50:25.599  3977  3977 E m.baophan.epra: Unknown bits set in runtime_flags: 0x8000
+01-02 10:50:25.600  3977  3977 W m.baophan.epra: Unexpected CPU variant for X86 using defaults: x86
+01-02 10:50:25.607  1678  1678 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 8298496
+01-02 10:50:25.634  1768  3482 W InputReader: Device has associated, but no associated display id.
+01-02 10:50:25.638  1768  3482 I chatty  : uid=1000(system) Binder:1768_12 identical 28 lines
+01-02 10:50:25.638  1768  3482 W InputReader: Device has associated, but no associated display id.
+01-02 10:50:25.695  1768  1879 W InputReader: Device has associated, but no associated display id.
+01-02 10:50:25.696  1768  1879 I chatty  : uid=1000(system) android.anim identical 18 lines
+01-02 10:50:25.696  1768  1879 W InputReader: Device has associated, but no associated display id.
+01-02 10:50:25.735  1678  1678 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 8298496
+01-02 10:50:25.775  3899  3917 I .quicksearchbo: Waiting for a blocking GC ProfileSaver
+01-02 10:50:25.782  3899  3917 I .quicksearchbo: WaitForGcToComplete blocked ProfileSaver on ClassLinker for 6.291ms
+01-02 10:50:25.831  1552  1552 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.allocator@3.0::IAllocator/default in either framework or device manifest.
+01-02 10:50:25.837  1768  2994 W Gralloc3: allocator 3.x is not supported
+01-02 10:50:25.841  1678  1678 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 1097728
+01-02 10:50:25.844  1768  3997 D HostConnection: HostConnection::get() New Host Connection established 0xe405a400, tid 3997
+01-02 10:50:25.844  1768  3997 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+01-02 10:50:25.846  1768  3997 D EGL_emulation: eglCreateContext: 0xc75a1620: maj 3 min 0 rcv 3
+01-02 10:50:25.846  1768  3997 D EGL_emulation: eglMakeCurrent: 0xc75a1620: ver 3 0 (tinfo 0xe4000e80)
+01-02 10:50:25.851  3859  3890 D EGL_emulation: eglMakeCurrent: 0xf597fd00: ver 3 0 (tinfo 0xeb242700)
+01-02 10:50:25.875  1768  2994 D HostConnection: HostConnection::get() New Host Connection established 0xc80b8f60, tid 2994
+01-02 10:50:25.876  1768  2994 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+01-02 10:50:26.212  1719  2316 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+01-02 10:50:26.213  1719  2316 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+01-02 10:50:26.218  3977  4003 D libEGL  : Emulator has host GPU support, qemu.gles is set to 1.
+01-02 10:50:26.224  3977  4003 W libc    : Unable to set property "qemu.gles" to "1": connection failed; errno=13 (Permission denied)
+01-02 10:50:26.210  3977  3977 W RenderThread: type=1400 audit(0.0:42): avc: denied { write } for name="property_service" dev="tmpfs" ino=261 scontext=u:r:untrusted_app:s0:c116,c256,c512,c768 tcontext=u:object_r:property_socket:s0 tclass=sock_file permissive=0 app=com.baophan.epram
+01-02 10:50:26.237  3977  4003 D libEGL  : loaded /vendor/lib/egl/libEGL_emulation.so
+01-02 10:50:26.239  3977  4003 D libEGL  : loaded /vendor/lib/egl/libGLESv1_CM_emulation.so
+01-02 10:50:26.241  3977  4003 D libEGL  : loaded /vendor/lib/egl/libGLESv2_emulation.so
+01-02 10:50:26.955  3977  3977 W m.baophan.epra: Class androidx.compose.runtime.snapshots.SnapshotStateList failed lock verification and will run slower.
+01-02 10:50:26.955  3977  3977 W m.baophan.epra: Common causes for lock verification issues are non-optimized dex code
+01-02 10:50:26.955  3977  3977 W m.baophan.epra: and incorrect proguard optimizations.
+01-02 10:50:27.186  3977  4001 D HostConnection: HostConnection::get() New Host Connection established 0xe40572d0, tid 4001
+01-02 10:50:27.187  3977  4001 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+01-02 10:50:27.189  3977  4001 D EGL_emulation: eglCreateContext: 0xe4003120: maj 3 min 0 rcv 3
+01-02 10:50:27.189  3977  4001 D EGL_emulation: eglMakeCurrent: 0xe4003120: ver 3 0 (tinfo 0xe4000360)
+01-02 10:50:27.194  1678  1678 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 8298496
+01-02 10:50:27.195  1552  1552 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@3.0::IMapper/default in either framework or device manifest.
+01-02 10:50:27.195  3977  4001 W Gralloc3: mapper 3.x is not supported
+01-02 10:50:27.197  3977  4001 D HostConnection: createUnique: call
+01-02 10:50:27.197  3977  4001 D HostConnection: HostConnection::get() New Host Connection established 0xe4057410, tid 4001
+01-02 10:50:27.208  3977  4001 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+01-02 10:50:27.209  3977  4001 D eglCodecCommon: allocate: Ask for block of size 0x1000
+01-02 10:50:27.209  3977  4001 D eglCodecCommon: allocate: ioctl allocate returned offset 0x3ff809000 size 0x2000
+01-02 10:50:27.215  1678  1678 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 8298496
+01-02 10:50:27.220  1678  1753 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 8298496
+01-02 10:50:27.295  3977  4001 D EGL_emulation: eglMakeCurrent: 0xe4003120: ver 3 0 (tinfo 0xe4000360)
+01-02 10:50:27.798  1768  1883 I ActivityTaskManager: Displayed com.baophan.epram/.MainActivity: +2s229ms
+01-02 10:50:27.903  3977  3977 I Choreographer: Skipped 87 frames!  The application may be doing too much work on its main thread.
+01-02 10:50:28.460  3946  3964 I d.process.acor: Waiting for a blocking GC ProfileSaver
+01-02 10:50:29.642  1768  2486 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+01-02 10:50:30.535  1827  1827 E netmgr  : Failed to open QEMU pipe 'qemud:network': Invalid argument
+01-02 10:50:30.596  1859  1859 E wifi_forwarder: RemoteConnection failed to initialize: RemoteConnection failed to open pipe
+01-02 10:50:30.620  1768  1985 D ConnectivityService: handleLingerComplete for NetworkAgentInfo [MOBILE (LTE) - 100]
+01-02 10:50:30.653  1648  2168 I netd    : networkSetPermissionForNetwork(100, 1) <23.63ms>
+01-02 10:50:31.779  3977  4006 D ProfileInstaller: Installing profile for com.baophan.epram
+01-02 10:50:33.311  1649  1649 D Zygote  : Forked child process 4007
+01-02 10:50:33.313  4007  4007 W id.ext.service: Unexpected CPU variant for X86 using defaults: x86
+01-02 10:50:33.314  1768  1885 I ActivityManager: Start proc 4007:android.ext.services/u0a60 for service {android.ext.services/android.ext.services.notification.Assistant}
+01-02 10:50:33.334  4007  4007 I id.ext.service: The ClassLoaderContext is a special shared library.
+01-02 10:50:33.344  1768  1768 V NotificationAssistants: 0 notification assistant service connected: ComponentInfo{android.ext.services/android.ext.services.notification.Assistant}
+01-02 10:50:33.346  4007  4026 D ExtAssistant: File doesn't exist or isn't readable yet
+01-02 10:50:35.588  1768  1768 W Telecom : Logging: Stale Sessions Cleaned:
+01-02 10:50:35.588  1768  1768 W Telecom : CM.CCCR@AEY
+01-02 10:50:35.588  1768  1768 W Telecom : 	CM.CCCR->CM.UECNT@AEY
+01-02 10:50:35.588  1768  1768 W Telecom : 		CM.CCCR->CM.UECNT@AEY
+01-02 10:50:35.588  1768  1768 W Telecom : 			CM.CCCR->CM.UECNT->CM.CCCR->CM.UECNT@AEY
+01-02 10:50:35.721  1678  1678 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 8298496
+01-02 10:50:35.726  1552  1552 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@3.0::IMapper/default in either framework or device manifest.
+01-02 10:50:35.727  4029  4029 W Gralloc3: mapper 3.x is not supported
+01-02 10:50:35.738  4029  4029 D HostConnection: createUnique: call
+01-02 10:50:35.738  4029  4029 D HostConnection: HostConnection::get() New Host Connection established 0xea867d70, tid 4029
+01-02 10:50:35.739  4029  4029 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+01-02 10:50:35.740  4029  4029 D eglCodecCommon: allocate: Ask for block of size 0x1000
+01-02 10:50:35.740  4029  4029 D eglCodecCommon: allocate: ioctl allocate returned offset 0x3ff807000 size 0x2000
+01-02 10:50:35.749  4029  4029 D eglCodecCommon: allocate: Ask for block of size 0x7ea000
+01-02 10:50:35.752  4029  4029 D eglCodecCommon: allocate: ioctl allocate returned offset 0x3ff01e000 size 0x7eb000

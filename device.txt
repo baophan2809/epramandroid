@@ -1,0 +1,27 @@
+android 10 api 29
+device ABIs: x86
+    primaryCpuAbi=x86
+    versionCode=6 minSdk=21 targetSdk=34
+    versionName=1.0.6
+Physical size: 1080x1920
+Physical density: 480
+MemTotal:        2040544 kB
+MemFree:          666680 kB
+MemAvailable:    1228772 kB
+Buffers:           17424 kB
+Cached:           720956 kB
+SwapCached:            0 kB
+Active:           679412 kB
+Inactive:         539804 kB
+Active(anon):     490204 kB
+Inactive(anon):     2208 kB
+Active(file):     189208 kB
+Inactive(file):   537596 kB
+Unevictable:       10224 kB
+Mlocked:           10224 kB
+SwapTotal:       1530404 kB
+SwapFree:        1530404 kB
+Dirty:              1304 kB
+Writeback:             0 kB
+AnonPages:        450732 kB
+Mapped:           396240 kB
