@@ -1,0 +1,664 @@
+--------- beginning of main
+I/AndroidRuntime( 2577): NOTE: attach of thread 'Binder_2' failed
+D/AndroidRuntime( 2595): 
+D/AndroidRuntime( 2595): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2595): CheckJNI is ON
+E/memtrack( 2595): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2595): failed to load memtrack module: -2
+D/AndroidRuntime( 2595): Calling main entry com.android.commands.am.Am
+--------- beginning of system
+I/ActivityManager( 1484): Force stopping com.baophan.epram appid=10053 user=0: start instr
+E/libprocessgroup( 2606): failed to make and chown /acct/uid_10053: Read-only file system
+W/Zygote  ( 2606): createProcessGroup failed, kernel missing CONFIG_CGROUP_CPUACCT?
+I/art     ( 2606): Not late-enabling -Xcheck:jni (already on)
+I/ActivityManager( 1484): Start proc com.baophan.epram for added application com.baophan.epram: pid=2606 uid=10053 gids={50053, 9997} abi=x86
+I/art     ( 1151): Explicit concurrent mark sweep GC freed 708(30KB) AllocSpace objects, 0(0B) LOS objects, 90% free, 110KB/1134KB, paused 31us total 2.429ms
+I/art     ( 1151): Explicit concurrent mark sweep GC freed 5(160B) AllocSpace objects, 0(0B) LOS objects, 90% free, 110KB/1134KB, paused 137us total 1.903ms
+I/art     ( 1151): Explicit concurrent mark sweep GC freed 5(160B) AllocSpace objects, 0(0B) LOS objects, 90% free, 110KB/1134KB, paused 26us total 1.665ms
+I/AndroidJUnitRunner( 2606): newApplication com.baophan.epram.EpRamApp
+I/AndroidJUnitRunner( 2606): onCreate Bundle[mParcelledData.dataSize=116]
+D/AndroidJUnitRunner( 2606): Use the raw file system for managing file I/O.
+V/TestEventClient( 2606): No service name argument was given (testDiscoveryService, testRunEventService or orchestratorService)
+D/AndroidJUnitRunner( 2606): onStart is called.
+I/TestRunner( 2606): run started: 1 tests
+I/TestRunner( 2606): started: fillHoldRelease(com.baophan.epram.SmokeTest)
+W/FileTestStorage( 2606): Output properties is not supported.
+E/AndroidXTracer( 2606): enableTracing failed. You may need to upgrade your androidx.tracing:tracing version
+E/AndroidXTracer( 2606): java.lang.NoSuchMethodError: No static method forceEnableAppTracing()V in class Landroidx/tracing/Trace; or its super classes (declaration of 'androidx.tracing.Trace' appears in /data/app/com.baophan.epram-1/base.apk:classes5.dex)
+E/AndroidXTracer( 2606): 	at androidx.test.platform.tracing.AndroidXTracer.enableTracing(AndroidXTracer.java:57)
+E/AndroidXTracer( 2606): 	at androidx.test.platform.tracing.Tracing.<init>(Tracing.java:53)
+E/AndroidXTracer( 2606): 	at androidx.test.platform.tracing.Tracing.<clinit>(Tracing.java:49)
+E/AndroidXTracer( 2606): 	at androidx.test.espresso.base.BaseLayerModule.providesTracing(BaseLayerModule.java:1)
+E/AndroidXTracer( 2606): 	at androidx.test.espresso.base.BaseLayerModule_ProvidesTracingFactory.providesTracing(BaseLayerModule_ProvidesTracingFactory.java:1)
+E/AndroidXTracer( 2606): 	at androidx.test.espresso.base.BaseLayerModule_ProvidesTracingFactory.get(BaseLayerModule_ProvidesTracingFactory.java:1)
+E/AndroidXTracer( 2606): 	at androidx.test.espresso.base.BaseLayerModule_ProvidesTracingFactory.get(BaseLayerModule_ProvidesTracingFactory.java:2)
+E/AndroidXTracer( 2606): 	at androidx.test.espresso.core.internal.deps.dagger.internal.DoubleCheck.get(DoubleCheck.java:6)
+E/AndroidXTracer( 2606): 	at androidx.test.espresso.base.IdlingResourceRegistry_Factory.get(IdlingResourceRegistry_Factory.java:1)
+E/AndroidXTracer( 2606): 	at androidx.test.espresso.base.IdlingResourceRegistry_Factory.get(IdlingResourceRegistry_Factory.java:2)
+E/AndroidXTracer( 2606): 	at androidx.test.espresso.core.internal.deps.dagger.internal.DoubleCheck.get(DoubleCheck.java:6)
+E/AndroidXTracer( 2606): 	at androidx.test.espresso.DaggerBaseLayerComponent$BaseLayerComponentImpl.idlingResourceRegistry(DaggerBaseLayerComponent.java:1)
+E/AndroidXTracer( 2606): 	at androidx.test.espresso.Espresso.<clinit>(Espresso.java:3)
+E/AndroidXTracer( 2606): 	at androidx.compose.ui.test.EspressoLink_androidKt.runEspressoOnIdle(EspressoLink.android.kt:92)
+E/AndroidXTracer( 2606): 	at androidx.compose.ui.test.EspressoLink.runUntilIdle(EspressoLink.android.kt:79)
+E/AndroidXTracer( 2606): 	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment.runTest(ComposeUiTest.android.kt:326)
+E/AndroidXTracer( 2606): 	at androidx.compose.ui.test.junit4.AndroidComposeTestRule$apply$1.evaluate(AndroidComposeTestRule.android.kt:271)
+E/AndroidXTracer( 2606): 	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+E/AndroidXTracer( 2606): 	at org.junit.runners.BlockJUnit4ClassRunner$1.evaluate(BlockJUnit4ClassRunner.java:100)
+E/AndroidXTracer( 2606): 	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:366)
+E/AndroidXTracer( 2606): 	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:103)
+E/AndroidXTracer( 2606): 	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:63)
+E/AndroidXTracer( 2606): 	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+E/AndroidXTracer( 2606): 	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+E/AndroidXTracer( 2606): 	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+E/AndroidXTracer( 2606): 	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+E/AndroidXTracer( 2606): 	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+E/AndroidXTracer( 2606): 	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+E/AndroidXTracer( 2606): 	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+E/AndroidXTracer( 2606): 	at androidx.test.ext.junit.runners.AndroidJUnit4.run(AndroidJUnit4.java:162)
+E/AndroidXTracer( 2606): 	at org.junit.runners.Suite.runChild(Suite.java:128)
+E/AndroidXTracer( 2606): 	at org.junit.runners.Suite.runChild(Suite.java:27)
+E/AndroidXTracer( 2606): 	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+E/AndroidXTracer( 2606): 	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+E/AndroidXTracer( 2606): 	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+E/AndroidXTracer( 2606): 	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+E/AndroidXTracer( 2606): 	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+E/AndroidXTracer( 2606): 	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+E/AndroidXTracer( 2606): 	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+E/AndroidXTracer( 2606): 	at org.junit.runner.JUnitCore.run(JUnitCore.java:137)
+E/AndroidXTracer( 2606): 	at org.junit.runner.JUnitCore.run(JUnitCore.java:115)
+E/AndroidXTracer( 2606): 	at androidx.test.internal.runner.TestExecutor.execute(TestExecutor.java:68)
+E/AndroidXTracer( 2606): 	at androidx.test.internal.runner.TestExecutor.execute(TestExecutor.java:59)
+E/AndroidXTracer( 2606): 	at androidx.test.runner.AndroidJUnitRunner.onStart(AndroidJUnitRunner.java:463)
+E/AndroidXTracer( 2606): 	at android.app.Instrumentation$InstrumentationThread.run(Instrumentation.java:1837)
+I/Tracing ( 2606): Tracer added: class androidx.test.platform.tracing.AndroidXTracer
+D/EventInjectionStrategy( 2606): Creating injection strategy with input manager.
+D/IdlingRegistry( 2606): Registering idling resources: [androidx.compose.ui.test.EspressoLink@22803713]
+W/Settings( 2606): Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+I/ActivityManager( 1484): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x14008000 cmp=com.baophan.epram/.MainActivity} from uid 10053 on display 0
+D/LifecycleMonitor( 2606): Lifecycle status change: com.baophan.epram.MainActivity@3aabbfb2 in: PRE_ON_CREATE
+V/ActivityScenario( 2606): Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+D/LifecycleMonitor( 2606): Lifecycle status change: com.baophan.epram.MainActivity@3aabbfb2 in: CREATED
+V/ActivityScenario( 2606): Update currentActivityStage to CREATED, currentActivity=com.baophan.epram.MainActivity@3aabbfb2
+D/LifecycleMonitor( 2606): Lifecycle status change: com.baophan.epram.MainActivity@3aabbfb2 in: STARTED
+V/ActivityScenario( 2606): Update currentActivityStage to STARTED, currentActivity=com.baophan.epram.MainActivity@3aabbfb2
+D/LifecycleMonitor( 2606): Lifecycle status change: com.baophan.epram.MainActivity@3aabbfb2 in: RESUMED
+V/ActivityScenario( 2606): Update currentActivityStage to RESUMED, currentActivity=com.baophan.epram.MainActivity@3aabbfb2
+D/gralloc_ranchu( 1139): gralloc_alloc: Creating ashmem region of size 8294400
+D/OpenGLRenderer( 2606): Render dirty regions requested: true
+D/        ( 2606): HostConnection::get() New Host Connection established 0xac64cc90, tid 2606
+D/Atlas   ( 2606): Validating map...
+I/art     ( 2606): Rejecting re-init on previously-failed class java.lang.Class<androidx.compose.ui.autofill.AutofillCallback>
+I/art     ( 2606): Rejecting re-init on previously-failed class java.lang.Class<androidx.compose.ui.autofill.AutofillCallback>
+I/art     ( 2606): Rejecting re-init on previously-failed class java.lang.Class<androidx.compose.ui.autofill.AutofillCallback>
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+I/art     ( 2606): Rejecting re-init on previously-failed class java.lang.Class<androidx.compose.ui.platform.actionmodecallback.FloatingTextActionModeCallback>
+I/art     ( 2606): Rejecting re-init on previously-failed class java.lang.Class<androidx.compose.ui.platform.actionmodecallback.FloatingTextActionModeCallback>
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/BackupManagerService( 1484): Received broadcast Intent { act=android.intent.action.PACKAGE_CHANGED dat=package:com.android.calendar flg=0x4000010 (has extras) }
+D/BackupManagerService( 1484): Received broadcast Intent { act=android.intent.action.PACKAGE_CHANGED dat=package:com.android.email flg=0x4000010 (has extras) }
+D/BackupManagerService( 1484): Received broadcast Intent { act=android.intent.action.PACKAGE_CHANGED dat=package:com.android.settings flg=0x4000010 (has extras) }
+D/BackupManagerService( 1484): Received broadcast Intent { act=android.intent.action.PACKAGE_CHANGED dat=package:com.android.inputmethod.latin flg=0x4000010 (has extras) }
+I/InputReader( 1484): Reconfiguring input devices.  changes=0x00000010
+I/InputReader( 1484): Reconfiguring input devices.  changes=0x00000010
+I/InputReader( 1484): Reconfiguring input devices.  changes=0x00000010
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+I/Launcher( 2044): Deferring update until onResume
+I/Launcher( 2044): Deferring update until onResume
+I/Launcher( 2044): Deferring update until onResume
+I/Launcher( 2044): Deferring update until onResume
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/        ( 2606): HostConnection::get() New Host Connection established 0xaf9350b0, tid 2627
+I/OpenGLRenderer( 2606): Initialized EGL, version 1.4
+D/EGL_emulation( 2606): eglCreateContext: 0xaf92e0a0: maj 3 min 0 rcv 3
+D/EGL_emulation( 2606): eglMakeCurrent: 0xaf92e0a0: ver 3 0
+E/eglCodecCommon( 2606): glUtilsParamSize: unknow param 0x00008cdf
+E/eglCodecCommon( 2606): glUtilsParamSize: unknow param 0x00008824
+D/OpenGLRenderer( 2606): Enabling debug mode 0
+D/        ( 1139): HostConnection::get() New Host Connection established 0xb6a51150, tid 2630
+D/EGL_emulation( 2606): eglMakeCurrent: 0xaf92e0a0: ver 3 0
+D/        ( 1139): HostConnection::get() New Host Connection established 0xb6c660b0, tid 2629
+I/ActivityManager( 1484): Displayed com.baophan.epram/.MainActivity: +1s123ms
+D/EGL_emulation( 2044): eglMakeCurrent: 0xaef0c100: ver 3 0
+D/gralloc_ranchu( 1139): gralloc_alloc: Creating ashmem region of size 8294400
+D/        ( 2595): HostConnection::get() New Host Connection established 0xb114a100, tid 2604
+E/EGL_emulation( 1139): tid 1139: eglCreateSyncKHR(1865): error 0x3004 (EGL_BAD_ATTRIBUTE)
+D/ZenLog  ( 1484): disable_effects: 0|com.baophan.epram|1|null|10053,booleanState
+V/KeyguardTouchDelegate( 1748): Connected to keyguard
+D/gralloc_ranchu( 1139): gralloc_alloc: Creating ashmem region of size 8294400
+D/        ( 2595): HostConnection::get() New Host Connection established 0xb0f3e150, tid 2605
+E/EGL_emulation( 1139): tid 1139: eglCreateSyncKHR(1865): error 0x3004 (EGL_BAD_ATTRIBUTE)
+D/ZenLog  ( 1484): disable_effects: 0|com.baophan.epram|1|null|10053,booleanState
+D/gralloc_ranchu( 1139): gralloc_alloc: Creating ashmem region of size 8294400
+E/EGL_emulation( 1139): tid 1139: eglCreateSyncKHR(1865): error 0x3004 (EGL_BAD_ATTRIBUTE)
+D/ZenLog  ( 1484): disable_effects: 0|com.baophan.epram|1|null|10053,booleanState
+D/gralloc_ranchu( 1139): gralloc_alloc: Creating ashmem region of size 8294400
+E/EGL_emulation( 1139): tid 1139: eglCreateSyncKHR(1865): error 0x3004 (EGL_BAD_ATTRIBUTE)
+I/ActivityManager( 1484): Waited long enough for: ServiceRecord{a0bbccb u0 com.android.music/.MediaPlaybackService}
+D/gralloc_ranchu( 1139): gralloc_alloc: Creating ashmem region of size 8294400
+E/EGL_emulation( 1139): tid 1139: eglCreateSyncKHR(1865): error 0x3004 (EGL_BAD_ATTRIBUTE)
+I/ActivityManager( 1484): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 cmp=com.baophan.epram.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity} from uid 10053 on display 0
+W/ResourcesManager( 1484): Asset path '/system/framework/android.test.runner.jar' does not exist or contains no resources.
+D/gralloc_ranchu( 1139): gralloc_alloc: Creating ashmem region of size 1327104
+D/        ( 1484): HostConnection::get() New Host Connection established 0xa1455ab0, tid 1982
+E/EGL_emulation( 1139): tid 1139: eglCreateSyncKHR(1865): error 0x3004 (EGL_BAD_ATTRIBUTE)
+D/LifecycleMonitor( 2606): Lifecycle status change: com.baophan.epram.MainActivity@3aabbfb2 in: PAUSED
+V/ActivityScenario( 2606): Update currentActivityStage to PAUSED, currentActivity=com.baophan.epram.MainActivity@3aabbfb2
+I/ActivityManager( 1484): Start proc com.baophan.epram.test for activity com.baophan.epram.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity: pid=2643 uid=10054 gids={50054, 9997} abi=x86
+E/libprocessgroup( 2643): failed to make and chown /acct/uid_10054: Read-only file system
+W/Zygote  ( 2643): createProcessGroup failed, kernel missing CONFIG_CGROUP_CPUACCT?
+I/art     ( 2643): Not late-enabling -Xcheck:jni (already on)
+D/gralloc_ranchu( 1139): gralloc_alloc: Creating ashmem region of size 8294400
+W/ResourcesManager( 2643): Asset path '/system/framework/android.test.runner.jar' does not exist or contains no resources.
+D/OpenGLRenderer( 2643): Render dirty regions requested: true
+D/        ( 2643): HostConnection::get() New Host Connection established 0xaccb4c40, tid 2643
+D/Atlas   ( 2643): Validating map...
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+I/WindowManager( 1484): Screenshot max retries 4 of Token{3ea00b6b ActivityRecord{166a60ba u0 com.baophan.epram.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity t5 f}} appWin=Window{9cdce86 u0 Starting com.baophan.epram.test} drawState=4
+E/ActivityManager( 1484): Invalid thumbnail dimensions: 576x576
+D/        ( 2643): HostConnection::get() New Host Connection established 0xaf2310b0, tid 2660
+I/OpenGLRenderer( 2643): Initialized EGL, version 1.4
+D/EGL_emulation( 2643): eglCreateContext: 0xaf20c1c0: maj 3 min 0 rcv 3
+D/EGL_emulation( 2643): eglMakeCurrent: 0xaf20c1c0: ver 3 0
+E/eglCodecCommon( 2643): glUtilsParamSize: unknow param 0x00008cdf
+E/eglCodecCommon( 2643): glUtilsParamSize: unknow param 0x00008824
+D/OpenGLRenderer( 2643): Enabling debug mode 0
+D/EGL_emulation( 2643): eglMakeCurrent: 0xaf20c1c0: ver 3 0
+D/EGL_emulation( 2044): eglMakeCurrent: 0xaef0c100: ver 3 0
+I/ActivityManager( 1484): Waited long enough for: ServiceRecord{296a4ab1 u0 com.android.calendar/.alerts.InitAlarmsService}
+D/LifecycleMonitor( 2606): Lifecycle status change: com.baophan.epram.MainActivity@3aabbfb2 in: STOPPED
+V/ActivityScenario( 2606): Update currentActivityStage to STOPPED, currentActivity=com.baophan.epram.MainActivity@3aabbfb2
+D/LifecycleMonitor( 2606): Lifecycle status change: com.baophan.epram.MainActivity@3aabbfb2 in: DESTROYED
+V/ActivityScenario( 2606): Update currentActivityStage to DESTROYED, currentActivity=null
+D/EGL_emulation( 2606): eglMakeCurrent: 0xaf92e0a0: ver 3 0
+D/IdlingRegistry( 2606): Unregistering idling resources: [androidx.compose.ui.test.EspressoLink@22803713]
+D/        ( 1484): HostConnection::get() New Host Connection established 0x9d9fca10, tid 1941
+I/TestRunner( 2606): finished: fillHoldRelease(com.baophan.epram.SmokeTest)
+I/TestRunner( 2606): run finished: 1 tests, 0 failed, 0 ignored
+I/ActivityManager( 1484): Force stopping com.baophan.epram appid=10053 user=0: finished inst
+I/ActivityManager( 1484): Killing 2606:com.baophan.epram/u0a53 (adj 0): stop com.baophan.epram
+W/libprocessgroup( 1484): failed to open /acct/uid_10053/pid_2606/cgroup.procs: No such file or directory
+D/AndroidRuntime( 2595): Shutting down VM
+D/AndroidRuntime( 2665): 
+D/AndroidRuntime( 2665): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2665): CheckJNI is ON
+E/memtrack( 2665): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2665): failed to load memtrack module: -2
+W/OpenGLRenderer( 2044): Incorrectly called buildLayer on View: ShortcutAndWidgetContainer, destroying layer...
+W/OpenGLRenderer( 2044): Incorrectly called buildLayer on View: ShortcutAndWidgetContainer, destroying layer...
+W/OpenGLRenderer( 2044): Incorrectly called buildLayer on View: ShortcutAndWidgetContainer, destroying layer...
+D/AndroidRuntime( 2665): Calling main entry com.android.commands.wm.Wm
+I/WindowManager( 1484): Using new display size: 720x1520
+V/ActivityManager( 1484): Display changed displayId=0
+D/gralloc_ranchu( 1139): gralloc_alloc: Creating ashmem region of size 8294400
+E/EGL_emulation( 1139): tid 1139: eglCreateSyncKHR(1865): error 0x3004 (EGL_BAD_ATTRIBUTE)
+I/ActivityManager( 1484): Config changes=d00 {1.0 310mcc260mnc en_US ldltr sw240dp w240dp h433dp 480dpi smll port finger -keyb/v/h -nav/h s.8}
+D/AndroidRuntime( 2665): Shutting down VM
+I/InputReader( 1484): Reconfiguring input devices.  changes=0x00000004
+I/InputReader( 1484): Device reconfigured: id=0, name='qwerty2', size 855x1520, orientation 0, mode 1, display id 0
+I/InputReader( 1484): Reconfiguring input devices.  changes=0x00000004
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 2044): eglMakeCurrent: 0xaef0c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/AndroidRuntime( 2679): 
+D/AndroidRuntime( 2679): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2679): CheckJNI is ON
+E/memtrack( 2679): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2679): failed to load memtrack module: -2
+D/AndroidRuntime( 2679): Calling main entry com.android.commands.wm.Wm
+I/WindowManager( 1484): Using new display density: 320
+V/ActivityManager( 1484): Display changed displayId=0
+I/ActivityManager( 1484): Config changes=1d00 {1.0 310mcc260mnc en_US ldltr sw360dp w360dp h650dp 320dpi nrml long port finger -keyb/v/h -nav/h s.9}
+I/ActivityThread( 2477): Switching default density from 480 to 320
+I/ActivityThread( 2643): Switching default density from 480 to 320
+I/ActivityThread( 1484): Switching default density from 480 to 320
+I/ActivityThread( 2507): Switching default density from 480 to 320
+I/ActivityThread( 2150): Switching default density from 480 to 320
+I/ActivityThread( 2092): Switching default density from 480 to 320
+I/ActivityThread( 2044): Switching default density from 480 to 320
+I/ActivityThread( 2109): Switching default density from 480 to 320
+I/ActivityThread( 2281): Switching default density from 480 to 320
+I/ActivityThread( 2205): Switching default density from 480 to 320
+I/ActivityThread( 2329): Switching default density from 480 to 320
+I/ActivityThread( 1967): Switching default density from 480 to 320
+I/ActivityThread( 2167): Switching default density from 480 to 320
+I/ActivityThread( 1994): Switching default density from 480 to 320
+I/ActivityThread( 1940): Switching default density from 480 to 320
+I/ActivityThread( 1853): Switching default density from 480 to 320
+I/ActivityThread( 2130): Switching default density from 480 to 320
+I/ActivityThread( 1889): Switching default density from 480 to 320
+I/ActivityThread( 2304): Switching default density from 480 to 320
+I/ActivityThread( 2259): Switching default density from 480 to 320
+I/ActivityThread( 2221): Switching default density from 480 to 320
+I/ActivityThread( 1905): Switching default density from 480 to 320
+I/ActivityThread( 1748): Switching default density from 480 to 320
+D/AndroidRuntime( 2679): Shutting down VM
+I/art     ( 2044): Explicit concurrent mark sweep GC freed 2186(130KB) AllocSpace objects, 0(0B) LOS objects, 16% free, 20MB/24MB, paused 179us total 6.448ms
+I/art     ( 2044): Explicit concurrent mark sweep GC freed 1406(78KB) AllocSpace objects, 0(0B) LOS objects, 16% free, 20MB/24MB, paused 3.105ms total 6.910ms
+I/art     ( 2044): Explicit concurrent mark sweep GC freed 3(96B) AllocSpace objects, 0(0B) LOS objects, 16% free, 20MB/24MB, paused 87us total 9.666ms
+E/StrictMode( 2044): class com.android.launcher2.Launcher; instances=2; limit=1
+E/StrictMode( 2044): android.os.StrictMode$InstanceCountViolation: class com.android.launcher2.Launcher; instances=2; limit=1
+E/StrictMode( 2044): 	at android.os.StrictMode.setClassInstanceLimit(StrictMode.java:1)
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 2044): eglMakeCurrent: 0xaef0c100: ver 3 0
+D/EGL_emulation( 2044): eglMakeCurrent: 0xaef0c100: ver 3 0
+I/WindowManager( 1484): Screen frozen for +710ms due to Window{b1aa127 u0 com.android.launcher/com.android.launcher2.Launcher}
+W/OpenGLRenderer( 2044): Incorrectly called buildLayer on View: ShortcutAndWidgetContainer, destroying layer...
+W/OpenGLRenderer( 2044): Incorrectly called buildLayer on View: ShortcutAndWidgetContainer, destroying layer...
+I/art     ( 1484): Explicit concurrent mark sweep GC freed 9549(543KB) AllocSpace objects, 7(1389KB) LOS objects, 32% free, 8MB/12MB, paused 554us total 11.387ms
+D/AndroidRuntime( 2699): 
+D/AndroidRuntime( 2699): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2699): CheckJNI is ON
+E/memtrack( 2699): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2699): failed to load memtrack module: -2
+D/AndroidRuntime( 2699): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1484): Force stopping com.baophan.epram appid=10053 user=0: start instr
+E/libprocessgroup( 2710): failed to make and chown /acct/uid_10053: Read-only file system
+W/Zygote  ( 2710): createProcessGroup failed, kernel missing CONFIG_CGROUP_CPUACCT?
+I/art     ( 2710): Not late-enabling -Xcheck:jni (already on)
+I/ActivityManager( 1484): Start proc com.baophan.epram for added application com.baophan.epram: pid=2710 uid=10053 gids={50053, 9997} abi=x86
+I/ActivityThread( 2710): Switching default density from 480 to 320
+I/AndroidJUnitRunner( 2710): newApplication com.baophan.epram.EpRamApp
+I/AndroidJUnitRunner( 2710): onCreate Bundle[mParcelledData.dataSize=168]
+D/AndroidJUnitRunner( 2710): Use the raw file system for managing file I/O.
+V/TestEventClient( 2710): No service name argument was given (testDiscoveryService, testRunEventService or orchestratorService)
+D/AndroidJUnitRunner( 2710): onStart is called.
+I/TestRunner( 2710): run started: 1 tests
+I/TestRunner( 2710): started: screenshotOnly(com.baophan.epram.SmokeTest)
+D/gralloc_ranchu( 1139): gralloc_alloc: Creating ashmem region of size 4378624
+W/FileTestStorage( 2710): Output properties is not supported.
+E/AndroidXTracer( 2710): enableTracing failed. You may need to upgrade your androidx.tracing:tracing version
+E/AndroidXTracer( 2710): java.lang.NoSuchMethodError: No static method forceEnableAppTracing()V in class Landroidx/tracing/Trace; or its super classes (declaration of 'androidx.tracing.Trace' appears in /data/app/com.baophan.epram-1/base.apk:classes5.dex)
+E/AndroidXTracer( 2710): 	at androidx.test.platform.tracing.AndroidXTracer.enableTracing(AndroidXTracer.java:57)
+E/AndroidXTracer( 2710): 	at androidx.test.platform.tracing.Tracing.<init>(Tracing.java:53)
+E/AndroidXTracer( 2710): 	at androidx.test.platform.tracing.Tracing.<clinit>(Tracing.java:49)
+E/AndroidXTracer( 2710): 	at androidx.test.espresso.base.BaseLayerModule.providesTracing(BaseLayerModule.java:1)
+E/AndroidXTracer( 2710): 	at androidx.test.espresso.base.BaseLayerModule_ProvidesTracingFactory.providesTracing(BaseLayerModule_ProvidesTracingFactory.java:1)
+E/AndroidXTracer( 2710): 	at androidx.test.espresso.base.BaseLayerModule_ProvidesTracingFactory.get(BaseLayerModule_ProvidesTracingFactory.java:1)
+E/AndroidXTracer( 2710): 	at androidx.test.espresso.base.BaseLayerModule_ProvidesTracingFactory.get(BaseLayerModule_ProvidesTracingFactory.java:2)
+E/AndroidXTracer( 2710): 	at androidx.test.espresso.core.internal.deps.dagger.internal.DoubleCheck.get(DoubleCheck.java:6)
+E/AndroidXTracer( 2710): 	at androidx.test.espresso.base.IdlingResourceRegistry_Factory.get(IdlingResourceRegistry_Factory.java:1)
+E/AndroidXTracer( 2710): 	at androidx.test.espresso.base.IdlingResourceRegistry_Factory.get(IdlingResourceRegistry_Factory.java:2)
+E/AndroidXTracer( 2710): 	at androidx.test.espresso.core.internal.deps.dagger.internal.DoubleCheck.get(DoubleCheck.java:6)
+E/AndroidXTracer( 2710): 	at androidx.test.espresso.DaggerBaseLayerComponent$BaseLayerComponentImpl.idlingResourceRegistry(DaggerBaseLayerComponent.java:1)
+E/AndroidXTracer( 2710): 	at androidx.test.espresso.Espresso.<clinit>(Espresso.java:3)
+E/AndroidXTracer( 2710): 	at androidx.compose.ui.test.EspressoLink_androidKt.runEspressoOnIdle(EspressoLink.android.kt:92)
+E/AndroidXTracer( 2710): 	at androidx.compose.ui.test.EspressoLink.runUntilIdle(EspressoLink.android.kt:79)
+E/AndroidXTracer( 2710): 	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment.runTest(ComposeUiTest.android.kt:326)
+E/AndroidXTracer( 2710): 	at androidx.compose.ui.test.junit4.AndroidComposeTestRule$apply$1.evaluate(AndroidComposeTestRule.android.kt:271)
+E/AndroidXTracer( 2710): 	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+E/AndroidXTracer( 2710): 	at org.junit.runners.BlockJUnit4ClassRunner$1.evaluate(BlockJUnit4ClassRunner.java:100)
+E/AndroidXTracer( 2710): 	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:366)
+E/AndroidXTracer( 2710): 	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:103)
+E/AndroidXTracer( 2710): 	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:63)
+E/AndroidXTracer( 2710): 	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+E/AndroidXTracer( 2710): 	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+E/AndroidXTracer( 2710): 	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+E/AndroidXTracer( 2710): 	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+E/AndroidXTracer( 2710): 	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+E/AndroidXTracer( 2710): 	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+E/AndroidXTracer( 2710): 	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+E/AndroidXTracer( 2710): 	at androidx.test.ext.junit.runners.AndroidJUnit4.run(AndroidJUnit4.java:162)
+E/AndroidXTracer( 2710): 	at org.junit.runners.Suite.runChild(Suite.java:128)
+E/AndroidXTracer( 2710): 	at org.junit.runners.Suite.runChild(Suite.java:27)
+E/AndroidXTracer( 2710): 	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+E/AndroidXTracer( 2710): 	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+E/AndroidXTracer( 2710): 	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+E/AndroidXTracer( 2710): 	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+E/AndroidXTracer( 2710): 	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+E/AndroidXTracer( 2710): 	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+E/AndroidXTracer( 2710): 	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+E/AndroidXTracer( 2710): 	at org.junit.runner.JUnitCore.run(JUnitCore.java:137)
+E/AndroidXTracer( 2710): 	at org.junit.runner.JUnitCore.run(JUnitCore.java:115)
+E/AndroidXTracer( 2710): 	at androidx.test.internal.runner.TestExecutor.execute(TestExecutor.java:68)
+E/AndroidXTracer( 2710): 	at androidx.test.internal.runner.TestExecutor.execute(TestExecutor.java:59)
+E/AndroidXTracer( 2710): 	at androidx.test.runner.AndroidJUnitRunner.onStart(AndroidJUnitRunner.java:463)
+E/AndroidXTracer( 2710): 	at android.app.Instrumentation$InstrumentationThread.run(Instrumentation.java:1837)
+I/Tracing ( 2710): Tracer added: class androidx.test.platform.tracing.AndroidXTracer
+D/EventInjectionStrategy( 2710): Creating injection strategy with input manager.
+D/IdlingRegistry( 2710): Registering idling resources: [androidx.compose.ui.test.EspressoLink@22803713]
+W/Settings( 2710): Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+I/ActivityManager( 1484): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x14008000 cmp=com.baophan.epram/.MainActivity} from uid 10053 on display 0
+D/LifecycleMonitor( 2710): Lifecycle status change: com.baophan.epram.MainActivity@3aabbfb2 in: PRE_ON_CREATE
+V/ActivityScenario( 2710): Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+D/LifecycleMonitor( 2710): Lifecycle status change: com.baophan.epram.MainActivity@3aabbfb2 in: CREATED
+V/ActivityScenario( 2710): Update currentActivityStage to CREATED, currentActivity=com.baophan.epram.MainActivity@3aabbfb2
+D/LifecycleMonitor( 2710): Lifecycle status change: com.baophan.epram.MainActivity@3aabbfb2 in: STARTED
+V/ActivityScenario( 2710): Update currentActivityStage to STARTED, currentActivity=com.baophan.epram.MainActivity@3aabbfb2
+D/LifecycleMonitor( 2710): Lifecycle status change: com.baophan.epram.MainActivity@3aabbfb2 in: RESUMED
+V/ActivityScenario( 2710): Update currentActivityStage to RESUMED, currentActivity=com.baophan.epram.MainActivity@3aabbfb2
+D/gralloc_ranchu( 1139): gralloc_alloc: Creating ashmem region of size 4378624
+D/OpenGLRenderer( 2710): Render dirty regions requested: true
+D/        ( 2710): HostConnection::get() New Host Connection established 0xac64ec40, tid 2710
+D/Atlas   ( 2710): Validating map...
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+I/art     ( 2710): Rejecting re-init on previously-failed class java.lang.Class<androidx.compose.ui.autofill.AutofillCallback>
+I/art     ( 2710): Rejecting re-init on previously-failed class java.lang.Class<androidx.compose.ui.autofill.AutofillCallback>
+I/art     ( 2710): Rejecting re-init on previously-failed class java.lang.Class<androidx.compose.ui.autofill.AutofillCallback>
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+I/art     ( 2710): Rejecting re-init on previously-failed class java.lang.Class<androidx.compose.ui.platform.actionmodecallback.FloatingTextActionModeCallback>
+I/art     ( 2710): Rejecting re-init on previously-failed class java.lang.Class<androidx.compose.ui.platform.actionmodecallback.FloatingTextActionModeCallback>
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/AlarmManagerService( 1484): Kernel timezone updated to 0 minutes west of GMT
+D/AlarmManagerService( 1484): Setting time of day to sec=1798887004
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+V/AlarmClock( 2150): AlarmInitReceiver android.intent.action.TIME_SET
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+V/AlarmClock( 2150): AlarmInitReceiver finished
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/        ( 2710): HostConnection::get() New Host Connection established 0xaf8380b0, tid 2731
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+I/OpenGLRenderer( 2710): Initialized EGL, version 1.4
+D/EGL_emulation( 2710): eglCreateContext: 0xaf8310a0: maj 3 min 0 rcv 3
+D/EGL_emulation( 2710): eglMakeCurrent: 0xaf8310a0: ver 3 0
+E/eglCodecCommon( 2710): glUtilsParamSize: unknow param 0x00008cdf
+E/eglCodecCommon( 2710): glUtilsParamSize: unknow param 0x00008824
+D/OpenGLRenderer( 2710): Enabling debug mode 0
+D/EGL_emulation( 2710): eglMakeCurrent: 0xaf8310a0: ver 3 0
+D/EGL_emulation( 2643): eglMakeCurrent: 0xaf20c1c0: ver 3 0
+I/ActivityManager( 1484): Displayed com.baophan.epram/.MainActivity: +1s97ms (total +6s115ms)
+D/EGL_emulation( 2044): eglMakeCurrent: 0xaef0c100: ver 3 0
+D/gralloc_ranchu( 1139): gralloc_alloc: Creating ashmem region of size 4378624
+D/        ( 2699): HostConnection::get() New Host Connection established 0xb124a100, tid 2708
+E/EGL_emulation( 1139): tid 1139: eglCreateSyncKHR(1865): error 0x3004 (EGL_BAD_ATTRIBUTE)
+D/gralloc_ranchu( 1139): gralloc_alloc: Creating ashmem region of size 4378624
+D/        ( 2699): HostConnection::get() New Host Connection established 0xb103e150, tid 2709
+E/EGL_emulation( 1139): tid 1139: eglCreateSyncKHR(1865): error 0x3004 (EGL_BAD_ATTRIBUTE)
+D/gralloc_ranchu( 1139): gralloc_alloc: Creating ashmem region of size 4378624
+E/EGL_emulation( 1139): tid 1139: eglCreateSyncKHR(1865): error 0x3004 (EGL_BAD_ATTRIBUTE)
+I/ActivityManager( 1484): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 cmp=com.baophan.epram.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity} from uid 10053 on display 0
+W/ResourcesManager( 1484): Asset path '/system/framework/android.test.runner.jar' does not exist or contains no resources.
+D/gralloc_ranchu( 1139): gralloc_alloc: Creating ashmem region of size 1327104
+D/        ( 1484): HostConnection::get() New Host Connection established 0x9d3371a0, tid 1502
+E/EGL_emulation( 1139): tid 1139: eglCreateSyncKHR(1865): error 0x3004 (EGL_BAD_ATTRIBUTE)
+D/LifecycleMonitor( 2710): Lifecycle status change: com.baophan.epram.MainActivity@3aabbfb2 in: PAUSED
+V/ActivityScenario( 2710): Update currentActivityStage to PAUSED, currentActivity=com.baophan.epram.MainActivity@3aabbfb2
+D/gralloc_ranchu( 1139): gralloc_alloc: Creating ashmem region of size 4378624
+D/EGL_emulation( 2643): eglMakeCurrent: 0xaf20c1c0: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+I/WindowManager( 1484): Screenshot max retries 4 of Token{3e2c13a0 ActivityRecord{287f44a3 u0 com.baophan.epram.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity t7 f}} appWin=Window{3caa8664 u0 com.baophan.epram.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity} drawState=1
+E/ActivityManager( 1484): Invalid thumbnail dimensions: 576x576
+D/EGL_emulation( 2044): eglMakeCurrent: 0xaef0c100: ver 3 0
+D/LifecycleMonitor( 2710): Lifecycle status change: com.baophan.epram.MainActivity@3aabbfb2 in: STOPPED
+V/ActivityScenario( 2710): Update currentActivityStage to STOPPED, currentActivity=com.baophan.epram.MainActivity@3aabbfb2
+D/LifecycleMonitor( 2710): Lifecycle status change: com.baophan.epram.MainActivity@3aabbfb2 in: DESTROYED
+V/ActivityScenario( 2710): Update currentActivityStage to DESTROYED, currentActivity=null
+D/EGL_emulation( 2710): eglMakeCurrent: 0xaf8310a0: ver 3 0
+D/IdlingRegistry( 2710): Unregistering idling resources: [androidx.compose.ui.test.EspressoLink@22803713]
+I/TestRunner( 2710): finished: screenshotOnly(com.baophan.epram.SmokeTest)
+I/TestRunner( 2710): run finished: 1 tests, 0 failed, 0 ignored
+D/AndroidRuntime( 2699): Shutting down VM
+I/ActivityManager( 1484): Force stopping com.baophan.epram appid=10053 user=0: finished inst
+I/ActivityManager( 1484): Killing 2710:com.baophan.epram/u0a53 (adj 0): stop com.baophan.epram
+W/libprocessgroup( 1484): failed to open /acct/uid_10053/pid_2710/cgroup.procs: No such file or directory
+D/AndroidRuntime( 2738): 
+D/AndroidRuntime( 2738): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2738): CheckJNI is ON
+W/OpenGLRenderer( 2044): Incorrectly called buildLayer on View: ShortcutAndWidgetContainer, destroying layer...
+W/OpenGLRenderer( 2044): Incorrectly called buildLayer on View: ShortcutAndWidgetContainer, destroying layer...
+E/memtrack( 2738): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2738): failed to load memtrack module: -2
+D/AndroidRuntime( 2738): Calling main entry com.android.commands.wm.Wm
+I/WindowManager( 1484): Using new display size: 1080x1920
+V/ActivityManager( 1484): Display changed displayId=0
+D/gralloc_ranchu( 1139): gralloc_alloc: Creating ashmem region of size 8294400
+E/EGL_emulation( 1139): tid 1139: eglCreateSyncKHR(1865): error 0x3004 (EGL_BAD_ATTRIBUTE)
+I/ActivityManager( 1484): Config changes=d00 {1.0 310mcc260mnc en_US ldltr sw540dp w540dp h887dp 320dpi lrg long port finger -keyb/v/h -nav/h s.10}
+I/InputReader( 1484): Reconfiguring input devices.  changes=0x00000004
+I/InputReader( 1484): Device reconfigured: id=0, name='qwerty2', size 1080x1920, orientation 0, mode 1, display id 0
+I/InputReader( 1484): Reconfiguring input devices.  changes=0x00000004
+D/AndroidRuntime( 2738): Shutting down VM
+I/art     ( 2044): Explicit concurrent mark sweep GC freed 1153(60KB) AllocSpace objects, 7(9MB) LOS objects, 22% free, 14MB/18MB, paused 142us total 5.747ms
+I/art     ( 2044): Explicit concurrent mark sweep GC freed 6877(537KB) AllocSpace objects, 24(1394KB) LOS objects, 24% free, 12MB/16MB, paused 82us total 4.315ms
+I/art     ( 2044): Explicit concurrent mark sweep GC freed 3(96B) AllocSpace objects, 0(0B) LOS objects, 24% free, 12MB/16MB, paused 120us total 3.308ms
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 2044): eglMakeCurrent: 0xaef0c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/AndroidRuntime( 2752): 
+D/AndroidRuntime( 2752): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2752): CheckJNI is ON
+E/memtrack( 2752): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2752): failed to load memtrack module: -2
+D/AndroidRuntime( 2752): Calling main entry com.android.commands.wm.Wm
+I/WindowManager( 1484): Using new display density: 480
+V/ActivityManager( 1484): Display changed displayId=0
+I/ActivityManager( 1484): Config changes=1d00 {1.0 310mcc260mnc en_US ldltr sw360dp w360dp h591dp 480dpi nrml long port finger -keyb/v/h -nav/h s.11}
+I/ActivityThread( 2643): Switching default density from 320 to 480
+I/ActivityThread( 2281): Switching default density from 320 to 480
+I/ActivityThread( 2329): Switching default density from 320 to 480
+I/ActivityThread( 1994): Switching default density from 320 to 480
+I/ActivityThread( 2109): Switching default density from 320 to 480
+I/ActivityThread( 1940): Switching default density from 320 to 480
+I/ActivityThread( 1889): Switching default density from 320 to 480
+I/ActivityThread( 1484): Switching default density from 320 to 480
+I/ActivityThread( 2304): Switching default density from 320 to 480
+I/ActivityThread( 2221): Switching default density from 320 to 480
+I/ActivityThread( 1967): Switching default density from 320 to 480
+I/ActivityThread( 2150): Switching default density from 320 to 480
+I/ActivityThread( 2259): Switching default density from 320 to 480
+I/ActivityThread( 2477): Switching default density from 320 to 480
+I/ActivityThread( 2507): Switching default density from 320 to 480
+I/ActivityThread( 2167): Switching default density from 320 to 480
+I/ActivityThread( 2092): Switching default density from 320 to 480
+I/ActivityThread( 1853): Switching default density from 320 to 480
+I/ActivityThread( 2205): Switching default density from 320 to 480
+I/ActivityThread( 2130): Switching default density from 320 to 480
+I/ActivityThread( 1905): Switching default density from 320 to 480
+I/ActivityThread( 1748): Switching default density from 320 to 480
+D/AndroidRuntime( 2752): Shutting down VM
+I/ActivityThread( 2044): Switching default density from 320 to 480
+I/art     ( 2044): Explicit concurrent mark sweep GC freed 880(45KB) AllocSpace objects, 0(0B) LOS objects, 19% free, 16MB/20MB, paused 134us total 6.819ms
+I/art     ( 2044): Explicit concurrent mark sweep GC freed 1381(77KB) AllocSpace objects, 0(0B) LOS objects, 19% free, 16MB/20MB, paused 118us total 3.805ms
+I/art     ( 2044): Explicit concurrent mark sweep GC freed 3(96B) AllocSpace objects, 0(0B) LOS objects, 19% free, 16MB/20MB, paused 127us total 3.664ms
+E/StrictMode( 2044): class com.android.launcher2.Launcher; instances=2; limit=1
+E/StrictMode( 2044): android.os.StrictMode$InstanceCountViolation: class com.android.launcher2.Launcher; instances=2; limit=1
+E/StrictMode( 2044): 	at android.os.StrictMode.setClassInstanceLimit(StrictMode.java:1)
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 2044): eglMakeCurrent: 0xaef0c100: ver 3 0
+D/EGL_emulation( 2044): eglMakeCurrent: 0xaef0c100: ver 3 0
+I/WindowManager( 1484): Screen frozen for +771ms due to Window{1f7dc87e u0 com.android.launcher/com.android.launcher2.Launcher}
+W/OpenGLRenderer( 2044): Incorrectly called buildLayer on View: ShortcutAndWidgetContainer, destroying layer...
+W/OpenGLRenderer( 2044): Incorrectly called buildLayer on View: ShortcutAndWidgetContainer, destroying layer...
+W/OpenGLRenderer( 2044): Incorrectly called buildLayer on View: ShortcutAndWidgetContainer, destroying layer...
+D/TaskPersister( 1484): removeObsoleteFile: deleting file=4_task.xml
+D/TaskPersister( 1484): removeObsoleteFile: deleting file=5_task.xml
+D/TaskPersister( 1484): removeObsoleteFile: deleting file=4_task_thumbnail.png
+I/art     ( 1484): Explicit concurrent mark sweep GC freed 9295(627KB) AllocSpace objects, 8(2MB) LOS objects, 32% free, 8MB/12MB, paused 189us total 10.469ms
+D/AndroidRuntime( 2799): 
+D/AndroidRuntime( 2799): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2799): CheckJNI is ON
+E/memtrack( 2799): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2799): failed to load memtrack module: -2
+D/AndroidRuntime( 2799): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1484): Force stopping com.baophan.epram appid=10053 user=0: from pid 2799
+D/AndroidRuntime( 2799): Shutting down VM
+D/AndroidRuntime( 2813): 
+D/AndroidRuntime( 2813): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2813): CheckJNI is ON
+E/memtrack( 2813): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2813): failed to load memtrack module: -2
+D/AndroidRuntime( 2813): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1484): START u0 {flg=0x10000000 cmp=com.baophan.epram/.MainActivity (has extras)} from uid 0 on display 0
+D/AndroidRuntime( 2813): Shutting down VM
+E/libprocessgroup( 2825): failed to make and chown /acct/uid_10053: Read-only file system
+W/Zygote  ( 2825): createProcessGroup failed, kernel missing CONFIG_CGROUP_CPUACCT?
+I/art     ( 2825): Not late-enabling -Xcheck:jni (already on)
+I/ActivityManager( 1484): Start proc com.baophan.epram for activity com.baophan.epram/.MainActivity: pid=2825 uid=10053 gids={50053, 9997} abi=x86
+D/gralloc_ranchu( 1139): gralloc_alloc: Creating ashmem region of size 8294400
+D/EGL_emulation( 2044): eglMakeCurrent: 0xaef0c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/OpenGLRenderer( 2825): Render dirty regions requested: true
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/        ( 2825): HostConnection::get() New Host Connection established 0xac66f830, tid 2825
+D/Atlas   ( 2825): Validating map...
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/ZenLog  ( 1484): disable_effects: 0|com.baophan.epram|1|null|10053,booleanState
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+I/art     ( 2825): Rejecting re-init on previously-failed class java.lang.Class<androidx.compose.ui.autofill.AutofillCallback>
+I/art     ( 2825): Rejecting re-init on previously-failed class java.lang.Class<androidx.compose.ui.autofill.AutofillCallback>
+I/art     ( 2825): Rejecting re-init on previously-failed class java.lang.Class<androidx.compose.ui.autofill.AutofillCallback>
+I/art     ( 2825): Rejecting re-init on previously-failed class java.lang.Class<androidx.compose.ui.platform.actionmodecallback.FloatingTextActionModeCallback>
+I/art     ( 2825): Rejecting re-init on previously-failed class java.lang.Class<androidx.compose.ui.platform.actionmodecallback.FloatingTextActionModeCallback>
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 2643): eglMakeCurrent: 0xaf20c1c0: ver 3 0
+D/        ( 2825): HostConnection::get() New Host Connection established 0xaef360b0, tid 2846
+I/OpenGLRenderer( 2825): Initialized EGL, version 1.4
+D/EGL_emulation( 2825): eglCreateContext: 0xaef0c160: maj 3 min 0 rcv 3
+D/EGL_emulation( 2825): eglMakeCurrent: 0xaef0c160: ver 3 0
+E/eglCodecCommon( 2825): glUtilsParamSize: unknow param 0x00008cdf
+E/eglCodecCommon( 2825): glUtilsParamSize: unknow param 0x00008824
+D/OpenGLRenderer( 2825): Enabling debug mode 0
+D/EGL_emulation( 2825): eglMakeCurrent: 0xaef0c160: ver 3 0
+I/ActivityManager( 1484): Displayed com.baophan.epram/.MainActivity: +1s288ms (total +6s379ms)
+D/gralloc_ranchu( 1139): gralloc_alloc: Creating ashmem region of size 8294400
+D/InitAlarmsService( 2259): Clearing and rescheduling alarms.
+D/TaskPersister( 1484): removeObsoleteFile: deleting file=6_task.xml
+D/TaskPersister( 1484): removeObsoleteFile: deleting file=6_task_thumbnail.png
+W/libprocessgroup( 1484): failed to open /acct/uid_1000/pid_1940/cgroup.procs: No such file or directory
+I/ActivityManager( 1484): Process com.android.settings (pid 1940) has died
+W/InputDispatcher( 1484): channel '283b781d com.baophan.epram/com.baophan.epram.MainActivity (server)' ~ Consumer closed input channel or an error occurred.  events=0x9
+E/InputDispatcher( 1484): channel '283b781d com.baophan.epram/com.baophan.epram.MainActivity (server)' ~ Channel is unrecoverably broken and will be disposed!
+E/lowmemorykiller( 1136): Error opening /proc/2304/oom_score_adj; errno=2
+E/lowmemorykiller( 1136): Error opening /proc/2221/oom_score_adj; errno=2
+E/lowmemorykiller( 1136): Error opening /proc/2205/oom_score_adj; errno=2
+W/libprocessgroup( 1484): failed to open /acct/uid_10004/pid_2221/cgroup.procs: No such file or directory
+I/ActivityManager( 1484): Process com.android.dialer (pid 2221) has died
+I/WindowState( 1484): WIN DEATH: Window{283b781d u0 com.baophan.epram/com.baophan.epram.MainActivity}
+W/InputDispatcher( 1484): Attempted to unregister already unregistered input channel '283b781d com.baophan.epram/com.baophan.epram.MainActivity (server)'
+E/lowmemorykiller( 1136): Error opening /proc/2304/oom_score_adj; errno=2
+E/lowmemorykiller( 1136): Error opening /proc/2205/oom_score_adj; errno=2
+W/libprocessgroup( 1484): failed to open /acct/uid_10008/pid_2304/cgroup.procs: No such file or directory
+I/ActivityManager( 1484): Process com.android.managedprovisioning (pid 2304) has died
+W/libprocessgroup( 1484): failed to open /acct/uid_1000/pid_2205/cgroup.procs: No such file or directory
+I/ActivityManager( 1484): Process com.android.keychain (pid 2205) has died
+W/libprocessgroup( 1484): failed to open /acct/uid_10053/pid_2825/cgroup.procs: No such file or directory
+I/ActivityManager( 1484): Process com.baophan.epram (pid 2825) has died
+W/ActivityManager( 1484): Scheduling restart of crashed service com.baophan.epram/.FillService in 1000ms
+W/ActivityManager( 1484): Force removing ActivityRecord{1f67c9ad u0 com.baophan.epram/.MainActivity t8}: app died, no saved state
+D/EGL_emulation( 2044): eglMakeCurrent: 0xaef0c100: ver 3 0
+W/InputMethodManagerService( 1484): Got RemoteException sending setActive(false) notification to pid 2825 uid 10053
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+W/OpenGLRenderer( 2044): Incorrectly called buildLayer on View: ShortcutAndWidgetContainer, destroying layer...
+W/OpenGLRenderer( 2044): Incorrectly called buildLayer on View: ShortcutAndWidgetContainer, destroying layer...
+W/OpenGLRenderer( 2044): Incorrectly called buildLayer on View: ShortcutAndWidgetContainer, destroying layer...
+D/AndroidRuntime( 2897): 
+D/AndroidRuntime( 2897): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2897): CheckJNI is ON
+E/memtrack( 2897): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2897): failed to load memtrack module: -2
+D/AndroidRuntime( 2897): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1484): START u0 {flg=0x10000000 cmp=com.baophan.epram/.MainActivity} from uid 0 on display 0
+D/AndroidRuntime( 2897): Shutting down VM
+E/libprocessgroup( 2909): failed to make and chown /acct/uid_10053: Read-only file system
+W/Zygote  ( 2909): createProcessGroup failed, kernel missing CONFIG_CGROUP_CPUACCT?
+I/art     ( 2909): Not late-enabling -Xcheck:jni (already on)
+I/ActivityManager( 1484): Start proc com.baophan.epram for activity com.baophan.epram/.MainActivity: pid=2909 uid=10053 gids={50053, 9997} abi=x86
+D/gralloc_ranchu( 1139): gralloc_alloc: Creating ashmem region of size 8294400
+D/EGL_emulation( 2044): eglMakeCurrent: 0xaef0c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+I/art     ( 2909): Background sticky concurrent mark sweep GC freed 1561(79KB) AllocSpace objects, 0(0B) LOS objects, 0% free, 1283KB/1283KB, paused 5.120ms total 85.445ms
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+D/EGL_emulation( 1748): eglMakeCurrent: 0xaf50c100: ver 3 0
+I/art     ( 2909): Background sticky concurrent mark sweep GC freed 1390(190KB) AllocSpace objects, 5(80KB) LOS objects, 16% free, 1918KB/2MB, paused 15.286ms total 34.660ms
+D/OpenGLRenderer( 2909): Render dirty regions requested: true
+D/        ( 2909): HostConnection::get() New Host Connection established 0xac66f6f0, tid 2909
+D/Atlas   ( 2909): Validating map...
+I/art     ( 2909): Background partial concurrent mark sweep GC freed 315(25KB) AllocSpace objects, 0(0B) LOS objects, 40% free, 2MB/3MB, paused 6.332ms total 17.871ms
+I/art     ( 2909): Rejecting re-init on previously-failed class java.lang.Class<androidx.compose.ui.autofill.AutofillCallback>
+I/art     ( 2909): Rejecting re-init on previously-failed class java.lang.Class<androidx.compose.ui.autofill.AutofillCallback>
+I/art     ( 2909): Rejecting re-init on previously-failed class java.lang.Class<androidx.compose.ui.autofill.AutofillCallback>
+I/art     ( 2909): Rejecting re-init on previously-failed class java.lang.Class<androidx.compose.ui.platform.actionmodecallback.FloatingTextActionModeCallback>
+I/art     ( 2909): Rejecting re-init on previously-failed class java.lang.Class<androidx.compose.ui.platform.actionmodecallback.FloatingTextActionModeCallback>
+D/        ( 2909): HostConnection::get() New Host Connection established 0xaf52e100, tid 2926
+I/OpenGLRenderer( 2909): Initialized EGL, version 1.4
+D/EGL_emulation( 2909): eglCreateContext: 0xaf50c160: maj 3 min 0 rcv 3
+D/EGL_emulation( 2909): eglMakeCurrent: 0xaf50c160: ver 3 0
+E/eglCodecCommon( 2909): glUtilsParamSize: unknow param 0x00008cdf
+E/eglCodecCommon( 2909): glUtilsParamSize: unknow param 0x00008824
+D/OpenGLRenderer( 2909): Enabling debug mode 0
+D/EGL_emulation( 2909): eglMakeCurrent: 0xaf50c160: ver 3 0
+I/ActivityManager( 1484): Displayed com.baophan.epram/.MainActivity: +1s411ms
+D/TaskPersister( 1484): removeObsoleteFile: deleting file=8_task.xml
+D/gralloc_ranchu( 1139): gralloc_alloc: Creating ashmem region of size 8294400
+D/        ( 2932): HostConnection::get() New Host Connection established 0xb664e3d0, tid 2932
+E/EGL_emulation( 1139): tid 1139: eglCreateSyncKHR(1865): error 0x3004 (EGL_BAD_ATTRIBUTE)

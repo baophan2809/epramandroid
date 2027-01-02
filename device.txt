@@ -1,0 +1,26 @@
+android 5.0.2 api 21
+device ABIs: x86
+    primaryCpuAbi=x86
+    versionName=1.0.6
+Physical size: 1080x1920
+Physical density: 480
+MemTotal:        1551636 kB
+MemFree:          802120 kB
+Buffers:            6944 kB
+Cached:           499236 kB
+SwapCached:            0 kB
+Active:           249828 kB
+Inactive:         435496 kB
+Active(anon):     179156 kB
+Inactive(anon):    16436 kB
+Active(file):      70672 kB
+Inactive(file):   419060 kB
+Unevictable:           0 kB
+Mlocked:               0 kB
+HighTotal:        663408 kB
+HighFree:          36824 kB
+LowTotal:         888228 kB
+LowFree:          765296 kB
+SwapTotal:             0 kB
+SwapFree:              0 kB
+Dirty:              1240 kB

@@ -1,0 +1,5 @@
+t=0s pid=2825 MemFree: 642272 kB SwapFree: 0 kB 
+t=1s pid=2825 MemFree: 59492 kB SwapFree: 0 kB 
+t=2s pid=2825 MemFree: 50324 kB SwapFree: 0 kB 
+t=3s pid=2825 MemFree: 42788 kB SwapFree: 0 kB 
+t=5s pid=none MemFree: 1133508 kB SwapFree: 0 kB 
