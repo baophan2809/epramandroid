@@ -1,6 +1,7 @@
 package com.baophan.epram
 
 import android.graphics.Bitmap
+import android.graphics.Canvas
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.performClick
@@ -110,10 +111,27 @@ class SmokeTest {
         shot("05_released")
     }
 
+    /** Renders the launcher icon the system would show: adaptive on Android 8+, the plain vector before that. */
+    private fun saveLauncherIcon() {
+        val instrumentation = InstrumentationRegistry.getInstrumentation()
+        val context = instrumentation.targetContext
+        val icon = context.packageManager.getApplicationIcon(context.packageName)
+        assertTrue("icon has no size", icon.intrinsicWidth > 0 && icon.intrinsicHeight > 0)
+        val size = 192
+        val bitmap = Bitmap.createBitmap(size, size, Bitmap.Config.ARGB_8888)
+        icon.setBounds(0, 0, size, size)
+        icon.draw(Canvas(bitmap))
+        val prefix = InstrumentationRegistry.getArguments().getString("shotPrefix") ?: ""
+        val dir = File(context.filesDir, "shots")
+        dir.mkdirs()
+        File(dir, "${prefix}icon.png").outputStream().use { bitmap.compress(Bitmap.CompressFormat.PNG, 100, it) }
+    }
+
     /** Layout check only; used for the second pass at phone size. */
     @Test
     fun screenshotOnly() {
         waitFor { FillEngine.snapshot.memTotal > 0 }
+        saveLauncherIcon()
         shot("01_idle")
         tap("speed_2")
         shot("02_manual_slider")
