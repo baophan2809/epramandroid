@@ -1,0 +1,16 @@
+ACTIVITY MANAGER PROCESS EXIT INFO (dumpsys activity exit-info)
+Last Timestamp of Persistence Into Persistent Storage: 1970-01-01 00:00:00.000
+  package: com.baophan.epram
+    Historical Process Exit for uid=10174
+        ApplicationExitInfo #0:
+          timestamp=2027-01-02 10:53:43.388 pid=4907 realUid=10174 packageUid=10174 definingUid=10174 user=0
+          process=com.baophan.epram reason=3 (LOW_MEMORY) subreason=0 (UNKNOWN) status=0
+          importance=100 pss=0.00 rss=0.00 description=null state=empty trace=null
+        ApplicationExitInfo #1:
+          timestamp=2027-01-02 10:52:50.731 pid=4339 realUid=10174 packageUid=10174 definingUid=10174 user=0
+          process=com.baophan.epram reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+          importance=125 pss=0.00 rss=0.00 description=stop com.baophan.epram due to finished inst state=empty trace=null
+        ApplicationExitInfo #2:
+          timestamp=2027-01-02 10:52:37.852 pid=3058 realUid=10174 packageUid=10174 definingUid=10174 user=0
+          process=com.baophan.epram reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+          importance=125 pss=0.00 rss=0.00 description=stop com.baophan.epram due to finished inst state=empty trace=null

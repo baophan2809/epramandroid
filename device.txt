@@ -1,0 +1,27 @@
+android 13 api 33
+device ABIs: x86_64
+    primaryCpuAbi=x86_64
+    versionCode=6 minSdk=21 targetSdk=34
+    versionName=1.0.6
+Physical size: 2560x1800
+Physical density: 320
+MemTotal:        4008348 kB
+MemFree:          322696 kB
+MemAvailable:    2261000 kB
+Buffers:           29560 kB
+Cached:          2459520 kB
+SwapCached:            0 kB
+Active:           941384 kB
+Inactive:        2349308 kB
+Active(anon):      22136 kB
+Inactive(anon):   799596 kB
+Active(file):     919248 kB
+Inactive(file):  1549712 kB
+Unevictable:       10036 kB
+Mlocked:           10036 kB
+SwapTotal:       3006256 kB
+SwapFree:        3006000 kB
+Dirty:             61512 kB
+Writeback:             0 kB
+AnonPages:        811680 kB
+Mapped:          1097412 kB
